@@ -1,0 +1,478 @@
+{
+  "date": "2026-11-29",
+  "article_count": 31,
+  "tokens_used": 15231,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "6fad819125387f17",
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary_zh": "文章反驳了“为任务选择最小模型”的观点，认为在几乎所有情况下，都应该选择你能负担得起的最聪明的模型。作者指出，更聪明的模型虽然单次调用更贵，但通常能以更少的token解决问题，反而更具成本效益，并且能更好地处理未知的复杂问题。",
+      "tags": [
+        "AI",
+        "AI/application",
+        "business/strategy"
+      ]
+    },
+    {
+      "id": "4d6a91df126c9638",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T23:35:01+00:00",
+      "summary_zh": "文章以怀旧的口吻，幽默地描述了在1986年为Commodore 64电脑“安装程序”（当时还不叫“应用”）的繁琐过程。这包括骑自行车去商场书店寻找特定的计算机杂志，并手动输入代码。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "1f045681c00cb575",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T23:35:01+00:00",
+      "summary_zh": "作者批评了纽约市的一些风险投资家缺乏自信，过度迎合硅谷投资者的价值观。他认为纽约拥有优秀的人才和想法，本地投资者应该更有主见和魄力，支持本地社区，而不是屈从于外部的否定性力量。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture"
+      ]
+    },
+    {
+      "id": "490f56bc7e51de84",
+      "title": "An elementary refutation of ETH",
+      "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T22:48:04+00:00",
+      "summary_zh": "文章介绍了一篇关于“指数时间假说（ETH）被证伪”的新证明论文。该论文的特点是提供了另一种更基础、自包含的证明方法，并特别声明在研究和写作过程中广泛使用了ChatGPT（Astra）作为辅助工具。",
+      "tags": [
+        "AI",
+        "AI/application",
+        "programming/systems"
+      ]
+    },
+    {
+      "id": "9677cf1c8462c0ef",
+      "title": "Cryptography in the Age of AI",
+      "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T20:07:12+00:00",
+      "summary_zh": "文章探讨了AI时代下的密码学现状，猜测AI实验室可能发现了过于危险而无法公开的密码学成果。文章比较了RSA/ECC等具有数学结构的公钥密码与AES/SHA等“混沌”程度更高的对称加密算法，分析了它们面对量子计算和数学突破时的潜在脆弱性。",
+      "tags": [
+        "security",
+        "AI",
+        "AI/ethics"
+      ]
+    },
+    {
+      "id": "7af46ce9868fd481",
+      "title": "The Shaving of Yaks is a difficult matter",
+      "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "author": "",
+      "feed_title": "gilesthomas.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T19:20:00+00:00",
+      "summary_zh": "作者解释了自己博客更新缓慢的原因，陷入了“剃牦牛毛”式的任务链：为了写一篇关于LLM可解释性（Logit Lens）的文章，需要训练一个权重绑定的模型，但在训练过程中发现了新问题，导致原计划被搁置，转而研究新的技术细节。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "programming"
+      ]
+    },
+    {
+      "id": "18cd5cc386b040e0",
+      "title": "Measures of graph robustness",
+      "url": "https://www.johndcook.com/blog/2026/11/28/graph-robustness/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T18:22:51+00:00",
+      "summary_zh": "文章介绍了衡量网络图在遭受针对性节点攻击后鲁棒性的几种数学度量方法，包括完整性和韧性。文章给出了基本的图论定义，并解释了这些度量如何通过攻击成本与造成的破坏来量化网络的抗毁能力。",
+      "tags": [
+        "networking",
+        "performance",
+        "programming/systems"
+      ]
+    },
+    {
+      "id": "383b6d1640104579",
+      "title": "Reading List 11/28/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-11282026",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T18:16:29+00:00",
+      "summary_zh": "这是一篇日期为2026年11月28日的阅读清单博文。根据其来源网站（construction-physics.com）的典型主题推断，内容可能涉及技术、工程或系统构建相关的文章链接和简短评论。",
+      "tags": [
+        "culture",
+        "culture/media",
+        "tools/productivity"
+      ]
+    },
+    {
+      "id": "dd05f6b63cb65485",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "summary_zh": "文章指出，2026年下半年发布的先进LLM在通过代码生成插图方面表现出色，比专用的文生图模型更有用。因为代码定义的图像易于迭代和精确编辑。作者以使用Gemini 4 Neon设计海报为例，展示了这种工作流程的优势。",
+      "tags": [
+        "AI",
+        "AI/application",
+        "design",
+        "web/frontend"
+      ]
+    },
+    {
+      "id": "48b8323273a8bff4",
+      "title": "Sets of equiangular lines",
+      "url": "https://www.johndcook.com/blog/2026/11/28/equiangular-lines/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-28T16:20:51+00:00",
+      "summary_zh": "文章探讨了在n维空间中，能存在多少条通过原点且彼此夹角相等的直线（等角线集）这一数学问题。文章从坐标轴和正单纯形出发，给出了基本构造，并特别以三维空间中的正二十面体为例，说明了如何得到6条等角线。",
+      "tags": [
+        "programming",
+        "programming/systems",
+        "design"
+      ]
+    },
+    {
+      "id": "14fb6f4329f4debe",
+      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/28/power-player/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-11-28T13:15:44+00:00",
+      "summary_zh": "这是博客“Pluralistic”在2026年11月28日的文章摘要链接集合。根据其标签和标题“Stop hitting yourself”推断，核心内容可能批判了新自由主义下以“自由契约”为名、实则强化权力不对等的商业行为（如竞业禁止协议、强制仲裁），揭露其将压迫伪装成对自由的崇拜。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "bba987f969e20478",
+      "title": "How to easily measure temperature with a Raspberry Pi",
+      "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-11-28T12:50:00+00:00",
+      "summary_zh": "文章分享了作者如何在不焊接的情况下，为树莓派寻找一个简单、实惠的方案来测量室温。作者描述了自己作为非电子爱好者的需求，以及寻找合适USB温度计遇到的困难。",
+      "tags": [
+        "hardware",
+        "open-source",
+        "tools"
+      ]
+    },
+    {
+      "id": "e39dd543bc2042a9",
+      "title": "What a booter PC game is",
+      "url": "https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-11-28T12:00:20+00:00",
+      "summary_zh": "本文解释了早期PC游戏中“booter”的含义、其存在的原因，以及为何在今天它们会带来挑战。文章旨在提供关于这一历史性游戏载体的背景知识。",
+      "tags": [
+        "culture",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "f83da7c4622ea279",
+      "title": "This Week in Package Management: 28 November 2026",
+      "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-11-28T10:00:00+00:00",
+      "summary_zh": "Hex.pm包管理平台披露了一起安全事件，攻击者利用CVE-2026-129514漏洞在服务器上执行了命令。事件中发布的包未发现篡改，但用户数据存在泄露风险，建议用户修改密码并重置双因素认证。",
+      "tags": [
+        "security",
+        "open-source",
+        "devops"
+      ]
+    },
+    {
+      "id": "01fcebd386af17fb",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-11-28T06:28:23+00:00",
+      "summary_zh": "作者发布了datasette-charts-pie插件0.1a0版本，为Datasette数据平台新增了饼图、环形图、旭日图和玫瑰图等图表类型。该插件最初是为了测试图表类型扩展能力而开发的。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools"
+      ]
+    },
+    {
+      "id": "bedee2e9acb0a56a",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T23:57:17+00:00",
+      "summary_zh": "datasette-charts插件发布0.4a0版本，改进了允许其他插件定义新图表类型的钩子设计，使其更易用。同时，为插件创建了官方网站，包含教程和图表库。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools",
+        "web"
+      ]
+    },
+    {
+      "id": "5f93717069d494dd",
+      "title": "OpenAI Countersues Apple for Stealing Trade Secrets",
+      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T23:50:13+00:00",
+      "summary_zh": "OpenAI对苹果公司提起反诉，指控其窃取商业机密，并形容苹果的工作环境像“加州旅馆”一样难以离开。苹果则回应称这是OpenAI为转移其自身诉讼焦点的透明企图。",
+      "tags": [
+        "business",
+        "AI",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "0599f7803e6cf1d7",
+      "title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T23:41:26+00:00",
+      "summary_zh": "根据中国监管文件中的序列号显示，英伟达受限制的Blackwell芯片被安装在了一个与Alice Huang和Megaspeed相关的上海数据中心。这些高性能芯片在未经美国许可的情况下出口到中国是非法的。",
+      "tags": [
+        "hardware",
+        "business",
+        "security"
+      ]
+    },
+    {
+      "id": "03926926333f8ebf",
+      "title": "UI style guides",
+      "url": "https://aresluna.org/ui-style-guides",
+      "author": "Marcin Wichary",
+      "feed_title": "aresluna.org",
+      "category": "Blogs",
+      "published_at": "2026-11-27T22:07:21+00:00",
+      "summary_zh": "本文是一个汇集了所有用户界面风格指南和设计规范文档的库。",
+      "tags": [
+        "design",
+        "web",
+        "tools"
+      ]
+    },
+    {
+      "id": "1e29ee1d737635c0",
+      "title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized",
+      "url": "https://minimaxir.com/2026/11/opus-fable/",
+      "author": "",
+      "feed_title": "minimaxir.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T20:10:00+00:00",
+      "summary_zh": "作者探讨了如何使用AI代理（如Opus 5.5和Fable 5.2）来进一步优化本已高度优化的Rust代码，目标是突破硬件极限，将性能提升至微秒级别。文章延续了其之前关于利用智能体加速Rust代码的研究。",
+      "tags": [
+        "AI",
+        "AI/LLM/Agent",
+        "programming",
+        "performance"
+      ]
+    },
+    {
+      "id": "795d73d38accc580",
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "author": "Dwarkesh Patel",
+      "feed_title": "dwarkesh.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T18:01:14+00:00",
+      "summary_zh": "这是一场AI研究人员之间的播客对话，讨论了在2029年前出现超越人类专家的智能爆炸的可能性（估计在20%到50%以上），以及人类文明应如何应对由此带来的世界变革。双方都认为需要制定合理的全球计划，并建议停止对抗中国以促成可能的全球条约。",
+      "tags": [
+        "AI",
+        "AI/ethics",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "5d5499486e817e35",
+      "title": "Protect Your Web Forms Against Spam Bots",
+      "url": "https://blog.miguelgrinberg.com/post/protect-your-web-forms-against-spam-bots",
+      "author": "Miguel Grinberg",
+      "feed_title": "miguelgrinberg.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T17:48:35+00:00",
+      "summary_zh": "作者分享了一种基于“工作量证明”概念的自建解决方案，以保护博客评论表单免受垃圾邮件机器人侵扰。该方法不依赖第三方验证码服务，对用户更友好，成功将每日垃圾邮件从30-40条减少到每月2-3条。",
+      "tags": [
+        "web",
+        "security",
+        "programming"
+      ]
+    },
+    {
+      "id": "5145b2945d317d6d",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/11/this-week-on-the-analog-antiquarian/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T17:46:58+00:00",
+      "summary_zh": "本文是《The Analog Antiquarian》博客本周更新的链接，指向一篇名为“The Rhythm of Life”的文章。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "1ffe5fcb932c0477",
+      "title": "The Invention Algorithm",
+      "url": "https://www.construction-physics.com/p/the-invention-algorithm",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T15:58:24+00:00",
+      "summary_zh": "文章提出将发明创造的过程视为一种搜索算法，发明家通过收集和应用信息来在巨大的可能性空间中筛选出可行的设计方案。作者旨在探讨发明家实际使用的方法论，而非随机组合。",
+      "tags": [
+        "culture",
+        "culture/technology",
+        "business/strategy"
+      ]
+    },
+    {
+      "id": "331d68a61e691fa8",
+      "title": "How many triangles can a graph with no pentagons have?",
+      "url": "https://www.johndcook.com/blog/2026/11/27/triangles-without-pentagons/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T15:27:19+00:00",
+      "summary_zh": "文章探讨了在无五边形（长度为5的环）的图中，最多可以包含多少个三角形（长度为3的环）。一篇新论文证明，三角形数量的上限约为 (1/(3√3) + o(1)) * n^(3/2)。这意味着无五边形的限制将图中可能存在的最大三角形数量从 O(n³) 大幅降低到了 O(n^(3/2))。",
+      "tags": [
+        "networking",
+        "networking/graph-theory"
+      ]
+    },
+    {
+      "id": "a3dfe71a4bf7d0cb",
+      "title": "Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-11-27T15:00:00+00:00",
+      "summary_zh": "文章探讨了如何管理拒绝被封送（marshaled）的对象的生命周期。由于 `CoreApplication.Properties` 依赖 `RoGetAgileReference`，它无法存储实现了 `INoMarshal` 的非封送对象。解决方案是将非封送对象包装在一个可封送的对象中，然后通过这个包装器来访问。",
+      "tags": [
+        "programming",
+        "programming/systems",
+        "programming/windows-runtime"
+      ]
+    },
+    {
+      "id": "ee7572c941042870",
+      "title": "Pluralistic: Taylorism and AI's shared sales-pitch (27 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/27/taylor-made/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T13:38:29+00:00",
+      "summary_zh": "文章将泰勒主义（科学管理）与人工智能的销售话术进行类比，指出两者的核心卖点都是赋予管理者对员工更强的控制权。作者批判了这种以提升控制和效率为名，实则强化“老板主义”的技术应用意识形态。",
+      "tags": [
+        "AI",
+        "AI/ethics",
+        "business",
+        "business/strategy",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "d717936ea63b087e",
+      "title": "Counterexamples to proof by example",
+      "url": "https://www.johndcook.com/blog/2026/11/27/counterexample-to-proof-by-example/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T13:03:22+00:00",
+      "summary_zh": "文章列举了几个经典的“举例证明”反例，说明仅凭大量正面例子就得出结论是危险的。这些例子包括欧拉素数生成多项式、Borwein积分和莫泽圆问题，它们都在前许多项中表现出某种规律，但最终该规律被打破。",
+      "tags": [
+        "programming",
+        "programming/mathematics",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "0eaa1f4ed3749798",
+      "title": "Babbage’s remembered",
+      "url": "https://dfarq.homeip.net/babbages-remembered/?utm_source=rss&utm_medium=rss&utm_campaign=babbages-remembered",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-11-27T12:00:23+00:00",
+      "summary_zh": "文章简要回顾了Babbage's这家软件零售商的歷史。它于1983年在达拉斯开设第一家门店，到1994年中期已在全美40个州和波多黎各运营着320家门店，是早期购物中心里常见的软件商店。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "business"
+      ]
+    },
+    {
+      "id": "5852ef19247f3fa2",
+      "title": "Het succesvolle Fieldlab van de Nederlandse Digitale Dienst deze week",
+      "url": "https://berthub.eu/articles/posts/fieldlab-is-van-de-it/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-11-27T11:35:00+00:00",
+      "summary_zh": "文章讨论了荷兰政府数字服务面临的挑战，包括对IT的依赖不足以及对美国云服务的过度依赖。作者质疑政府是否真正掌控着自己的计算机系统，并强调了实现数字自主权的重要性。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "cloud",
+        "security"
+      ]
+    },
+    {
+      "id": "ae42956befaeec1a",
+      "title": "Remotely unplugging a USB device on my Mac, without touching it",
+      "url": "https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-11-27T05:18:00+00:00",
+      "summary_zh": "作者描述了通过WireGuard VPN远程调试连接到Mac Studio的USB设备时遇到的问题。在通过MIDI SysEx消息刷写固件失败后，设备可能需要物理重插才能恢复，这带来了远程操作的不便。",
+      "tags": [
+        "hardware",
+        "hardware/usb",
+        "tools",
+        "tools/productivity",
+        "programming"
+      ]
+    }
+  ]
+}
