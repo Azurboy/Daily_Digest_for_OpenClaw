@@ -1,9 +1,324 @@
 {
-  "date": "2026-11-30",
-  "article_count": 28,
-  "tokens_used": 15362,
+  "date": "2026-12-01",
+  "article_count": 31,
+  "tokens_used": 16007,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "b5b01fbd068f8d9b",
+      "title": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-01T12:34:53+00:00",
+      "summary_zh": "作者评测了Meross（美洛思）的智能家居新品，包括MSH450P集线器和相关配件。文章指出这些产品设计不佳、用户体验差，且与Home Assistant集成效果不好，因此不推荐购买。",
+      "tags": [
+        "hardware",
+        "hardware/usb",
+        "tools"
+      ]
+    },
+    {
+      "id": "a89e3521a8b27c25",
+      "title": "Magnavox Odyssey 2: 1978-1984",
+      "url": "https://dfarq.homeip.net/magnavox-odyssey-2-overlooked-game-console/?utm_source=rss&utm_medium=rss&utm_campaign=magnavox-odyssey-2-overlooked-game-console",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T12:00:40+00:00",
+      "summary_zh": "本文回顾了Magnavox Odyssey 2这款在1978年至1984年间生产的第二代游戏主机。作者探讨了这款在美国相对被忽视、却售出200万台的游戏机的历史与影响。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "3443d7c629cd92f5",
+      "title": "The Great Unlock",
+      "url": "https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback",
+      "author": "Ernie Smith",
+      "feed_title": "tedium.co",
+      "category": "Blogs",
+      "published_at": "2026-12-01T04:06:03+00:00",
+      "summary_zh": "文章探讨了现代科技商业模式对用户的限制，并指出用户正获得更多工具（如逆向工程）来对抗大公司的控制。作者认为当前环境与1990年代末类似，用户有能力打破商业模型的束缚。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "7d3bf106616aa2eb",
+      "title": "The Talk Show: ‘Lick Fewer Things’",
+      "url": "https://daringfireball.net/thetalkshow/2026/11/30/ep-458",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T03:30:38+00:00",
+      "summary_zh": "本期播客节目讨论了社交媒体平台X（原Twitter）的现状与争议，以及英伟达（Nvidia）公司持续的内部动荡。",
+      "tags": [
+        "culture",
+        "culture/media",
+        "business"
+      ]
+    },
+    {
+      "id": "64f62ce36ae48640",
+      "title": "[Sponsor] WorkOS: Internal Apps, Protected From Day One",
+      "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T01:46:56+00:00",
+      "summary_zh": "这是一篇WorkOS Atlas的赞助内容，介绍其如何为内部应用程序提供从部署第一天起就内置的公司登录和访问控制，从而简化身份验证和API密钥管理。",
+      "tags": [
+        "security",
+        "devops",
+        "tools"
+      ]
+    },
+    {
+      "id": "405f09dc0fb68f9a",
+      "title": "You have to be disagreeable to use AI well",
+      "url": "https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary_zh": "文章将使用AI比作《指环王》中的“真知晶球”，强调有效使用大语言模型的关键并非智力，而是意志力与质疑精神。作者认为用户必须保持“不随和”的态度，不断质疑AI的输出，避免被其误导。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "AI/ethics",
+        "culture"
+      ]
+    },
+    {
+      "id": "572be706461858d8",
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "author": "a@xkqr.org (kqr)",
+      "feed_title": "entropicthoughts.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "summary_zh": "文章批判了传统的语句覆盖率和分支覆盖率在衡量测试有效性方面的不足，并推荐使用突变覆盖率。突变覆盖率通过向代码中注入小缺陷（突变）来检测测试套件的漏洞，能更准确地反映测试的完备性。",
+      "tags": [
+        "programming",
+        "testing",
+        "tools"
+      ]
+    },
+    {
+      "id": "fe0fa788bcb5c023",
+      "title": "A Closer Look at Claude’s Mac ‘Apps’",
+      "url": "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-11-30T22:29:19+00:00",
+      "summary_zh": "文章分析了Anthropic为Claude AI创建的Mac“应用程序”的实现方式。指出这些应用并非原生Swift应用，而是基于HTML、通过Electron封装并由主Claude进程驱动的Web应用，并讨论了其工程策略与锁定效应。",
+      "tags": [
+        "AI",
+        "AI/application",
+        "web",
+        "tools"
+      ]
+    },
+    {
+      "id": "bc3bfb78cc471dff",
+      "title": "Get in losers, we’re building AI",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-11-30T21:00:00+00:00",
+      "summary_zh": "作者澄清了对AI安全的担忧主要在于人类利用AI进行压迫，而非AI本身失控。他强调能力应广泛普及，并支持强制公开模型训练细节等法规，以确保技术均衡发展，防止恶意使用。",
+      "tags": [
+        "AI",
+        "AI/ethics",
+        "security",
+        "open-source"
+      ]
+    },
+    {
+      "id": "58cacbea92d686c3",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-11-30T19:57:27+00:00",
+      "summary_zh": "作者创建了一个名为“Week Progress”的个性化工具，用于可视化其Anthropic订阅配额在一周内的使用进度。该工具将时间流逝百分比与Claude Code的配额消耗进行对比，帮助管理使用量。",
+      "tags": [
+        "AI",
+        "AI/application",
+        "tools",
+        "tools/productivity"
+      ]
+    },
+    {
+      "id": "35c937c87e264e0f",
+      "title": "Little Blog Updates",
+      "url": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "summary_zh": "作者描述了对个人博客进行的一系列界面更新，包括移除了独立的“菜单”页面，并将订阅、搜索、主题控制等功能整合到主页。文章反思了个人网站的信息架构与设计决策过程。",
+      "tags": [
+        "web",
+        "design",
+        "tools"
+      ]
+    },
+    {
+      "id": "4d6a91df126c9638",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T15:41:32+00:00",
+      "summary_zh": "文章以幽默怀旧的口吻，一步步描述了在1986年为Commodore 64电脑“安装应用程序”（当时称为“程序”）的复杂过程，包括骑车去书店寻找载有程序的杂志等步骤。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "1f045681c00cb575",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T15:41:32+00:00",
+      "summary_zh": "作者批评纽约市的风险投资家缺乏自信，过度迎合硅谷的价值观，损害了本地科技社区的活力和利益。文章呼吁纽约投资者应坚持自身价值观，更积极地支持本地人才和创新项目。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "44ee36d3aab6f3bb",
+      "title": "Version control is not the same as version numbers",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-11-30T15:00:05+00:00",
+      "summary_zh": "文章以微软Comic Chat开源项目为例，澄清了版本控制和版本编号是两个不同的概念。版本控制用于管理代码历史和协作，而版本编号是人为赋予产品的标识符，两者没有必然的对应关系。",
+      "tags": [
+        "programming",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "5f2abccbb8a5649c",
+      "title": "Notes on Alignment",
+      "url": "https://borretti.me/article/notes-on-alignment",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2026-11-30T13:00:00+00:00",
+      "summary_zh": "文章旨在深入理解AI对齐问题，探讨了其修辞定义、间接规范性、CEV（连贯外推意志）、意图对齐、价值对齐和务实对齐等多个概念。作者试图厘清这一复杂领域的核心思想和不同解读。",
+      "tags": [
+        "AI",
+        "AI/ethics"
+      ]
+    },
+    {
+      "id": "dc8f683cf73ff810",
+      "title": "DNA identificatie met het Y-chromosoom",
+      "url": "https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-11-30T12:35:00+00:00",
+      "summary_zh": "作者作为DNA专家被媒体引用，提及自己虽有细菌DNA研究背景，但曾尝试撰写关于DNA的书籍，并准备了法医DNA应用的相关材料。文章简短提及了DNA数据库和法医DNA的话题。",
+      "tags": [
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "9fda794e9567a004",
+      "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-11-30T12:34:22+00:00",
+      "summary_zh": "作者高度评价了在卡蒂萨克号船体下举办的沉浸式声音演出“PULSE”。观众佩戴眼罩，乐手和歌手在观众中移动演奏，创造了无与伦比的亲密和动态的听觉体验，超越了传统的环绕声系统。",
+      "tags": [
+        "culture/media",
+        "design"
+      ]
+    },
+    {
+      "id": "9f8702f0efd4163b",
+      "title": "Pluralistic: Personal computing (30 Nov 2026)",
+      "url": "https://pluralistic.net/2026/11/30/rainbows-end/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-11-30T12:19:31+00:00",
+      "summary_zh": "这是每日链接聚合文章“Pluralistic”的一期，主要讨论了个人计算、氛围编程（vibe coding）以及自由开源软件（FLOSS）开发者来源等话题。文章还包含了许多其他科技、文化和社会议题的链接。",
+      "tags": [
+        "programming",
+        "open-source",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "783bf3cfc65a34fb",
+      "title": "Pong introduced November 29, 1972",
+      "url": "https://dfarq.homeip.net/pong-introduced-november-29-1972/?utm_source=rss&utm_medium=rss&utm_campaign=pong-introduced-november-29-1972",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-11-30T12:00:48+00:00",
+      "summary_zh": "文章纪念了第一款商业成功的电子游戏《Pong》于1972年11月29日推出54周年。它虽然不是第一款电子游戏，但却是让雅达利公司一举成名的产品，标志着电子游戏产业的一个重要起点。",
+      "tags": [
+        "culture/history/technology",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "b0fec2c6f14a6860",
+      "title": "The Contributor Pledge",
+      "url": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-11-30T11:00:00+00:00",
+      "summary_zh": "作者在运营“24 Pull Requests”活动前，主动提交了一份“贡献者承诺”指南，要求用户在向开源项目提交PR前必须同意。指南强调尊重维护者的时间和项目规则，旨在促进更负责任的开源贡献文化。",
+      "tags": [
+        "open-source",
+        "culture/technology",
+        "tools"
+      ]
+    },
+    {
+      "id": "80bc706e03aefdee",
+      "title": "Notes from November 2026",
+      "url": "https://evanhahn.com/notes-from-november-2026/",
+      "author": "",
+      "feed_title": "evanhahn.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "summary_zh": "作者总结了2026年11月的活动，包括撰写关于静态网站生成器的文章、用iOS快捷指令运行Mastodon机器人、在Ghost平台开发自动化功能，以及维护其开源库HumanizeDuration.js。",
+      "tags": [
+        "programming",
+        "web",
+        "open-source",
+        "tools/productivity"
+      ]
+    },
     {
       "id": "cde348d6b586e0d4",
       "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
@@ -12,7 +327,7 @@
       "feed_title": "oldvcr.blogspot.com",
       "category": "Blogs",
       "published_at": "2026-11-30T04:20:45+00:00",
-      "summary_zh": "文章记录了作者修复一台2002年生产的红色Silicon Graphics Fuel工作站的过程。这台机器采用了MIPS R14000A处理器，是Origin 3000的单节点版本，被塞进了PC风格的塔式机箱中，体现了SGI在转向Itanium平台前对传统MIPS产品线的最后努力。",
+      "summary_zh": "文章记录了作者翻修一台红色硅谷图形（SGI）Fuel工作站的过程。Fuel是2002年推出的基于MIPS R14000A的高性能工作站，设计独特，作者描述了其硬件特点和修复挑战。",
       "tags": [
         "hardware",
         "culture/history/technology"
@@ -26,11 +341,11 @@
       "feed_title": "troyhunt.com",
       "category": "Blogs",
       "published_at": "2026-11-30T04:14:45+00:00",
-      "summary_zh": "文章是Troy Hunt的周更博客，内容涉及HIBP CLI工具、MZK9-GH0数据泄露以及AI对数据泄露披露信件的分析。作者特别提到Claude AI在分析其邮件内容并生成可读性报告方面表现令人印象深刻，并感慨2026年AI技术的发展。",
+      "summary_zh": "作者提到一篇由AI（Claude）分析其关于数据泄露披露的邮件所写的博客文章，并对其可读性表示印象深刻。文章还提及了HIBP CLI工具、数据泄露MZK9-GH0以及AI在安全领域的应用。",
       "tags": [
         "security",
-        "AI/LLM",
-        "culture/technology"
+        "AI",
+        "AI/application"
       ]
     },
     {
@@ -41,10 +356,25 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-11-30T01:57:03+00:00",
-      "summary_zh": "文章解释了黎曼猜想及其两个重要扩展：广义黎曼猜想和扩展黎曼猜想。核心观点是这些猜想都断言相应zeta函数在临界带内的非平凡零点都位于实部为1/2的直线上，只是所涉及的函数从黎曼zeta函数推广到了更一般的L函数和戴德金zeta函数。",
+      "summary_zh": "文章解释了黎曼猜想（RH），并介绍了其两个重要的扩展：广义黎曼猜想（GRH）和扩展黎曼猜想（ERH）。GRH推广到狄利克雷L函数，ERH则进一步推广到戴德金ζ函数。",
       "tags": [
         "programming",
         "programming/mathematics"
+      ]
+    },
+    {
+      "id": "476e6a27de2d4d10",
+      "title": "Why almost every real founder is bad at promoting their product",
+      "url": "https://anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "summary_zh": "文章探讨了真正热爱产品的创始人（而非投机者）在推广产品时面临的挑战。他们通常过于痴迷于技术细节和产品哲学，难以用普通人能理解的方式有效沟通其价值，导致营销效果不佳。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture/technology"
       ]
     },
     {
@@ -55,10 +385,11 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-11-29T23:58:09+00:00",
-      "summary_zh": "Simon Willison在Lenny的播客中讨论了AI编码代理广泛普及后软件工程领域的变化。他认为，虽然编写代码本身的工作在减少，但工程师在理解需求、权衡利弊、确保性能与安全等方面的核心技能依然至关重要，技术专家在未来软件创造中仍不可或缺。",
+      "summary_zh": "文章讨论了在编码代理广泛应用的背景下，软件工程领域的变化。作者认为，虽然编写代码本身的工作可能减少，但工程师在理解需求、权衡利弊、确保性能和安全等方面的核心技能依然至关重要。",
       "tags": [
         "AI",
         "AI/LLM/Agent",
+        "programming",
         "career"
       ]
     },
@@ -70,7 +401,7 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-11-29T22:28:22+00:00",
-      "summary_zh": "文章宣布了sqlite-utils工具库的4.2.2版本发布。这是一个重要的错误修复版本，汇集了多位贡献者的工作，旨在改进这个用于操作SQLite数据库的Python工具。",
+      "summary_zh": "文章宣布了 sqlite-utils 工具库发布了 4.2.2 版本，这是一个包含大量错误修复的版本。该版本汇集了多位贡献者的工作成果。",
       "tags": [
         "open-source",
         "open-source/datasette",
@@ -86,11 +417,28 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-11-29T22:07:57+00:00",
-      "summary_zh": "文章介绍了名为Finalist的生产力应用，它专为iPhone Duo等苹果设备设计，灵感来源于纸质计划本。该应用允许用户根据设备的不同形态自定义视图，集成了日程、习惯追踪、Markdown笔记等多种功能，并因其灵活性获得了苹果的推荐。",
+      "summary_zh": "文章介绍了一款名为 Finalist 的跨平台生产力应用，它专为规划和组织设计，尤其适配 iPhone Duo 的多种形态。该应用功能灵活，集成了笔记、任务、提醒等功能，并获得了苹果的推荐。",
       "tags": [
         "mobile",
+        "tools",
         "tools/productivity",
         "design"
+      ]
+    },
+    {
+      "id": "01e28322f70070fe",
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-11-29T21:00:00+00:00",
+      "summary_zh": "作者通过多个实例（如编程微任务、GPU内核编写、服务器优化）指出，当前最先进的AI模型（如Astra、Gemini Neon）在某些特定技术任务上的表现已经超越了他本人。这标志着AI能力达到了一个新的里程碑。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "programming",
+        "performance"
       ]
     },
     {
@@ -101,10 +449,11 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-11-29T19:42:08+00:00",
-      "summary_zh": "文章探讨了如何用矩阵表示组合设计中的区组设计，并以此作为理解“量子区组设计”这一概念的桥梁。核心在于，区组设计本身是组合对象，但其矩阵表示与量子力学中可能不可交换的线性算子存在联系，从而引出了非交换设计理论。",
+      "summary_zh": "文章介绍了如何用矩阵来表示组合设计中的区组设计，并以此作为理解“量子区组设计”这一概念的桥梁。核心在于，这些表示设计的矩阵与量子力学中可能不满足交换律的算符存在联系。",
       "tags": [
         "programming",
         "programming/mathematics",
+        "networking",
         "networking/graph-theory"
       ]
     },
@@ -116,309 +465,11 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-11-29T18:00:05+00:00",
-      "summary_zh": "文章宣布了Ladybird浏览器进入Alpha测试阶段，可供macOS和Linux用户下载。Ladybird是一个从零开始构建了全新渲染引擎的浏览器项目，不基于现有的WebKit、Blink或Gecko引擎，展示了在Web引擎开发领域的雄心勃勃的尝试。",
+      "summary_zh": "文章宣布了全新从头开发的浏览器引擎 Ladybird 进入 Alpha 测试阶段，并提供了 macOS 和 Linux 版本的下载。该引擎并非现有引擎的分支，而是一个独立的项目，目前功能基本完备但尚不稳定。",
       "tags": [
         "web",
         "open-source",
         "tools"
-      ]
-    },
-    {
-      "id": "cbc812af99fb7b67",
-      "title": "Your family should have a shared two-factor authentication code",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-11-29T12:34:18+00:00",
-      "summary_zh": "文章提出家庭应设立一个共享的双因素认证验证码，以应对冒充家人的诈骗电话。作者类比了童年时的“家庭密码”，建议利用现代TOTP技术生成一个家庭共知的动态验证码，作为在紧急情况下验证对方身份的更可靠手段。",
-      "tags": [
-        "security",
-        "culture/sociology/technology"
-      ]
-    },
-    {
-      "id": "c0f81e30f8bdda4d",
-      "title": "Piracy on the Amiga: a memoir",
-      "url": "https://dfarq.homeip.net/piracy-on-the-amiga-a-memoir/?utm_source=rss&utm_medium=rss&utm_campaign=piracy-on-the-amiga-a-memoir",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-11-29T12:00:57+00:00",
-      "summary_zh": "文章是一篇关于Amiga计算机平台软件盗版的回忆录。作者回应了关于Commodore 64盗版的讨论，指出盗版现象在Amiga平台上可能更为普遍，并计划在此文中探讨Amiga盗版的具体情况及其产生的影响。",
-      "tags": [
-        "culture",
-        "culture/history/technology"
-      ]
-    },
-    {
-      "id": "4c644040741922b7",
-      "title": "Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser",
-      "url": "https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html",
-      "author": "Jayden Milne (blog@jayd.ml)",
-      "feed_title": "jayd.ml",
-      "category": "Blogs",
-      "published_at": "2026-11-29T08:55:00+00:00",
-      "summary_zh": "文章介绍了一个名为Laserweb的概念验证项目，它利用LLM协助开发，实现了在浏览器中直接解码和播放4K UHD蓝光光盘。该项目结合WebAssembly、WebCodecs和WebSocket等技术，通过一个守护程序与光驱通信，旨在绕过DRM并提供无需转码的高质量播放体验。",
-      "tags": [
-        "web",
-        "AI/LLM",
-        "culture/media"
-      ]
-    },
-    {
-      "id": "6fad819125387f17",
-      "title": "Just pick the smarter model",
-      "url": "https://seangoedecke.com/just-pick-the-smarter-model/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-11-29T00:00:00+00:00",
-      "summary_zh": "文章反驳了“为任务选择最小模型”的观点，主张在大多数情况下应该直接选择你能负担得起的最智能的模型。理由是更聪明的模型虽然单次调用更贵，但通常能用少得多的token解决问题，从而在总成本上更高效，并且能更好地处理未知的复杂问题。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "business/strategy"
-      ]
-    },
-    {
-      "id": "4d6a91df126c9638",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T23:35:01+00:00",
-      "summary_zh": "本文以幽默怀旧的口吻，描述了在1986年如何为Commodore 64电脑获取新程序。核心步骤是骑自行车去商场书店，在有限的几种电脑杂志中寻找并输入代码，过程繁琐且充满不确定性。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "hardware"
-      ]
-    },
-    {
-      "id": "1f045681c00cb575",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T23:35:01+00:00",
-      "summary_zh": "作者批评纽约市的风险投资家缺乏自信，过度迎合并寻求硅谷投资者的认可，而这些硅谷人士并不认同纽约的价值观。他认为这种态度损害了纽约本地优秀人才和创意的发展机会，呼吁投资者应更自信地支持本地社区。",
-      "tags": [
-        "business",
-        "business/strategy",
-        "culture"
-      ]
-    },
-    {
-      "id": "490f56bc7e51de84",
-      "title": "An elementary refutation of ETH",
-      "url": "https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T22:48:04+00:00",
-      "summary_zh": "文章介绍了一篇新发表的、对指数时间假说（ETH）进行“初等”反驳的论文。该论文的作者在致谢中明确指出，他们广泛使用了OpenAI ChatGPT来辅助研究、探索定义和证明思路，并协助撰写和修改手稿。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "4e427910414f9a6b",
-      "title": "Dario Amodei",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html",
-      "author": "",
-      "feed_title": "geohot.github.io",
-      "category": "Blogs",
-      "published_at": "2026-11-28T21:00:00+00:00",
-      "summary_zh": "作者表达了对AI未来发展的哲学观点，认为AI走向灾难的唯一可能是出现一个力量远超其他所有实体的“单一体”。他相信世界的多元性和平衡性，并认为智能的广泛普及最终会将文明推向新的高度。",
-      "tags": [
-        "AI",
-        "AI/ethics",
-        "culture",
-        "culture/technology"
-      ]
-    },
-    {
-      "id": "9677cf1c8462c0ef",
-      "title": "Cryptography in the Age of AI",
-      "url": "https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T20:07:12+00:00",
-      "summary_zh": "文章探讨了AI时代密码学面临的潜在威胁，特别是AI可能发现颠覆现有公钥密码体系（如RSA、ECC）的经典算法。作者比较了不同密码算法的“数学结构”与“混乱度”，指出对称加密和哈希算法因混乱度高而可能更安全，并提及了抗量子计算的格密码。",
-      "tags": [
-        "security",
-        "AI",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "7af46ce9868fd481",
-      "title": "The Shaving of Yaks is a difficult matter",
-      "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
-      "author": "",
-      "feed_title": "gilesthomas.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T19:20:00+00:00",
-      "summary_zh": "作者解释了自己博客更新缓慢的原因：在研究LLM可解释性技术“Logit Lens”时，为了对比有无权重绑定（weight tying）的模型，需要重新训练模型，结果陷入了深入调查权重绑定模型训练难题的“剃牦牛毛”式琐碎工作中。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "tools",
-        "tools/productivity"
-      ]
-    },
-    {
-      "id": "18cd5cc386b040e0",
-      "title": "Measures of graph robustness",
-      "url": "https://www.johndcook.com/blog/2026/11/28/graph-robustness/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T18:22:51+00:00",
-      "summary_zh": "文章系统介绍了衡量网络在遭受针对性节点攻击后健壮性（鲁棒性）的几种数学指标，包括完整性（Integrity）和韧性（Tenacity）。这些指标都基于移除节点集S后，剩余图的最大连通分量大小和连通分量数量等基本概念来定义。",
-      "tags": [
-        "networking",
-        "networking/graph-theory",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "383b6d1640104579",
-      "title": "Reading List 11/28/2026",
-      "url": "https://www.construction-physics.com/p/reading-list-11282026",
-      "author": "Brian Potter",
-      "feed_title": "construction-physics.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T18:16:29+00:00",
-      "summary_zh": "这是一份日期为2026年11月28日的阅读清单博客文章。从代码片段看，文章包含带标题的图片容器和交互按钮，但提供的文本内容不完整，无法判断其具体主题和推荐内容。",
-      "tags": [
-        "culture",
-        "culture/media"
-      ]
-    },
-    {
-      "id": "dd05f6b63cb65485",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-11-28T17:45:40+00:00",
-      "summary_zh": "文章指出，2026年下半年发布的尖端LLM在视觉推理和创意设计方面表现突出，其通过代码生成的插图比专用图像模型生成的图片更有用。因为代码定义的图像易于迭代和精确编辑，作者以使用Gemini 4 Neon设计海报为例说明了这一点。",
-      "tags": [
-        "AI",
-        "AI/application",
-        "design",
-        "web/frontend"
-      ]
-    },
-    {
-      "id": "48b8323273a8bff4",
-      "title": "Sets of equiangular lines",
-      "url": "https://www.johndcook.com/blog/2026/11/28/equiangular-lines/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-28T16:20:51+00:00",
-      "summary_zh": "文章探讨了在n维空间中，能存在的两两夹角相同的直线（等角线）的最大数量问题。通过正多面体（如正二十面体）顶点等例子说明，等角线的最大数量可以超过等角向量的最大数量（n+1），并介绍了相关的数学构造。",
-      "tags": [
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "14fb6f4329f4debe",
-      "title": "Pluralistic: Stop hitting yourself (28 Nov 2026)",
-      "url": "https://pluralistic.net/2026/11/28/power-player/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-11-28T13:15:44+00:00",
-      "summary_zh": "文章批判了新自由主义将权力不对等下的强制合同（如竞业禁止、强制仲裁）美化为“契约自由”的现象，认为这是将施虐行为伪装成对自由的崇拜。内容涉及经济学、权力分析以及对当前政治经济体系的批评。",
-      "tags": [
-        "business",
-        "business/strategy",
-        "culture",
-        "culture/sociology/technology"
-      ]
-    },
-    {
-      "id": "bba987f969e20478",
-      "title": "How to easily measure temperature with a Raspberry Pi",
-      "url": "https://berthub.eu/articles/posts/measuring-temperature-raspberry-pi/",
-      "author": "",
-      "feed_title": "berthub.eu",
-      "category": "Blogs",
-      "published_at": "2026-11-28T12:50:00+00:00",
-      "summary_zh": "作者分享了自己作为一个非电子爱好者，如何在不焊接的前提下，为树莓派寻找一种简单、实惠的测温解决方案。文章旨在解决一个具体的DIY硬件需求，即通过USB或其他便捷方式连接温度传感器。",
-      "tags": [
-        "hardware",
-        "hardware/usb",
-        "tools"
-      ]
-    },
-    {
-      "id": "3fc047faf57d6c5f",
-      "title": "Theatre Review: Angels in America Part Two - Perestroika ★★★★★",
-      "url": "https://shkspr.mobi/blog/2026/11/theatre-review-angels-in-america-part-two-perestroika/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-11-28T12:34:08+00:00",
-      "summary_zh": "本文是对业余剧团上演的《天使在美国》第二部《改革》的剧评。作者高度赞扬了导演、演员阵容、长达三个半小时却毫不拖沓的演出节奏，以及富有创意的音效、灯光和舞台设计。尽管剧情复杂，但演出极具感染力，是作者今年看过的最震撼的戏剧之一。",
-      "tags": [
-        "culture/media"
-      ]
-    },
-    {
-      "id": "e39dd543bc2042a9",
-      "title": "What a booter PC game is",
-      "url": "https://dfarq.homeip.net/what-a-booter-pc-game-is/?utm_source=rss&utm_medium=rss&utm_campaign=what-a-booter-pc-game-is",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-11-28T12:00:20+00:00",
-      "summary_zh": "本文解释了早期PC游戏中“booter”这一术语的含义。它说明了booter游戏存在的原因，以及为何在今天它们可能会带来一些挑战。",
-      "tags": [
-        "culture/history/technology",
-        "hardware"
-      ]
-    },
-    {
-      "id": "f83da7c4622ea279",
-      "title": "This Week in Package Management: 28 November 2026",
-      "url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-11-28T10:00:00+00:00",
-      "summary_zh": "本周的软件包管理新闻摘要，重点报道了Hex.pm包仓库遭遇的一起安全事件。攻击者利用CVE-2026-129514漏洞在服务器上执行命令，虽然包数据未被篡改，但用户敏感信息可能已泄露。文章建议用户更改密码并重置双因素认证。",
-      "tags": [
-        "security",
-        "open-source",
-        "devops"
-      ]
-    },
-    {
-      "id": "01fcebd386af17fb",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-11-28T06:28:23+00:00",
-      "summary_zh": "本文宣布了datasette-charts-pie插件0.1a0版本的发布。该插件为Datasette数据平台新增了饼图、环形图、旭日图和玫瑰图等图表类型，作者虽然个人不喜欢饼图，但为了测试插件扩展能力而开发了它。",
-      "tags": [
-        "open-source/datasette",
-        "tools",
-        "web"
       ]
     }
   ]
