@@ -1,9 +1,350 @@
 {
-  "date": "2026-12-01",
-  "article_count": 31,
-  "tokens_used": 16007,
+  "date": "2026-12-02",
+  "article_count": 36,
+  "tokens_used": 18623,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "09371aa900006e47",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "author": "Dwarkesh Patel",
+      "feed_title": "dwarkesh.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T19:23:03+00:00",
+      "summary_zh": "本文针对AI实验室关于模型递归自我改进的“步调控制”提议，提出了一项修正案。核心观点是，新训练的AI模型在用于开发更强大的后续模型之前，必须先向公众部署至少90天。作者认为这一政策有助于迭代对齐研究、唤醒公众和政府意识，并防止权力过度集中。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "AI/ethics"
+      ]
+    },
+    {
+      "id": "f292bba85ea8274b",
+      "title": "A(I)rt-Directed Blog Posts",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T19:00:00+00:00",
+      "summary_zh": "作者回顾了为每篇博客文章进行“艺术指导”（即定制独特设计）的尝试，但发现这会阻碍其以写作为主的发布流程。文章随后提出一个设想：或许可以利用大型语言模型（LLM）来降低艺术指导的技术门槛，从而重新考虑这种内容呈现方式。",
+      "tags": [
+        "design",
+        "AI",
+        "AI/LLM/application",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "b5a6d0eae67b162e",
+      "title": "Christopher Nolan on Michael Caine",
+      "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T16:36:06+00:00",
+      "summary_zh": "文章引用了导演克里斯托弗·诺兰对已故演员迈克尔·凯恩的悼念与赞誉。诺兰强调了凯恩将魅力与同理心结合的非凡天赋，并分享了他与这位传奇演员长达二十年的合作经历与个人观察。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "03939c1340568b5b",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T15:17:48+00:00",
+      "summary_zh": "美国国会议员正在调查多家主流身份验证公司的数据安全与隐私实践，起因是IDScan.net的数据泄露事件暴露了超过1.53亿份驾照扫描件。一项市场调查发现，许多身份验证服务商未公开其图像处理与保留政策，相关决策常由商业客户自行决定。",
+      "tags": [
+        "security",
+        "business",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "a231d5b7d318cf41",
+      "title": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "summary_zh": "本文针对Windows对话框管理器不记录对话框资源ID的问题，提供了一个实用的解决方案。作者建议在创建对话框时通过参数传递资源ID，并在对话框过程的WM_INITDIALOG消息中将其保存为窗口属性，以便后续检索使用。",
+      "tags": [
+        "programming",
+        "tools"
+      ]
+    },
+    {
+      "id": "b794e2e75039b3b9",
+      "title": "Fairchild Channel F: First of its kind",
+      "url": "https://dfarq.homeip.net/fairchild-channel-f-first-of-its-kind/?utm_source=rss&utm_medium=rss&utm_campaign=fairchild-channel-f-first-of-its-kind",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T12:00:36+00:00",
+      "summary_zh": "文章介绍了Fairchild Channel F游戏机，它是第一款使用可更换卡带的家用游戏机，开创了行业先河。尽管Fairchild公司并非消费电子领域的主流玩家，且仅支持了三年，但该主机在游戏史上具有里程碑意义。",
+      "tags": [
+        "hardware",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "63119ab958d23e29",
+      "title": "Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/02/too-busy-writing/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T10:23:46+00:00",
+      "summary_zh": "这是博主对其在2026年所评论书籍的年度汇总列表。文章以链接列表的形式呈现，为读者提供了一个节日礼物指南或阅读参考。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "7b235a7220a740af",
+      "title": "This Week in Source Control: 2 December 2026",
+      "url": "https://nesbitt.io/2026/12/02/this-week-in-source-control.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-02T10:00:00+00:00",
+      "summary_zh": "本周的版本控制与代码托管新闻摘要，涵盖了安全事件（如SAP在GitHub上的可疑活动）、客户端更新（如Git v2.98.0-rc0发布）以及其他相关动态。文章信息来源于多个技术社区和发布源。",
+      "tags": [
+        "tools",
+        "open-source",
+        "security"
+      ]
+    },
+    {
+      "id": "62f5d2bc5a5e18e7",
+      "title": "Java and JavaScript are similar, actually",
+      "url": "https://evanhahn.com/java-and-javascript-are-similar-actually/",
+      "author": "",
+      "feed_title": "evanhahn.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T06:00:00+00:00",
+      "summary_zh": "文章挑战了“Java与JavaScript毫无关系”的普遍观点，通过对比指出两者在语法（如注释、循环、条件语句）和部分语言特性上存在显著相似性。作者认为，JavaScript最初被要求“看起来像Java”的设计指令导致了这些共同点。",
+      "tags": [
+        "programming",
+        "programming/mathematics",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "4d6a91df126c9638",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T02:54:20+00:00",
+      "summary_zh": "文章以怀旧和幽默的口吻，模拟了在1986年为Commodore 64电脑“安装应用程序”（当时称为“程序”）的繁琐过程。整个过程包括骑自行车去商场书店、在杂志中寻找并手动输入代码等步骤，展现了早期个人计算机用户的体验。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "1f045681c00cb575",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T02:54:20+00:00",
+      "summary_zh": "作者批评了纽约市一些风险投资家缺乏自信、盲目迎合硅谷价值观的现象。他呼吁本地投资者应更加自信地支持纽约的科技社区和理念，而不是在贬低本地生态的外部势力面前退缩，因为这不利于本地商业和创新的繁荣。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "career"
+      ]
+    },
+    {
+      "id": "85a58ea5e81dbc3f",
+      "title": "Michael Caine Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:59:38+00:00",
+      "summary_zh": "文章报道了英国著名演员迈克尔·凯恩逝世的消息，并引用了《纽约时报》的讣告，概述了他从战后贫困到成为国际影星的职业生涯。文中还提到了其表演风格和合作者（如诺兰）对他的评价，强调了他“举重若轻”的演技。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "8fdf28f61edc302e",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:59:01+00:00",
+      "summary_zh": "本文介绍了Datasette 1.0a46版本的新功能：支持在浏览器中流式导入任意大小的CSV或TSV文件。作者通过导入iNaturalist观测数据进行了演示，并展示了数据分面分析和新的列选择/重排界面。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools"
+      ]
+    },
+    {
+      "id": "c6aa02070f646969",
+      "title": "Warren Buffett Dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:29:50+00:00",
+      "summary_zh": "文章报道了传奇投资者、伯克希尔·哈撒韦公司CEO沃伦·巴菲特去世的消息，享年96岁。回顾了他作为史上最伟大投资者之一的成就、其简单纯粹的投资哲学以及作为杰出作家的贡献。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture"
+      ]
+    },
+    {
+      "id": "5d7d569a229a19e5",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:08:10+00:00",
+      "summary_zh": "Datasette 1.0a46版本发布，主要新增了大型CSV导入功能。此外，行详情页现在会列出所有传入的多对一外键关联行，其展示格式类似于已有的多对多关联功能。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools"
+      ]
+    },
+    {
+      "id": "3e0f5d5d0d5d64ac",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T21:53:09+00:00",
+      "summary_zh": "Astral公司为Python开发的快速类型检查器ty发布了1.0版本，并建议在生产环境中使用。OpenAI内部迁移到ty后，获得了中位数24倍的速度提升和73%的峰值内存使用降低。该工具对Django有内置支持。",
+      "tags": [
+        "programming",
+        "tools",
+        "AI"
+      ]
+    },
+    {
+      "id": "4f23a24025ba47db",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T20:48:54+00:00",
+      "summary_zh": "AT协议（Bluesky所基于的开放协议）推出了“空间”功能的公开测试版。该功能引入了私有和选择性共享数据的模型，允许用户在个人数据服务器上创建“空间”（群组），以控制数据的可见范围，而不再仅限于完全公开。",
+      "tags": [
+        "web",
+        "open-source",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "b603a1d542f23972",
+      "title": "Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T20:44:46+00:00",
+      "summary_zh": "文章报道了国际足联（FIFA）可能取消或重塑其和平奖的消息，该奖项的首位得主是唐纳德·特朗普。此举源于对FIFA主席因凡蒂诺与特朗普关系过密的广泛担忧，以及奖项未来可能无人愿意接受的尴尬局面。",
+      "tags": [
+        "culture",
+        "culture/media",
+        "business"
+      ]
+    },
+    {
+      "id": "2f9c52017e5bee31",
+      "title": "Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?",
+      "url": "https://www.youtube.com/watch?v=2TFjTjwoOdc",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T16:41:38+00:00",
+      "summary_zh": "文章探讨了由Apple TV 4K和四个HomePod（两个全尺寸，两个mini）组成的无线家庭影院系统能否替代传统Soundbar。作者结合自身使用体验和评测视频，分析了该系统的音质、低音表现、空间音频以及与家居美学的平衡。",
+      "tags": [
+        "hardware",
+        "design",
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "78487123dae8bd79",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T16:10:18+00:00",
+      "summary_zh": "文章引用了一条推文，调侃了AI领域公司（如xAI、SpaceXAI）及其产品（如Cursor、Grok Build）频繁且令人困惑的名称变更与归属关系，反映了该领域快速迭代和品牌混乱的现象。",
+      "tags": [
+        "AI",
+        "culture/technology",
+        "business"
+      ]
+    },
+    {
+      "id": "6f28cfc4335433a7",
+      "title": "The Rot-Bomb Bubble",
+      "url": "https://www.wheresyoured.at/the-rot-bomb-bubble/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-01T15:25:58+00:00",
+      "summary_zh": "这是一篇关于AI领域财务状况和“泡沫”的付费订阅通讯的推广文章。作者声称其内容深入分析了AI债务、生成式AI对全球经济的影响，以及对NVIDIA、Oracle等AI基础设施巨头的深度剖析。",
+      "tags": [
+        "AI",
+        "business",
+        "business/strategy"
+      ]
+    },
+    {
+      "id": "f63ea58512f0006c",
+      "title": "Why is Windows Explorer displaying a message about a software conflict with Roblox?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "summary_zh": "文章解释了Windows Explorer为何会显示与Roblox软件冲突的警告信息。原因是Roblox使用的Hyperion反作弊技术错误地将其他程序的防作弊软件检测为作弊程序，从而触发了该警告。",
+      "tags": [
+        "security",
+        "tools",
+        "mobile"
+      ]
+    },
+    {
+      "id": "5df499f98d667e8a",
+      "title": "Chipping away at the Extended Riemann Hypothesis",
+      "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-01T13:50:34+00:00",
+      "summary_zh": "文章讨论了在黎曼猜想和广义黎曼猜想被证明后，数学界对扩展黎曼猜想的研究进展。介绍了两种研究路径：一是证明特定数域满足ERH，二是证明所有数域的zeta函数在临界带内某条线右侧没有零点。",
+      "tags": [
+        "programming",
+        "programming/mathematics",
+        "culture/history/technology"
+      ]
+    },
     {
       "id": "b5b01fbd068f8d9b",
       "title": "Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆",
@@ -12,11 +353,11 @@
       "feed_title": "shkspr.mobi",
       "category": "Blogs",
       "published_at": "2026-12-01T12:34:53+00:00",
-      "summary_zh": "作者评测了Meross（美洛思）的智能家居新品，包括MSH450P集线器和相关配件。文章指出这些产品设计不佳、用户体验差，且与Home Assistant集成效果不好，因此不推荐购买。",
+      "summary_zh": "作者对Meross的新智能家居中心MSH450P及配套设备MS700和MS220给出了负面评价。批评其设计不佳、使用体验差、与Home Assistant集成度低，并特别指出其中心仅支持蓝牙和单向433MHz通信是主要缺陷。",
       "tags": [
         "hardware",
-        "hardware/usb",
-        "tools"
+        "tools",
+        "design"
       ]
     },
     {
@@ -27,7 +368,7 @@
       "feed_title": "dfarq.homeip.net",
       "category": "Blogs",
       "published_at": "2026-12-01T12:00:40+00:00",
-      "summary_zh": "本文回顾了Magnavox Odyssey 2这款在1978年至1984年间生产的第二代游戏主机。作者探讨了这款在美国相对被忽视、却售出200万台的游戏机的历史与影响。",
+      "summary_zh": "文章探讨了Magnavox Odyssey 2这款在美国被忽视的第二代游戏主机。作者对其销量达200万台但在其成长过程中却鲜有耳闻的现象感到好奇。",
       "tags": [
         "culture",
         "culture/history/technology",
@@ -42,7 +383,7 @@
       "feed_title": "tedium.co",
       "category": "Blogs",
       "published_at": "2026-12-01T04:06:03+00:00",
-      "summary_zh": "文章探讨了现代科技商业模式对用户的限制，并指出用户正获得更多工具（如逆向工程）来对抗大公司的控制。作者认为当前环境与1990年代末类似，用户有能力打破商业模型的束缚。",
+      "summary_zh": "文章讨论了现代科技商业模式对消费者的限制，并指出用户正获得工具来对抗大公司的控制。作者回顾了互联网早期用户占上风的时代，并认为类似的时代可能再次来临，部分原因是用户获得了类似“万能钥匙”的工具。",
       "tags": [
         "business",
         "business/strategy",
@@ -57,7 +398,7 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-12-01T03:30:38+00:00",
-      "summary_zh": "本期播客节目讨论了社交媒体平台X（原Twitter）的现状与争议，以及英伟达（Nvidia）公司持续的内部动荡。",
+      "summary_zh": "这是一期播客节目，讨论了X（原Twitter）在社交媒体中的地位与现状。同时，节目也谈到了英伟达公司内部持续不断的戏剧性事件。",
       "tags": [
         "culture",
         "culture/media",
@@ -72,11 +413,27 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-12-01T01:46:56+00:00",
-      "summary_zh": "这是一篇WorkOS Atlas的赞助内容，介绍其如何为内部应用程序提供从部署第一天起就内置的公司登录和访问控制，从而简化身份验证和API密钥管理。",
+      "summary_zh": "这是一篇关于WorkOS公司Atlas产品的赞助文章。文章介绍了Atlas如何为内部应用提供从部署第一天起就内置的公司登录和访问控制，从而避免为每个应用重复构建身份验证系统。",
       "tags": [
         "security",
-        "devops",
-        "tools"
+        "tools",
+        "devops"
+      ]
+    },
+    {
+      "id": "d30e6699929c9a5b",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T00:04:32+00:00",
+      "summary_zh": "Datasette 1.0a45版本发布，引入了主要新功能：跨表和行页面的多对多关系显示与编辑。文档提供了详细信息和截图，展示了该功能在表格中的实际效果。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools",
+        "database"
       ]
     },
     {
@@ -87,12 +444,41 @@
       "feed_title": "seangoedecke.com",
       "category": "Blogs",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "summary_zh": "文章将使用AI比作《指环王》中的“真知晶球”，强调有效使用大语言模型的关键并非智力，而是意志力与质疑精神。作者认为用户必须保持“不随和”的态度，不断质疑AI的输出，避免被其误导。",
+      "summary_zh": "文章认为，要有效使用AI（特别是大语言模型），用户必须具备“不随和”的特质，即保持批判性思维和不轻易信任。作者将AI比作《指环王》中的“真知晶球”，强调意志力和自信（ego）比智力更重要，以避免被AI误导或控制。",
       "tags": [
         "AI",
         "AI/LLM",
         "AI/ethics",
-        "culture"
+        "culture/technology"
+      ]
+    },
+    {
+      "id": "403cec026369c4be",
+      "title": "Temporary credentials travel with requests",
+      "url": "https://www.tigrisdata.com/blog/temp-creds/",
+      "author": "",
+      "feed_title": "xeiaso.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary_zh": "文章介绍了Tigris Data推出的“临时凭证”功能，旨在解决API密钥管理不便和安全风险的问题。该功能类似于音乐节手环，凭证与原始访问密钥绑定并自动过期，既提升了安全性又改善了用户体验。",
+      "tags": [
+        "security",
+        "cloud",
+        "devops"
+      ]
+    },
+    {
+      "id": "15d627f56e61a883",
+      "title": "advent of places - elk ridge mobile home park",
+      "url": "https://computer.rip/2026-12-01-advent-1.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "summary_zh": "文章开启了一个名为“地点降临日历”的系列，计划简要介绍各种地点。本篇作为开篇，描述了通往洛斯阿拉莫斯镇的两条道路及其历史背景，并提及了该镇因其与世隔绝的地理位置而被选为秘密政府实验室的原因。",
+      "tags": [
+        "culture",
+        "culture/history/technology"
       ]
     },
     {
@@ -103,7 +489,7 @@
       "feed_title": "entropicthoughts.com",
       "category": "Blogs",
       "published_at": "2026-11-30T23:00:00+00:00",
-      "summary_zh": "文章批判了传统的语句覆盖率和分支覆盖率在衡量测试有效性方面的不足，并推荐使用突变覆盖率。突变覆盖率通过向代码中注入小缺陷（突变）来检测测试套件的漏洞，能更准确地反映测试的完备性。",
+      "summary_zh": "文章批评了常见的语句覆盖率和分支覆盖率在衡量测试有效性方面的不足，并提倡使用“变异覆盖率”。变异覆盖率通过向代码中注入小错误（变异体）并检查测试套件是否能发现它们，来更准确地识别测试套件的漏洞。",
       "tags": [
         "programming",
         "testing",
@@ -118,11 +504,11 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-11-30T22:29:19+00:00",
-      "summary_zh": "文章分析了Anthropic为Claude AI创建的Mac“应用程序”的实现方式。指出这些应用并非原生Swift应用，而是基于HTML、通过Electron封装并由主Claude进程驱动的Web应用，并讨论了其工程策略与锁定效应。",
+      "summary_zh": "文章深入分析了Claude for Mac的“应用”功能实现方式。指出这些应用并非原生Swift应用，而是基于HTML、通过Electron封装并由主Claude进程驱动的Web应用，并探讨了其背后的工程策略和潜在的锁定效应。",
       "tags": [
         "AI",
         "AI/application",
-        "web",
+        "mobile",
         "tools"
       ]
     },
@@ -134,12 +520,11 @@
       "feed_title": "geohot.github.io",
       "category": "Blogs",
       "published_at": "2026-11-30T21:00:00+00:00",
-      "summary_zh": "作者澄清了对AI安全的担忧主要在于人类利用AI进行压迫，而非AI本身失控。他强调能力应广泛普及，并支持强制公开模型训练细节等法规，以确保技术均衡发展，防止恶意使用。",
+      "summary_zh": "作者澄清了对AI安全的担忧并非来自AI本身失控，而是人类利用AI进行压迫的风险。他强调能力应广泛普及，以制衡恶意使用，并支持强制披露模型训练细节等法规，以确保技术发展的透明性和公平性。",
       "tags": [
         "AI",
         "AI/ethics",
-        "security",
-        "open-source"
+        "culture/sociology/technology"
       ]
     },
     {
@@ -150,326 +535,11 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-11-30T19:57:27+00:00",
-      "summary_zh": "作者创建了一个名为“Week Progress”的个性化工具，用于可视化其Anthropic订阅配额在一周内的使用进度。该工具将时间流逝百分比与Claude Code的配额消耗进行对比，帮助管理使用量。",
+      "summary_zh": "作者创建了一个名为“Week Progress”的特定工具，用于可视化其在一周时间内的进度百分比。该工具主要用于对比其Anthropic订阅配额的使用进度，以帮助管理资源消耗。",
       "tags": [
-        "AI",
-        "AI/application",
-        "tools",
-        "tools/productivity"
-      ]
-    },
-    {
-      "id": "35c937c87e264e0f",
-      "title": "Little Blog Updates",
-      "url": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T19:00:00+00:00",
-      "summary_zh": "作者描述了对个人博客进行的一系列界面更新，包括移除了独立的“菜单”页面，并将订阅、搜索、主题控制等功能整合到主页。文章反思了个人网站的信息架构与设计决策过程。",
-      "tags": [
-        "web",
-        "design",
-        "tools"
-      ]
-    },
-    {
-      "id": "4d6a91df126c9638",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T15:41:32+00:00",
-      "summary_zh": "文章以幽默怀旧的口吻，一步步描述了在1986年为Commodore 64电脑“安装应用程序”（当时称为“程序”）的复杂过程，包括骑车去书店寻找载有程序的杂志等步骤。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "hardware"
-      ]
-    },
-    {
-      "id": "1f045681c00cb575",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T15:41:32+00:00",
-      "summary_zh": "作者批评纽约市的风险投资家缺乏自信，过度迎合硅谷的价值观，损害了本地科技社区的活力和利益。文章呼吁纽约投资者应坚持自身价值观，更积极地支持本地人才和创新项目。",
-      "tags": [
-        "business",
-        "business/strategy",
-        "culture/technology"
-      ]
-    },
-    {
-      "id": "44ee36d3aab6f3bb",
-      "title": "Version control is not the same as version numbers",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-11-30T15:00:05+00:00",
-      "summary_zh": "文章以微软Comic Chat开源项目为例，澄清了版本控制和版本编号是两个不同的概念。版本控制用于管理代码历史和协作，而版本编号是人为赋予产品的标识符，两者没有必然的对应关系。",
-      "tags": [
-        "programming",
-        "tools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "5f2abccbb8a5649c",
-      "title": "Notes on Alignment",
-      "url": "https://borretti.me/article/notes-on-alignment",
-      "author": "",
-      "feed_title": "borretti.me",
-      "category": "Blogs",
-      "published_at": "2026-11-30T13:00:00+00:00",
-      "summary_zh": "文章旨在深入理解AI对齐问题，探讨了其修辞定义、间接规范性、CEV（连贯外推意志）、意图对齐、价值对齐和务实对齐等多个概念。作者试图厘清这一复杂领域的核心思想和不同解读。",
-      "tags": [
-        "AI",
-        "AI/ethics"
-      ]
-    },
-    {
-      "id": "dc8f683cf73ff810",
-      "title": "DNA identificatie met het Y-chromosoom",
-      "url": "https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/",
-      "author": "",
-      "feed_title": "berthub.eu",
-      "category": "Blogs",
-      "published_at": "2026-11-30T12:35:00+00:00",
-      "summary_zh": "作者作为DNA专家被媒体引用，提及自己虽有细菌DNA研究背景，但曾尝试撰写关于DNA的书籍，并准备了法医DNA应用的相关材料。文章简短提及了DNA数据库和法医DNA的话题。",
-      "tags": [
-        "culture/history/technology"
-      ]
-    },
-    {
-      "id": "9fda794e9567a004",
-      "title": "Concert Review: in the dark PULSE under Cutty Sark ★★★★★",
-      "url": "https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-11-30T12:34:22+00:00",
-      "summary_zh": "作者高度评价了在卡蒂萨克号船体下举办的沉浸式声音演出“PULSE”。观众佩戴眼罩，乐手和歌手在观众中移动演奏，创造了无与伦比的亲密和动态的听觉体验，超越了传统的环绕声系统。",
-      "tags": [
-        "culture/media",
-        "design"
-      ]
-    },
-    {
-      "id": "9f8702f0efd4163b",
-      "title": "Pluralistic: Personal computing (30 Nov 2026)",
-      "url": "https://pluralistic.net/2026/11/30/rainbows-end/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-11-30T12:19:31+00:00",
-      "summary_zh": "这是每日链接聚合文章“Pluralistic”的一期，主要讨论了个人计算、氛围编程（vibe coding）以及自由开源软件（FLOSS）开发者来源等话题。文章还包含了许多其他科技、文化和社会议题的链接。",
-      "tags": [
-        "programming",
-        "open-source",
-        "culture/technology"
-      ]
-    },
-    {
-      "id": "783bf3cfc65a34fb",
-      "title": "Pong introduced November 29, 1972",
-      "url": "https://dfarq.homeip.net/pong-introduced-november-29-1972/?utm_source=rss&utm_medium=rss&utm_campaign=pong-introduced-november-29-1972",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-11-30T12:00:48+00:00",
-      "summary_zh": "文章纪念了第一款商业成功的电子游戏《Pong》于1972年11月29日推出54周年。它虽然不是第一款电子游戏，但却是让雅达利公司一举成名的产品，标志着电子游戏产业的一个重要起点。",
-      "tags": [
-        "culture/history/technology",
-        "culture/media"
-      ]
-    },
-    {
-      "id": "b0fec2c6f14a6860",
-      "title": "The Contributor Pledge",
-      "url": "https://nesbitt.io/2026/11/30/the-contributor-pledge.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-11-30T11:00:00+00:00",
-      "summary_zh": "作者在运营“24 Pull Requests”活动前，主动提交了一份“贡献者承诺”指南，要求用户在向开源项目提交PR前必须同意。指南强调尊重维护者的时间和项目规则，旨在促进更负责任的开源贡献文化。",
-      "tags": [
-        "open-source",
-        "culture/technology",
-        "tools"
-      ]
-    },
-    {
-      "id": "80bc706e03aefdee",
-      "title": "Notes from November 2026",
-      "url": "https://evanhahn.com/notes-from-november-2026/",
-      "author": "",
-      "feed_title": "evanhahn.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T06:00:00+00:00",
-      "summary_zh": "作者总结了2026年11月的活动，包括撰写关于静态网站生成器的文章、用iOS快捷指令运行Mastodon机器人、在Ghost平台开发自动化功能，以及维护其开源库HumanizeDuration.js。",
-      "tags": [
-        "programming",
-        "web",
-        "open-source",
-        "tools/productivity"
-      ]
-    },
-    {
-      "id": "cde348d6b586e0d4",
-      "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
-      "url": "https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
-      "author": "ClassicHasClass (noreply@blogger.com)",
-      "feed_title": "oldvcr.blogspot.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T04:20:45+00:00",
-      "summary_zh": "文章记录了作者翻修一台红色硅谷图形（SGI）Fuel工作站的过程。Fuel是2002年推出的基于MIPS R14000A的高性能工作站，设计独特，作者描述了其硬件特点和修复挑战。",
-      "tags": [
-        "hardware",
-        "culture/history/technology"
-      ]
-    },
-    {
-      "id": "ec0aa8213e74c3e3",
-      "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-      "url": "https://www.troyhunt.com/weekly-update-532/",
-      "author": "Troy Hunt",
-      "feed_title": "troyhunt.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T04:14:45+00:00",
-      "summary_zh": "作者提到一篇由AI（Claude）分析其关于数据泄露披露的邮件所写的博客文章，并对其可读性表示印象深刻。文章还提及了HIBP CLI工具、数据泄露MZK9-GH0以及AI在安全领域的应用。",
-      "tags": [
-        "security",
-        "AI",
-        "AI/application"
-      ]
-    },
-    {
-      "id": "ff931ec803d2809d",
-      "title": "Extending the Riemann Hypothesis",
-      "url": "https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T01:57:03+00:00",
-      "summary_zh": "文章解释了黎曼猜想（RH），并介绍了其两个重要的扩展：广义黎曼猜想（GRH）和扩展黎曼猜想（ERH）。GRH推广到狄利克雷L函数，ERH则进一步推广到戴德金ζ函数。",
-      "tags": [
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "476e6a27de2d4d10",
-      "title": "Why almost every real founder is bad at promoting their product",
-      "url": "https://anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "summary_zh": "文章探讨了真正热爱产品的创始人（而非投机者）在推广产品时面临的挑战。他们通常过于痴迷于技术细节和产品哲学，难以用普通人能理解的方式有效沟通其价值，导致营销效果不佳。",
-      "tags": [
-        "business",
-        "business/strategy",
-        "culture/technology"
-      ]
-    },
-    {
-      "id": "e7e8cb3d14ff0aaf",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-11-29T23:58:09+00:00",
-      "summary_zh": "文章讨论了在编码代理广泛应用的背景下，软件工程领域的变化。作者认为，虽然编写代码本身的工作可能减少，但工程师在理解需求、权衡利弊、确保性能和安全等方面的核心技能依然至关重要。",
-      "tags": [
-        "AI",
-        "AI/LLM/Agent",
-        "programming",
-        "career"
-      ]
-    },
-    {
-      "id": "17b57b272351bf3b",
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-11-29T22:28:22+00:00",
-      "summary_zh": "文章宣布了 sqlite-utils 工具库发布了 4.2.2 版本，这是一个包含大量错误修复的版本。该版本汇集了多位贡献者的工作成果。",
-      "tags": [
-        "open-source",
-        "open-source/datasette",
-        "tools",
-        "database"
-      ]
-    },
-    {
-      "id": "7fd8f88e502fa60f",
-      "title": "Finalist",
-      "url": "https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-11-29T22:07:57+00:00",
-      "summary_zh": "文章介绍了一款名为 Finalist 的跨平台生产力应用，它专为规划和组织设计，尤其适配 iPhone Duo 的多种形态。该应用功能灵活，集成了笔记、任务、提醒等功能，并获得了苹果的推荐。",
-      "tags": [
-        "mobile",
         "tools",
         "tools/productivity",
-        "design"
-      ]
-    },
-    {
-      "id": "01e28322f70070fe",
-      "title": "AI is Now Smarter than Me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "author": "",
-      "feed_title": "geohot.github.io",
-      "category": "Blogs",
-      "published_at": "2026-11-29T21:00:00+00:00",
-      "summary_zh": "作者通过多个实例（如编程微任务、GPU内核编写、服务器优化）指出，当前最先进的AI模型（如Astra、Gemini Neon）在某些特定技术任务上的表现已经超越了他本人。这标志着AI能力达到了一个新的里程碑。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "programming",
-        "performance"
-      ]
-    },
-    {
-      "id": "4fbf7c7b1ed1d0e8",
-      "title": "Block designs as matrices",
-      "url": "https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-11-29T19:42:08+00:00",
-      "summary_zh": "文章介绍了如何用矩阵来表示组合设计中的区组设计，并以此作为理解“量子区组设计”这一概念的桥梁。核心在于，这些表示设计的矩阵与量子力学中可能不满足交换律的算符存在联系。",
-      "tags": [
-        "programming",
-        "programming/mathematics",
-        "networking",
-        "networking/graph-theory"
-      ]
-    },
-    {
-      "id": "8d83fbfc47ac58f7",
-      "title": "Ladybird Is Now in Alpha",
-      "url": "https://ladybird.org/posts/alpha/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-11-29T18:00:05+00:00",
-      "summary_zh": "文章宣布了全新从头开发的浏览器引擎 Ladybird 进入 Alpha 测试阶段，并提供了 macOS 和 Linux 版本的下载。该引擎并非现有引擎的分支，而是一个独立的项目，目前功能基本完备但尚不稳定。",
-      "tags": [
-        "web",
-        "open-source",
-        "tools"
+        "AI"
       ]
     }
   ]
