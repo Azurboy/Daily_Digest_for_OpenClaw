@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-03",
+  "article_count": 32,
+  "tokens_used": 17028,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "f059aa0bec0fcff5",
+      "title": "Joint Statement on Transition to Post-Quantum Cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-03T15:47:14+00:00",
+      "summary_zh": "亚马逊、Anthropic、苹果等多家科技巨头联合声明，强烈支持美国政府关于向NIST后量子密码标准迁移的指导，并呼吁尽快加速这一进程。他们正致力于协助全球组织和政府在整个互联网范围内实施这一密码学变革。",
+      "tags": [
+        "security",
+        "security/cryptography",
+        "AI/LLM"
+      ]
+    },
+    {
+      "id": "bf134ca391828ea7",
+      "title": "What does Windows “posix-style delete” mean, and how do I get it?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-03T15:00:00+00:00",
+      "summary_zh": "文章介绍了Windows新增的“posix-style delete”文件删除方式及其具体实现方法。这种删除方式与传统的Windows删除在语义上有所不同，主要涉及目录项移除、磁盘空间释放等步骤的时机差异。",
+      "tags": [
+        "programming",
+        "programming/windows"
+      ]
+    },
+    {
+      "id": "65c25b8327148ee1",
+      "title": "The rehabilitation of a curve",
+      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T13:01:50+00:00",
+      "summary_zh": "文章围绕NSA在推动后量子加密时特别强调使用椭圆曲线P-384展开。作者探讨了这条曲线背后的故事，包括其设计背景以及因斯诺登事件后引发的对NIST标准曲线可能存在后门的普遍担忧。",
+      "tags": [
+        "security",
+        "security/cryptography",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "4040de0161e70cfa",
+      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-03T12:34:08+00:00",
+      "summary_zh": "作者评测了一款名为Hobeian ZG-102ZM的超低价Zigbee振动传感器，该传感器可与HomeAssistant联动，用于监测信箱投递。文章详细描述了其外观、安装、配对过程，并提及了设备ID冲突等小问题。",
+      "tags": [
+        "hardware",
+        "hardware/iot",
+        "open-source"
+      ]
+    },
+    {
+      "id": "481f61071b9bf490",
+      "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-03T12:00:59+00:00",
+      "summary_zh": "这是Pluralistic博客的每日链接汇总文章，其中包含“年度插图作品回顾”等多个栏目。内容涉及艺术、创作、科技文化评论等多个领域，是典型的综合性文化科技博客更新。",
+      "tags": [
+        "culture",
+        "culture/media",
+        "design"
+      ]
+    },
+    {
+      "id": "0c0a72e576ec6c91",
+      "title": "Apple IIGS discontinued December 1992",
+      "url": "https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-03T12:00:48+00:00",
+      "summary_zh": "文章简要回顾了Apple IIGS这款苹果II系列最后一代电脑的发布和停产日期。指出这款机器在复古计算机爱好者中颇具争议，其评价在当时也充满分歧。",
+      "tags": [
+        "hardware",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "99b3938ee6eafa4f",
+      "title": "Regular primes",
+      "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T11:29:40+00:00",
+      "summary_zh": "文章探讨了伯努利数与费马大定理之间的一个有趣联系。作者从微积分中的泰勒级数引入伯努利数，并指出其在众多数学领域（如幂级数、组合问题）中意外出现，最终引向与费马大定理中“正则素数”概念的关联。",
+      "tags": [
+        "programming",
+        "programming/mathematics"
+      ]
+    },
+    {
+      "id": "3c4c847f0e29fd89",
+      "title": "PURL and VERS in Practice",
+      "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "summary_zh": "作者分享了在维护Package URL和VERS版本范围解析库时的实践痛苦。尽管这两个规范旨在简化跨生态系统的工具集成，但由于数十种包类型各有其命名、版本规则，且规范本身仍在演变，导致实现和维护异常复杂且容易出错。",
+      "tags": [
+        "programming",
+        "tools",
+        "open-source"
+      ]
+    },
+    {
+      "id": "4d6a91df126c9638",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T07:36:06+00:00",
+      "summary_zh": "文章以幽默怀旧的口吻，模拟了在1986年为Commodore 64“安装程序”的完整过程。从骑自行车去商场书店寻找载有程序的杂志开始，生动描绘了前互联网时代的软件获取与使用的繁琐体验。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "1f045681c00cb575",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T07:36:06+00:00",
+      "summary_zh": "作者批评了纽约市部分风险投资家缺乏自信，一味迎合硅谷价值观的现象。他呼吁本地投资者应更有骨气，支持本地社区和创意，而不是在贬低纽约的外部势力面前卑躬屈膝，认为这不利于纽约科技生态的健康发展。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture"
+      ]
+    },
+    {
+      "id": "992686e9c7cda3b9",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-03T05:06:41+00:00",
+      "summary_zh": "文章引用了Cloudflare CEO Matthew Prince对多家科技公司联合推动后量子密码迁移声明的评论。Prince强调此事至关重要且紧迫，虽然无法透露全部细节，但必须立即将加密系统转向后量子（或称后AI）标准。",
+      "tags": [
+        "security",
+        "security/cryptography",
+        "AI"
+      ]
+    },
+    {
+      "id": "05c2796c2b01895a",
+      "title": "Privacy horse trading",
+      "url": "https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T02:48:07+00:00",
+      "summary_zh": "作者借用“马匹交易”的比喻，来阐述数据隐私（特别是HIPAA合规下的PHI判定）中的权衡艺术。指出单个数据字段是否属于受保护健康信息，取决于与之共存的其他数据字段，需要进行整体性的评估与交换。",
+      "tags": [
+        "security",
+        "security/privacy",
+        "business"
+      ]
+    },
+    {
+      "id": "03c286de2d76537c",
+      "title": "The invariant subspace problem",
+      "url": "https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-03T02:19:56+00:00",
+      "summary_zh": "本文探讨了泛函分析中的不变子空间问题，即复Banach空间上的有界线性算子是否总存在非平凡闭不变子空间。作者结合个人学术背景，解释了该问题的数学意义及其在有限维与无限维空间中的差异。",
+      "tags": [
+        "programming",
+        "programming/mathematics"
+      ]
+    },
+    {
+      "id": "2de36f0e8ef6dc52",
+      "title": "Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers",
+      "url": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-03T00:31:16+00:00",
+      "summary_zh": "英伟达CEO黄仁勋向美国立法者提交的闭门会议声明节选，内容涉及公司是否遵守出口管制法规、与Megaspeed公司的芯片销售关系，以及他与Alice Huang的个人往来。声明否认存在违规行为或信息泄露。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "AI"
+      ]
+    },
+    {
+      "id": "70f15eaf69d2d8ff",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T23:59:03+00:00",
+      "summary_zh": "Datasette Charts是一个新的Datasette插件，能够根据数据结构自动推荐图表类型。文章通过演示视频展示了如何使用该插件对iNaturalist的褐鹈鹕观测数据进行地图、折线图、柱状图等多种可视化探索。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools"
+      ]
+    },
+    {
+      "id": "64afb9cddd375a36",
+      "title": "Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T23:05:41+00:00",
+      "summary_zh": "美国众议院外交事务委员会总结了黄仁勋听证会笔录的五大要点，指出其无法回忆关于英伟达业务、芯片销售细节、安全许可状态等关键信息。内容涉及对Megaspeed的销售、安全合规性以及个人设备访问等问题的质询。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "security"
+      ]
+    },
+    {
+      "id": "1ded8e688d1cf8f0",
+      "title": "Stable element ids in blog article lists",
+      "url": "https://entropicthoughts.com/stable-element-ids-in-article-list",
+      "author": "a@xkqr.org (kqr)",
+      "feed_title": "entropicthoughts.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T23:00:00+00:00",
+      "summary_zh": "作者描述了对个人博客网站生成功能的改进，重点是一个将标签与文章字典转换为Org模式语法树的函数。该函数为每个标签创建标题，并为每篇文章生成子标题，旨在实现文章列表的稳定元素ID生成。",
+      "tags": [
+        "programming",
+        "web",
+        "tools/productivity"
+      ]
+    },
+    {
+      "id": "248b3e0464ee5840",
+      "title": "Prepper Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T21:39:07+00:00",
+      "summary_zh": "文章讨论了NSA推动后量子密码学（PQC）迁移的动机，认为原因可能并非量子计算机即将问世，而是存在利用经典计算机破解当前非对称加密（如RSA、ECC）的数学突破传闻。同时指出对称加密（如AES）目前仍是安全的。",
+      "tags": [
+        "security",
+        "programming/mathematics"
+      ]
+    },
+    {
+      "id": "e08fbd48b04ee7ac",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T20:09:05+00:00",
+      "summary_zh": "Datasette 1.0a47版本引入了多项新功能：改进了一对多关系的显示方式；允许用户通过拖拽或UI界面自定义表格列的顺序，并保存到本地；新增了用于显示关联行标签的模板配置功能，支持多列组合。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools"
+      ]
+    },
+    {
+      "id": "09371aa900006e47",
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "author": "Dwarkesh Patel",
+      "feed_title": "dwarkesh.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T19:23:03+00:00",
+      "summary_zh": "作者针对Dario Amodei关于AI发展速度管控的提议提出修正，主张AI实验室在将训练好的模型用于开发更强大模型之前，必须先将该模型公开部署至少90天。认为这有助于迭代对齐研究、唤醒公众与政府、防止权力过度集中并减缓竞争压力。",
+      "tags": [
+        "AI",
+        "AI/ethics",
+        "business/strategy"
+      ]
+    },
+    {
+      "id": "b5a6d0eae67b162e",
+      "title": "Christopher Nolan on Michael Caine",
+      "url": "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T16:36:06+00:00",
+      "summary_zh": "文章引用了导演克里斯托弗·诺兰对已故演员迈克尔·凯恩的悼念与赞扬。诺兰回顾了与凯恩长达二十年的合作历程，称赞其非凡的魅力、共情能力与职业精神，并列举了从《蝙蝠侠：侠影之谜》到《信条》等多部合作影片。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "03939c1340568b5b",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T15:17:48+00:00",
+      "summary_zh": "美国国会两院议员正在调查多家主流身份验证公司的数据安全与隐私实践，起因是IDScan.net的数据泄露事件暴露了超1.53亿份驾照扫描件。同时一项市场研究发现，许多身份验证亭供应商未公开其图像处理与保留政策，相关决策常由客户决定。",
+      "tags": [
+        "security",
+        "business"
+      ]
+    },
+    {
+      "id": "a231d5b7d318cf41",
+      "title": "The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-02T15:00:00+00:00",
+      "summary_zh": "针对对话框资源ID无法从对话框窗口句柄中直接恢复的问题，作者提出了解决方案：通过在创建对话框时传递资源ID参数，并在对话框过程的WM_INITDIALOG消息中将其保存为窗口属性，从而让应用程序自行记录该信息。",
+      "tags": [
+        "programming",
+        "tools"
+      ]
+    },
+    {
+      "id": "b794e2e75039b3b9",
+      "title": "Fairchild Channel F: First of its kind",
+      "url": "https://dfarq.homeip.net/fairchild-channel-f-first-of-its-kind/?utm_source=rss&utm_medium=rss&utm_campaign=fairchild-channel-f-first-of-its-kind",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T12:00:36+00:00",
+      "summary_zh": "文章简要介绍了Fairchild Channel F游戏机，指出它作为先驱产品却常被遗忘，并提及Fairchild公司在消费电子领域涉足不深，可能因此仅在三年后便失去了兴趣。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "hardware"
+      ]
+    },
+    {
+      "id": "63119ab958d23e29",
+      "title": "Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/02/too-busy-writing/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-02T10:23:46+00:00",
+      "summary_zh": "本文是作者对2026年所评论书籍的年度总结列表，内容相对简短。文章还包含了一系列其他链接和评论，涉及科技、文化、媒体等多个领域的零散话题。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "7b235a7220a740af",
+      "title": "This Week in Source Control: 2 December 2026",
+      "url": "https://nesbitt.io/2026/12/02/this-week-in-source-control.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-02T10:00:00+00:00",
+      "summary_zh": "本文是一份关于版本控制和代码托管平台的每周新闻摘要。重点报道了SAP在GitHub平台上发现可疑活动并采取安全措施的事件，同时预告了Git v2.98.0-rc0的发布。",
+      "tags": [
+        "tools",
+        "programming",
+        "security"
+      ]
+    },
+    {
+      "id": "62f5d2bc5a5e18e7",
+      "title": "Java and JavaScript are similar, actually",
+      "url": "https://evanhahn.com/java-and-javascript-are-similar-actually/",
+      "author": "",
+      "feed_title": "evanhahn.com",
+      "category": "Blogs",
+      "published_at": "2026-12-02T06:00:00+00:00",
+      "summary_zh": "文章反驳了“Java与JavaScript毫无关系”的普遍观点，论证了两者在语法上的高度相似性。作者指出，JavaScript的创建初衷就是被要求“看起来像Java”，因此两者共享许多相同的代码结构和语法元素。",
+      "tags": [
+        "programming",
+        "programming/mathematics",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "7adf3634b8a98d09",
+      "title": "advent of places - cinelease studios",
+      "url": "https://computer.rip/2026-12-02-advent-2.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "summary_zh": "这是“地点降临历”系列文章的一篇，作者讲述了阿尔伯克基以材料命名的街道，并引申探讨了“硅”（Silicon）元素如何成为城市发展的重要因素以及全球各地“硅谷”名称的衍生。文章带有个人回忆和地域文化观察的色彩。",
+      "tags": [
+        "culture",
+        "culture/sociology/technology",
+        "business"
+      ]
+    },
+    {
+      "id": "85a58ea5e81dbc3f",
+      "title": "Michael Caine Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:59:38+00:00",
+      "summary_zh": "文章报道了英国著名演员迈克尔·凯恩去世的消息，回顾了他从战后贫困成长为杰出演员的职业生涯。文中引用了影评人对其表演风格“毫不费力”、“浑然天成”的评价，并分享了作者个人对其作品的看法。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "8fdf28f61edc302e",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:59:01+00:00",
+      "summary_zh": "本文是Datasette降临日历系列的第一天内容，介绍了Datasette 1.0a46版本中新增的大规模CSV文件导入功能。该功能允许用户通过浏览器直接上传和解析任意大小的CSV/TSV文件，并演示了如何快速导入数万行自然观察数据并进行分面分析。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools",
+        "database"
+      ]
+    },
+    {
+      "id": "c6aa02070f646969",
+      "title": "Warren Buffett Dies at 96",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:29:50+00:00",
+      "summary_zh": "文章报道了投资家、伯克希尔·哈撒韦公司董事长沃伦·巴菲特去世的消息。总结了他作为史上最成功投资者之一的传奇生涯，其简单纯粹的投资哲学，以及他出色的写作能力（如撰写公司年报）。",
+      "tags": [
+        "business",
+        "business/strategy",
+        "culture"
+      ]
+    },
+    {
+      "id": "5d7d569a229a19e5",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-01T23:08:10+00:00",
+      "summary_zh": "本文宣布了Datasette 1.0a46版本的发布，重点介绍了大规模CSV导入这一主要新功能。此外，新版本还增强了行详情页的功能，现在可以显示并链接到所有“多对一”外键关联的关联行，提升了数据关系的可浏览性。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "tools",
+        "database"
+      ]
+    }
+  ]
+}
