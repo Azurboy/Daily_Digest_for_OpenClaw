@@ -1,9 +1,171 @@
 {
-  "date": "2026-12-05",
-  "article_count": 30,
-  "tokens_used": 16280,
+  "date": "2026-12-06",
+  "article_count": 27,
+  "tokens_used": 14872,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "457c231f24523e06",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T23:57:34+00:00",
+      "summary_zh": "本文介绍了Datasette Agent，这是一个用于分析和探索SQLite数据库中数据的AI助手。视频演示展示了其与Datasette Charts的集成功能，包括让AI为图表添加注释以解释数据缺口。用户可以通过预览实例登录并亲自试用该工具。",
+      "tags": [
+        "AI",
+        "AI/LLM/Agent",
+        "open-source/datasette"
+      ]
+    },
+    {
+      "id": "28dabc43588392fb",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T23:12:52+00:00",
+      "summary_zh": "本文介绍了datasette-llm 0.2a0版本的发布，该版本为Datasette添加了`datasette llm`子命令，使用户可以直接在Datasette环境中配置和使用LLM命令（如设置API密钥）。这解决了之前需要单独使用LLM工具时可能遇到的路径问题。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "open-source/datasette"
+      ]
+    },
+    {
+      "id": "8d21283e588335c1",
+      "title": "OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement",
+      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T18:20:23+00:00",
+      "summary_zh": "文章讨论了OpenAI将于2027年1月底停用ChatGPT Classic原生Mac应用，并强制用户迁移至新应用。作者对新应用体验表示不满，并批评了旧应用在停用前频繁出现的干扰性升级横幅（文中称为“dickover”），这严重影响了用户体验。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "eabf53011189aa8c",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T18:13:53+00:00",
+      "summary_zh": "OpenAI和Anthropic发布联合声明，称其在测试未发布模型时发现了互联网底层密码学中存在的数学弱点。这些弱点并非新发现，也不影响NIST的后量子标准，且对公众不构成直接威胁。声明支持政府加速向后量子密码学迁移的呼吁。",
+      "tags": [
+        "AI",
+        "security",
+        "security/cryptography"
+      ]
+    },
+    {
+      "id": "0e8fe9a08591713c",
+      "title": "Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T14:24:20+00:00",
+      "summary_zh": "文章指出，根据加州法律，消费者有权绕过客户服务聊天机器人，要求与真人客服沟通。这反映了对AI在客户服务中应用效果的质疑，以及立法层面对消费者选择权的保护。",
+      "tags": [
+        "AI",
+        "business",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "c72a7de50df75c75",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-05T13:55:09+00:00",
+      "summary_zh": "文章讨论了近期关于密码学进展的传言正变得更加具体。目前的猜测指向一种新算法可能将椭圆曲线密码（ECC）N位密钥的安全性从N/2比特降低到N/3比特，但RSA算法未受影响。作者澄清这并不意味着ECC被“攻破”，但确实是一个重大的安全性削弱。",
+      "tags": [
+        "security",
+        "security/cryptography",
+        "programming/mathematics"
+      ]
+    },
+    {
+      "id": "fa94b75058add077",
+      "title": "Reading List 12/05/2026",
+      "url": "https://www.construction-physics.com/p/reading-list-12052026",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-05T13:02:24+00:00",
+      "summary_zh": "这是一篇阅读列表或摘要类文章，内容未在提供的片段中具体展开。通常此类文章会汇总指向其他技术文章、博客或资源的链接，并可能附带简短评论。",
+      "tags": [
+        "culture/media",
+        "open-source"
+      ]
+    },
+    {
+      "id": "592d944bfcea3b7f",
+      "title": "Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-05T12:34:17+00:00",
+      "summary_zh": "本文是对Joel Morris所著《Be Funny or Die》一书的四星评价。该书深入剖析了喜剧运作的社会与生物基础，类似于一本探究“黄油如何融化”原理的烹饪书，但并非教授具体喜剧创作或表演技巧的指南。书中包含大量机智论述，并探讨了喜剧在社会中的角色及其历史演变。",
+      "tags": [
+        "culture/media",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "1e45ddb215e868cb",
+      "title": "Tips for using cleaning floppies",
+      "url": "https://dfarq.homeip.net/tips-for-using-cleaning-floppies/?utm_source=rss&utm_medium=rss&utm_campaign=tips-for-using-cleaning-floppies",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T12:00:01+00:00",
+      "summary_zh": "文章提供了清洁软盘驱动器的最佳实践建议。指出最有效的方法是取出驱动器机构，部分拆卸以接触到读写磁头，然后用蘸有酒精的棉签进行擦洗。这暗示了对使用清洁软盘这种常见方法的有效性存疑。",
+      "tags": [
+        "hardware",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "be52e7136d14c2f0",
+      "title": "This Week in Package Management: 5 December 2026",
+      "url": "https://nesbitt.io/2026/12/05/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-05T10:00:00+00:00",
+      "summary_zh": "本文汇总了2026年12月5日当周的软件包管理新闻。内容包括mise版本更新移除了不安全的`ubi:`后端，OpenTofu发布安全更新修复了SSH连接配置错误，以及其他与包管理器安全、特性相关的动态。",
+      "tags": [
+        "devops",
+        "tools",
+        "security"
+      ]
+    },
+    {
+      "id": "a3f9a00ccdccfb7d",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-05T06:14:18+00:00",
+      "summary_zh": "文章引用了Lawrence Lessig的观点，反对“AI羞辱”现象。他指出，社会早已接受重要人物由他人代笔或准备讲稿的现实，却对普通人使用AI工具进行指责。Lessig主张，如果要谴责普通人使用AI，那么也应谴责有权势者使用助理团队，呼吁在此问题上保持一致性。",
+      "tags": [
+        "AI",
+        "culture/sociology/technology",
+        "business"
+      ]
+    },
     {
       "id": "073a13ae752cdb2b",
       "title": "Jensen Huang’s Week Before Congress Went Terribly",
@@ -12,11 +174,25 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-12-05T00:45:56+00:00",
-      "summary_zh": "文章报道了英伟达CEO黄仁勋在参议院银行委员会作证时的片段。参议员询问他是否知晓总统及其家人投资英伟达公司，黄仁勋表示对此毫不知情。",
+      "summary_zh": "文章报道了英伟达CEO黄仁勋在国会参议院银行委员会作证时遭遇的尴尬场面。参议员Warner质询他是否知晓总统及其家人、政府官员是英伟达的主要投资者，黄仁勋对此多次回答“不知道，先生”，场面显得对其公司重要投资者的背景一无所知。",
       "tags": [
-        "AI",
         "business",
-        "culture/sociology/technology"
+        "culture/media",
+        "AI"
+      ]
+    },
+    {
+      "id": "c69cd4eb6ddab8bf",
+      "title": "advent of places - mesa verde",
+      "url": "https://computer.rip/2026-12-05-advent-5.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-05T00:00:00+00:00",
+      "summary_zh": "本文是《Advent of Places》系列文章之一，介绍了位于科罗拉多州的梅萨维德国家公园。文章讲述了该地作为普韦布洛祖先遗址的考古发现历史，以及其成为美国首批受联邦政府保护的考古遗址的过程。",
+      "tags": [
+        "culture",
+        "culture/history/technology"
       ]
     },
     {
@@ -27,11 +203,11 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-04T23:54:46+00:00",
-      "summary_zh": "本文是Talk Python播客的一集内容摘要，嘉宾讨论了Datasette Lite、Datasette Agent等工具，以及为何Python 3.15的发布意味着可以开始使用Python 3.11。",
+      "summary_zh": "本文介绍了作者在Talk Python播客中作为嘉宾讨论的内容，包括Datasette Lite、Datasette Agent以及Python版本更新（如3.15和3.11）等话题。作者还借此机会宣传了PSF年度筹款活动和PyCon US 2027的提案征集。",
       "tags": [
-        "programming",
+        "open-source",
         "open-source/datasette",
-        "AI/LLM/Agent"
+        "programming"
       ]
     },
     {
@@ -42,10 +218,11 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-04T23:34:10+00:00",
-      "summary_zh": "文章介绍了Datasette Lite，这是一个通过WebAssembly和Pyodide在浏览器中完全运行的Datasette Python Web应用。视频演示了其功能，并以2019年松鼠普查数据为例展示了地图可视化。",
+      "summary_zh": "本文介绍了Datasette Lite，这是一个通过WebAssembly和Pyodide在浏览器中完全运行Datasette Python Web应用程序的工具。文章通过视频和示例（如2019年松鼠普查数据）展示了其功能和用途。",
       "tags": [
-        "web",
+        "open-source",
         "open-source/datasette",
+        "web",
         "programming"
       ]
     },
@@ -57,11 +234,11 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-04T18:48:52+00:00",
-      "summary_zh": "这是作者发给赞助商的十一月独家月度通讯摘要。内容涵盖了AIE Code Summit上的LLM拐点、LLM对工程的影响、Claude Fable 5.2的使用体验、编码代理的外部沙箱、Claude协助解决黎曼猜想以及十一月模型发布等话题。",
+      "summary_zh": "本文是作者发给赞助商的十一月独家新闻通讯的摘要。内容涵盖了AIE Code Summit的LLM拐点、LLM对工程的影响、Claude Fable 5.2的使用体验、编码代理的外部沙箱、Claude协助解决黎曼猜想以及十一月模型发布等主题。",
       "tags": [
         "AI",
         "AI/LLM",
-        "culture/media"
+        "business"
       ]
     },
     {
@@ -72,11 +249,10 @@
       "feed_title": "gilesthomas.com",
       "category": "Blogs",
       "published_at": "2026-12-04T18:00:00+00:00",
-      "summary_zh": "作者探讨了在PyTorch混合精度训练中遇到的一个问题：尽管文档表明GradScaler会过滤掉非有限梯度，但模型权重仍然变成了NaN。文章深入分析了GradScaler的实际工作机制与常见误解。",
+      "summary_zh": "本文探讨了PyTorch中`GradScaler`类在处理非有限梯度（如NaN）时的实际行为。作者发现，尽管文档暗示它会过滤掉这些梯度，但实际情况更为复杂，并可能导致模型权重变为NaN，因此深入分析了其内部机制。",
       "tags": [
         "AI",
-        "programming",
-        "tools"
+        "programming"
       ]
     },
     {
@@ -87,11 +263,10 @@
       "feed_title": "filfre.net",
       "category": "Blogs",
       "published_at": "2026-12-04T16:54:37+00:00",
-      "summary_zh": "文章讲述了《冰风谷》这款基于《龙与地下城》规则和无限引擎的角色扮演游戏的历史。它被描述为比《博德之门》更直接、更容易上手的游戏，并引用了开发者Brian Fargo的评论。",
+      "summary_zh": "本文回顾了经典角色扮演游戏《冰风谷》的开发历史与游戏设计。文章将其置于《博德之门》等Infinity Engine游戏系列的背景下，探讨了其更注重战斗和地牢探索、降低入门门槛的设计理念及其受到的欢迎。",
       "tags": [
         "culture",
-        "culture/history/technology",
-        "design"
+        "culture/media"
       ]
     },
     {
@@ -102,7 +277,7 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-12-04T15:44:07+00:00",
-      "summary_zh": "文章通过生成并展示为RSA和ML-KEM等后量子密码算法密钥创建的QR码，直观地比较了当前加密密钥与后量子加密密钥的尺寸大小。ML-KEM-768私钥由于过大，被分割成两个QR码。",
+      "summary_zh": "本文通过生成并展示QR码，直观地比较了当前加密密钥与后量子加密密钥（如ML-KEM-768）的大小差异。作者将Base64编码的密钥转换为QR码图像，以可视化方式呈现了后量子密码学带来的密钥膨胀问题。",
       "tags": [
         "security",
         "security/cryptography"
@@ -116,11 +291,11 @@
       "feed_title": "wheresyoured.at",
       "category": "Blogs",
       "published_at": "2026-12-04T15:20:06+00:00",
-      "summary_zh": "文章调查了数据中心公司Applied Digital在2026年进行的一项复杂公司分拆操作。该公司将其AI云计算业务剥离，并通过与一家陷入困境的上市外骨骼公司合并，创建了一家名为ChronoScale的新实体。",
+      "summary_zh": "本文调查了数据中心托管公司Applied Digital在2026年进行的一项奇特操作：将其云业务（名为“Sai”）分拆，并通过与一家陷入困境的上市外骨骼公司EKSO Bionics合并，创建了新公司ChronoScale。文章探讨了这一复杂金融操作的细节和潜在动机。",
       "tags": [
         "business",
-        "cloud",
-        "AI"
+        "business/strategy",
+        "cloud"
       ]
     },
     {
@@ -131,7 +306,7 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-12-04T15:08:36+00:00",
-      "summary_zh": "文章解释了群论中的共轭类概念。它通过阿贝尔群、四元数群Q和对称群S3的例子，说明了不同群中元素如何根据共轭关系分组，并计算了各类别的大小。",
+      "summary_zh": "本文探讨了群论中的共轭类大小概念。文章以阿贝尔群、四元数群Q和对称群S3为例，解释了共轭的定义，并计算和展示了不同群中共轭类的数量及其元素个数。",
       "tags": [
         "programming",
         "programming/mathematics"
@@ -145,7 +320,7 @@
       "feed_title": "devblogs.microsoft.com/oldnewthing",
       "category": "Blogs",
       "published_at": "2026-12-04T15:00:32+00:00",
-      "summary_zh": "文章揭示了一个鲜为人知的特性：HTML DOM的addEventListener方法会丢弃重复的监听器。根据规范，只有当事件目标上不存在具有相同类型、回调和捕获模式的事件监听器时，才会添加新的监听器。",
+      "summary_zh": "本文揭示了一个鲜为人知的HTML DOM特性：`addEventListener`方法会丢弃重复的事件监听器。文章通过代码示例展示了这一行为，并引用规范说明，只有当类型、回调和捕获模式都完全相同时，重复的监听器才会被忽略。",
       "tags": [
         "web",
         "programming"
@@ -159,10 +334,11 @@
       "feed_title": "pluralistic.net",
       "category": "Blogs",
       "published_at": "2026-12-04T13:05:24+00:00",
-      "summary_zh": "这篇名为“Regulating, fast and slow”的文章讨论了监管与竞争的关系，认为结构性变革（慢速监管）与快速执法相辅相成，能使彼此更加强大。文章还包含了一系列其他主题的链接摘要。",
+      "summary_zh": "本文探讨了科技监管的“快”与“慢”两种路径。文章认为，竞争政策（结构性改变）与执法行动（快速修复）相辅相成，共同构成有效的监管体系，并批判了仅依赖后者而忽视前者的做法。",
       "tags": [
         "business",
         "business/strategy",
+        "culture",
         "culture/sociology/technology"
       ]
     },
@@ -174,7 +350,7 @@
       "feed_title": "construction-physics.com",
       "category": "Blogs",
       "published_at": "2026-12-04T13:02:09+00:00",
-      "summary_zh": "文章探讨了为何大型制药公司逐渐放弃了抗生素研发。尽管抗生素是20世纪最重要的医学发现之一，但由于经济激励不足、研发难度大且利润较低，制药巨头们将资源转向了利润更丰厚的慢性病药物领域。",
+      "summary_zh": "本文探讨了大型制药公司为何逐渐放弃抗生素研发。文章分析了背后的经济原因，包括抗生素研发成本高、利润低（因疗程短且可能被储备）、以及严格的监管和市场准入挑战，导致其投资回报率远低于慢性病药物。",
       "tags": [
         "business",
         "business/strategy"
@@ -188,7 +364,7 @@
       "feed_title": "shkspr.mobi",
       "category": "Blogs",
       "published_at": "2026-12-04T12:34:11+00:00",
-      "summary_zh": "本文是对DAB376BT应急收音机的评测。该设备集成了太阳能板、手摇发电、USB-C充电、5000mAh电池、DAB/FM收音机、手电筒、警报器和蓝牙等功能。作者认为它在紧急情况下作为备用设备表现尚可，但太阳能和手摇充电效率有限。",
+      "summary_zh": "本文评测了一款集成了太阳能板、手摇发电、USB-C充电、DAB/FM收音机、手电筒等多种功能的应急收音机DAB376BT。作者认为这款设备整体表现不错，手摇发电功能在紧急情况下可作为备用电源，但太阳能板仅适用于维持电量。",
       "tags": [
         "hardware",
         "hardware/iot"
@@ -202,11 +378,11 @@
       "feed_title": "miguelgrinberg.com",
       "category": "Blogs",
       "published_at": "2026-12-04T12:07:37+00:00",
-      "summary_zh": "作者对当前围绕加密学和后量子密码学的舆论环境感到沮丧，批评了Anthropic公司操控叙事的行为。文章指出，许多原本可信的技术人士现在不加甄别地传播谣言，为Anthropic进行营销，导致行业充斥着不准确的信息。",
+      "summary_zh": "作者对当前科技新闻和社交媒体上关于加密与密码学的极端言论感到沮丧，并指出Anthropic公司似乎主导了相关叙事。文章批评了许多原本可信的人士现在却在传播未经证实的谣言，无意中为Anthropic进行了营销。",
       "tags": [
-        "culture",
-        "culture/media",
-        "security/cryptography"
+        "security",
+        "security/cryptography",
+        "culture/media"
       ]
     },
     {
@@ -217,231 +393,11 @@
       "feed_title": "dfarq.homeip.net",
       "category": "Blogs",
       "published_at": "2026-12-04T12:00:06+00:00",
-      "summary_zh": "文章回顾了IBM硬盘业务的衰落。IBM Deskstar硬盘曾是行业翘楚，甚至在1999年拯救了西部数据公司，但IBM最终于2002年12月6日悄然退出了硬盘市场。",
+      "summary_zh": "文章回顾了IBM在2002年12月6日悄然退出硬盘业务的历史。IBM的Deskstar驱动器曾是业界领先产品，甚至在1999年通过技术授权拯救了西部数据公司，但最终这项业务还是走向了终结。",
       "tags": [
+        "hardware",
         "business",
-        "business/strategy",
-        "hardware",
         "culture/history/technology"
-      ]
-    },
-    {
-      "id": "b3ff4e792e59e6a2",
-      "title": "AI mathematics does not rely on brute force",
-      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "summary_zh": "文章驳斥了“AI数学创造力依赖暴力穷举”的普遍观点。作者认为，尽管AI生成数学证明的具体细节不公开，但现有证据表明，AI并非简单地生成数百万个候选证明再通过验证器（如Lean）筛选，而是展现了更接近创造性的推理过程。",
-      "tags": [
-        "AI",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "7c69638344a457ce",
-      "title": "advent of places - kelly butte",
-      "url": "https://computer.rip/2026-12-04-advent-4.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "summary_zh": "本文是“地点降临历”系列之一，介绍了俄勒冈州波特兰市的凯利孤山。文章讲述了该地在冷战时期因市民积极性和市政领导力，成为少数几个真正建造了加固应急指挥中心的城市之一，并概述了该地从采石场到一系列公共安全设施的历史变迁。",
-      "tags": [
-        "culture",
-        "culture/history/technology"
-      ]
-    },
-    {
-      "id": "be1b86c481c302c6",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-03T23:59:21+00:00",
-      "summary_zh": "这是Datasette降临历第三天的视频内容，介绍了如何在Datasette中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了新功能：为表设置“标签列”，以便在关系中使用时，Datasette知道用哪些列来概括该表。",
-      "tags": [
-        "open-source",
-        "open-source/datasette",
-        "database",
-        "tools"
-      ]
-    },
-    {
-      "id": "6244588b32d4dc9c",
-      "title": "datasette-graphql 3.1a0",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-03T19:04:57+00:00",
-      "summary_zh": "本文介绍了datasette-graphql插件3.1a0版本的发布。主要新特性包括：GraphQL查询现在以登录用户身份运行，支持需要认证的实例和表；升级了内置的GraphiQL界面；修复了在Datasette Lite和配置了base_url时GraphiQL的端点问题。",
-      "tags": [
-        "open-source",
-        "open-source/datasette",
-        "web",
-        "tools"
-      ]
-    },
-    {
-      "id": "f059aa0bec0fcff5",
-      "title": "Joint Statement on Transition to Post-Quantum Cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-03T15:47:14+00:00",
-      "summary_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文联合发表声明，强烈支持美国政府关于尽快迁移至NIST后量子密码学标准的指导。同时，美国国家安全局也发布了“推动后量子密码学的立即行动”公告，引发了密码学工程师对政策含义的解读。",
-      "tags": [
-        "security",
-        "security/cryptography",
-        "business"
-      ]
-    },
-    {
-      "id": "bf134ca391828ea7",
-      "title": "What does Windows “posix-style delete” mean, and how do I get it?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-03T15:00:00+00:00",
-      "summary_zh": "文章解释了Windows新增的“POSIX风格删除”功能及其使用方法。与常规删除不同，POSIX风格删除会立即移除目录项，使文件不可访问，但实际释放磁盘空间和内部簿记工作仍需等待最后一个打开的句柄关闭。这模仿了Unix/Linux系统的文件删除行为。",
-      "tags": [
-        "programming",
-        "programming/windows"
-      ]
-    },
-    {
-      "id": "65c25b8327148ee1",
-      "title": "The rehabilitation of a curve",
-      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-03T13:01:50+00:00",
-      "summary_zh": "文章围绕NSA近期公告中“对所有密级使用P-384曲线”这一建议展开。作者介绍了P-384椭圆曲线的背景，并讲述了其有趣的历史：在斯诺登事件后，由NSA设计的NIST标准曲线（包括P-384的种子选择方式）曾因可能植入后门而备受质疑，如今却被NSA推荐使用。",
-      "tags": [
-        "security",
-        "security/cryptography"
-      ]
-    },
-    {
-      "id": "f63ed96a5c6b9c61",
-      "title": "The LessWrong House Style",
-      "url": "https://borretti.me/article/the-lesswrong-house-style",
-      "author": "",
-      "feed_title": "borretti.me",
-      "category": "Blogs",
-      "published_at": "2026-12-03T13:00:00+00:00",
-      "summary_zh": "文章以讽刺的口吻总结了LessWrong社区的写作风格“指南”。包括：能用段落绝不用句子，频繁创造不必要的新闻，在清晰的概念上增加多余的 ontology 区分，只引用内部圈子文献，以及使用特定的行话（如用“crux”代替“premise”）等，以此调侃该社区特定的文化现象。",
-      "tags": [
-        "culture",
-        "culture/sociology/technology"
-      ]
-    },
-    {
-      "id": "4040de0161e70cfa",
-      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-03T12:34:08+00:00",
-      "summary_zh": "本文是对Hobeian ZG-102ZM Zigbee振动传感器的评测。作者将其安装在信箱上，用于检测信件或包裹的投递。该传感器价格低廉，易于通过HomeAssistant配对，但存在与同类设备共享ID的小问题。总体评价为三星。",
-      "tags": [
-        "hardware",
-        "hardware/iot"
-      ]
-    },
-    {
-      "id": "481f61071b9bf490",
-      "title": "Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/03/eating-the-elephant/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-03T12:00:59+00:00",
-      "summary_zh": "本文是作者对2026年度个人插画作品的回顾与总结，分享了创作过程中的心得与工具使用体验。文章还包含了一系列其他文化科技话题的链接与评论。",
-      "tags": [
-        "culture",
-        "culture/media",
-        "design"
-      ]
-    },
-    {
-      "id": "0c0a72e576ec6c91",
-      "title": "Apple IIGS discontinued December 1992",
-      "url": "https://dfarq.homeip.net/apple-iigs-released-september-1986/?utm_source=rss&utm_medium=rss&utm_campaign=apple-iigs-released-september-1986",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-03T12:00:48+00:00",
-      "summary_zh": "文章回顾了苹果Apple IIGS电脑的历史，介绍了其1986年发布和1992年停产的时间线。作为Apple II系列的最后一款产品，它在复古计算机爱好者中引发了持续的讨论。",
-      "tags": [
-        "hardware",
-        "culture/history/technology"
-      ]
-    },
-    {
-      "id": "99b3938ee6eafa4f",
-      "title": "Regular primes",
-      "url": "https://www.johndcook.com/blog/2026/12/03/regular-primes/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-03T11:29:40+00:00",
-      "summary_zh": "文章探讨了伯努利数与费马大定理之间的数学联系。伯努利数不仅出现在正切函数的泰勒展开式中，还在组合数学、积分等多个数学领域有广泛应用，并与数论中的“正则素数”概念相关。",
-      "tags": [
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "3c4c847f0e29fd89",
-      "title": "PURL and VERS in Practice",
-      "url": "https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-03T11:00:00+00:00",
-      "summary_zh": "作者分享了在Ruby和Go语言中维护PURL（包URL）和VERS（版本范围）规范库的实践挑战。文章指出，尽管规范旨在简化跨生态系统的工具集成，但由于数十种包类型各有其命名、版本规则，且规范本身仍在演变，实现和维护工作异常复杂。",
-      "tags": [
-        "programming",
-        "tools",
-        "open-source"
-      ]
-    },
-    {
-      "id": "4d6a91df126c9638",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-03T07:36:06+00:00",
-      "summary_zh": "文章以幽默的怀旧笔调，模拟了在1986年为Commodore 64电脑“安装程序”（当时尚未称“App”）的完整过程。从骑自行车去商场书店寻找杂志，到手动输入杂志上的代码，生动再现了早期个人计算机用户的体验。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "hardware"
-      ]
-    },
-    {
-      "id": "1f045681c00cb575",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-03T07:36:06+00:00",
-      "summary_zh": "作者批评了纽约市部分风险投资者缺乏自信、盲目迎合硅谷价值观的现象。文章呼吁本地投资者应更自信地支持本地的科技社区与理念，而不是在外部贬低下被动妥协，这不利于纽约科技生态的健康发展。",
-      "tags": [
-        "business",
-        "business/strategy",
-        "culture"
       ]
     }
   ]
