@@ -1,0 +1,6 @@
+{
+  "id": "3159b97282b2cc36",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p>\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>\n<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>\n<p>Read more about the plugin in the <a href=\"https://github.com/datasette/datasette-apps\">datasette-apps README</a>.</p>\n<p> \n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/datasette-apps\">datasette-apps</a></p>"
+}
