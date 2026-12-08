@@ -1,0 +1,6 @@
+{
+  "id": "3dc505646f402718",
+  "title": "The Raspberry Pi 5 can FINALLY go to sleep",
+  "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
+  "content": "<figure class=\"insert-image\"><img alt=\"Pi 5 in bed sleeping\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/pi-5-sleep.jpg\" width=\"700\" />\n</figure>\n\n<p>The Raspberry Pi 5 <em>finally</em> has sleep—more specifically, <a href=\"https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/\">Suspend to RAM</a>. It's in beta for the Pi 5, 500, 500+, and Compute Module 5—any Pi running the BCM2712.</p>\n<p>This has been <em>possible</em> since launch, it just needed firmware and kernel support. I remember asking about it back when I visited the Pi headquarters in 2023. They told me it wasn't a priority at the time. Apparently 2026 is when it became a priority, and I tested how it works.</p>"
+}

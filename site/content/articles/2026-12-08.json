@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-08",
+  "article_count": 34,
+  "tokens_used": 17323,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "3cb217544a28b7b3",
+      "title": "The Links We Leave Behind",
+      "url": "https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-08T08:51:00+00:00",
+      "summary_zh": "作者回顾了自己2009年关于ADSL调制解调器测试的旧博客文章，并探讨了网络链接失效的问题。他发现2013年论坛引用的旧链接已失效，仅跳转到主页，这比404错误更隐蔽。文章反思了数字内容的持久性与链接失效带来的困扰。",
+      "tags": [
+        "culture",
+        "culture/history/technology",
+        "networking"
+      ]
+    },
+    {
+      "id": "ae8796ed6d24992e",
+      "title": "Weekly Update 533: The LifeStance Breach",
+      "url": "https://www.troyhunt.com/weekly-update-533/",
+      "author": "Troy Hunt",
+      "feed_title": "troyhunt.com",
+      "category": "Blogs",
+      "published_at": "2026-12-08T07:33:31+00:00",
+      "summary_zh": "本文讨论了LifeStance心理健康服务公司近期发生的数据泄露事件。作者指出，该事件从未知状态迅速演变为大量受害者收到黑客邮件，影响严重。文章暗示数据泄露领域形势严峻，未来可能还有更多类似事件发生。",
+      "tags": [
+        "security",
+        "business"
+      ]
+    },
+    {
+      "id": "80b763f28beaca80",
+      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+      "url": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "author": "Gary Marcus",
+      "feed_title": "garymarcus.substack.com",
+      "category": "Blogs",
+      "published_at": "2026-12-08T06:28:03+00:00",
+      "summary_zh": "文章探讨了英伟达CEO黄仁勋与涉嫌违反美国出口管制的中国女性之间的绯闻可能引发的政治丑闻。作者指出，此事涉及国家安全、AI经济核心人物及潜在间谍活动，且黄仁勋在国会作证时出现矛盾。该事件可能成为美国历史上最严重的丑闻之一。",
+      "tags": [
+        "AI",
+        "business",
+        "security"
+      ]
+    },
+    {
+      "id": "d3708295a723ce0c",
+      "title": "Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change",
+      "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-08T00:29:27+00:00",
+      "summary_zh": "劳伦娜·鲍威尔·乔布斯计划在未来十年投入超过34亿美元应对气候变化，并任命前美国环保局局长丽莎·杰克逊领导其基金会。该基金会名为Waverley Street Foundation，专注于推广清洁能源和可持续农业。作者认为两人都务实，巨额资金可能对解决这一巨大难题有所助益。",
+      "tags": [
+        "business",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "3c8e42a7c31f40c7",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T23:57:32+00:00",
+      "summary_zh": "本文介绍了LLM命令行工具的年度重要更新，包括推理支持和对OpenAI兼容端点的集成。作者演示了如何通过`llm openai endpoint`命令直接调用本地运行的模型，并展示了与Datasette生态系统的集成。这些功能增强了LLM作为AI开发工具链的灵活性和实用性。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "tools",
+        "open-source/datasette"
+      ]
+    },
+    {
+      "id": "82d0bb0ba0544254",
+      "title": "Let’s make a theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "author": "lcamtuf",
+      "feed_title": "lcamtuf.substack.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T23:41:58+00:00",
+      "summary_zh": "文章介绍了特雷门琴这种通过电容感应原理演奏的独特电子乐器及其与冷战间谍设备的渊源。作者指出，虽然乐器演奏难度高，但制作原理简单，并批评了市面上一些使用光学传感器而非真实电容机制的“仿制品”。文章旨在澄清原理并鼓励制作真正的特雷门琴。",
+      "tags": [
+        "hardware",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "9fdbd5802e16af95",
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T22:04:07+00:00",
+      "summary_zh": "这是一篇关于Copilot Money个人财务管理应用的赞助文章。该应用集成了支出、预算、投资和净资产功能，并推出了基于AI的“财务助手”，能自动整理交易并提供建议。应用支持多平台，并承诺用户数据不会被出售或用于训练外部AI模型。",
+      "tags": [
+        "mobile",
+        "AI/LLM/Agent",
+        "business"
+      ]
+    },
+    {
+      "id": "8968235e411dff2d",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T21:46:56+00:00",
+      "summary_zh": "作者在Cohere发布其开源语音转文本模型Transcribe 2后，利用Claude Opus的帮助快速构建了一个支持实时转录的Web应用。文章介绍了模型的性能、大小，并分享了通过手机远程控制开发、使用Tailscale预览应用的开发流程。应用代码已开源。",
+      "tags": [
+        "AI",
+        "web",
+        "tools"
+      ]
+    },
+    {
+      "id": "a48986ba3598f035",
+      "title": "Goldilocks and Solinas Primes",
+      "url": "https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T21:05:48+00:00",
+      "summary_zh": "文章介绍了“金发姑娘素数”的概念，特指形如2^(2k) - 2^k - 1的素数，因其形式与黄金比例多项式相似且利于高效模运算而得名。重点讨论了k=224时对应的原版金发姑娘素数及其在Ed448椭圆曲线加密中的应用，并提及了与之相关的Solinas素数。",
+      "tags": [
+        "security",
+        "security/cryptography",
+        "programming/mathematics"
+      ]
+    },
+    {
+      "id": "3dc505646f402718",
+      "title": "The Raspberry Pi 5 can FINALLY go to sleep",
+      "url": "https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T20:50:00+00:00",
+      "summary_zh": "文章宣布树莓派5终于通过固件和内核更新支持了“挂起到RAM”（睡眠）功能。作者提到该功能自发布以来在技术上一直可行，但直到2026年才被优先实现。目前该功能处于测试阶段，适用于所有搭载BCM2712芯片的树莓派5系列产品。",
+      "tags": [
+        "hardware",
+        "open-source"
+      ]
+    },
+    {
+      "id": "135c12e7930c0686",
+      "title": "‘Down the Drain’",
+      "url": "https://leancrew.com/all-this/2026/12/down-the-drain/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T19:50:06+00:00",
+      "summary_zh": "文章赞赏了经济学家查尔斯·金德尔伯格在其著作《1929-1939年世界萧条》中绘制的一幅优秀图表。作者认为该图表是出色的信息设计典范，巧妙地避免了季节性变化对核心叙事线的干扰，并指出了一些不易被察觉的巧妙细节。",
+      "tags": [
+        "design",
+        "business"
+      ]
+    },
+    {
+      "id": "e19de1f902725416",
+      "title": "The New York Times Acquires Letterboxd for $330 Million",
+      "url": "https://www.nytco.com/press/letterboxd/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T19:21:19+00:00",
+      "summary_zh": "《纽约时报》公司以3.3亿美元收购了电影社区平台Letterboxd。Letterboxd拥有3500万高活跃度会员，目前已实现盈利且增长迅速。纽约时报CEO表示，电影领域是其生活方式产品组合的自然延伸，并承诺将保持Letterboxd的独特优势并加速其增长。",
+      "tags": [
+        "business",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "55fe8843af9184f8",
+      "title": "Tesla and SpaceX End Merger Talks, for Now",
+      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T19:00:27+00:00",
+      "summary_zh": "特斯拉和SpaceX宣布暂停合并谈判，原因是双方董事会特别委员会未能就交易条款（尤其是估值）达成一致。自10月谈判消息披露以来，特斯拉市值因交易溢价预期而上涨，SpaceX市值则因收购成本担忧而下跌。",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "id": "422dd61c3e6f2cc4",
+      "title": "Netlitics: Mentions for My Netlify Sites",
+      "url": "https://blog.jim-nielsen.com/2026/netlitics/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T19:00:00+00:00",
+      "summary_zh": "作者介绍了如何利用Netlify未公开的API构建个人分析工具，以监控站点流量来源和热门页面。由于原托管平台Val Town即将关闭，作者将其迁移并开发成一个可供其他Netlify用户使用的小型Web应用。",
+      "tags": [
+        "web",
+        "tools"
+      ]
+    },
+    {
+      "id": "9e283df69321e9d3",
+      "title": "In Defence of Lockfiles",
+      "url": "https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "summary_zh": "本文为锁文件（lockfiles）辩护，认为它们是语言包管理器的最佳功能之一。作者列举了锁文件在确保部署一致性、简化依赖管理和支持安全审计等方面的好处，并回应了关于锁文件可能阻碍依赖更新的批评。",
+      "tags": [
+        "programming",
+        "tools"
+      ]
+    },
+    {
+      "id": "937ba0856f33b86f",
+      "title": "API design note: Avoiding the mutex trap",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-07T15:00:00+00:00",
+      "summary_zh": "文章讨论了API设计中的“互斥锁陷阱”，即一个返回“已从损坏中恢复”状态码的API，可能被无法执行恢复操作的代码部分调用。作者建议通过分离状态查询和恢复操作，或确保调用方具备恢复能力来避免此问题。",
+      "tags": [
+        "programming",
+        "architecture"
+      ]
+    },
+    {
+      "id": "f388b5da9e500541",
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-07T12:34:11+00:00",
+      "summary_zh": "这是一篇关于“Smart Clock Pro Ultra”智能WiFi时钟的评测。这款廉价设备通过USB-C供电，可连接WiFi并显示时间、天气等信息，且具有高度可定制性和可玩性。",
+      "tags": [
+        "hardware",
+        "tools"
+      ]
+    },
+    {
+      "id": "d9b50d3e827eceba",
+      "title": "What happened to CompUSA?",
+      "url": "https://dfarq.homeip.net/what-happened-to-compusa/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-compusa",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T12:00:32+00:00",
+      "summary_zh": "文章回顾了美国大型电脑零售商CompUSA的兴衰史。该公司最初破产，后以“僵尸品牌”形式短暂回归，最终再次消失，其历程在某种程度上成为了一个时代的缩影。",
+      "tags": [
+        "culture",
+        "business",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "e704fac7043402f7",
+      "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/07/phineas-fogged/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T10:01:18+00:00",
+      "summary_zh": "本文是博客“Pluralistic”的每日链接汇总，主要内容是推荐Ben Hatke的图形回忆录《Home/World》，该书记录了一次现代环球旅行。此外，文章还包含其他各类文化、科技链接和作者动态。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "08a14fab374b4663",
+      "title": "We Are Still Trying to Hire Software Engineers",
+      "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T09:00:00+00:00",
+      "summary_zh": "作者讨论了AI时代软件工程师招聘的困境，指出管理层往往错误地认为AI可以替代初级甚至高级开发者。实际上，解决问题需要具备经验和责任感的工程师来驾驭AI工具，而繁琐的招聘流程常常扭曲了真实的职位需求。",
+      "tags": [
+        "career",
+        "AI",
+        "culture/sociology/technology"
+      ]
+    },
+    {
+      "id": "c1172191f043c57f",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T07:03:41+00:00",
+      "summary_zh": "datasette-llm 0.3a0 版本发布，新增了LLM模型管理功能。具有相应权限的用户可以在Web界面中为不同用途设置默认模型、允许或阻止的模型列表，这些设置会存储在Datasette的内部数据库中并记录变更历史。",
+      "tags": [
+        "open-source",
+        "AI",
+        "open-source/datasette"
+      ]
+    },
+    {
+      "id": "9c2a900d50a2f11e",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-07T05:33:18+00:00",
+      "summary_zh": "文章总结了一系列由LLM（如Claude）辅助进行UI设计时产生的常见“设计异味”，例如滥用等宽字体“眉毛”标题、上下文泄露的说明文字、过度使用特定样式的卡片和表演性的营销文案等，并提供了如何避免这些问题的建议。",
+      "tags": [
+        "design",
+        "AI",
+        "AI/LLM"
+      ]
+    },
+    {
+      "id": "dd4dfbdb6f6ce859",
+      "title": "Relentless positivity in big tech companies",
+      "url": "https://seangoedecke.com/relentless-positivity-in-big-tech-companies/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary_zh": "文章探讨了大型科技公司中“ relentless positivity”（不懈的积极态度）的文化现象。作者将其描述为一种同时是文化规范、政治策略和生存机制的复合体，并建议员工将其培养成一种条件反射式的防御机制，以应对职场中的挑战和冲突。",
+      "tags": [
+        "culture",
+        "business",
+        "career"
+      ]
+    },
+    {
+      "id": "e3e8c2d497f6c5fd",
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "author": "",
+      "feed_title": "refactoringenglish.com",
+      "category": "Blogs",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary_zh": "作者分享了撰写第一本书《Refactoring English》时所使用的技术栈。尽管最初计划使用现成工具，但最终却开发了自定义的Markdown编译器、专用检查器、可视化差异对比工具和实时字体生成的构建系统。",
+      "tags": [
+        "tools",
+        "programming"
+      ]
+    },
+    {
+      "id": "13c6676f1947605c",
+      "title": "advent of places - sugarite canyon",
+      "url": "https://computer.rip/2026-12-07-advent-7.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "summary_zh": "本文是《Advent of Places》假日系列文章之一，作者介绍了位于新墨西哥州拉顿市东北部的Sugarite峡谷州立公园。文章探讨了该公园不同寻常的历史，包括其名称的由来以及它最初作为拉顿市水源地的独特所有权归属。",
+      "tags": [
+        "culture",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "2aafaa4e2e1cf363",
+      "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+      "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/",
+      "author": "Doug Brown",
+      "feed_title": "downtowndougbrown.com",
+      "category": "Blogs",
+      "published_at": "2026-12-06T23:35:11+00:00",
+      "summary_zh": "作者分享了自己利用大型语言模型（LLM）高效完成一项极其繁琐的逆向工程项目的经历，该项目旨在修复有缺陷的Altera USB Blaster克隆设备。在过程中，作者发现了两个潜在的GPL许可证违规行为。",
+      "tags": [
+        "AI",
+        "AI/LLM",
+        "hardware",
+        "open-source"
+      ]
+    },
+    {
+      "id": "3159b97282b2cc36",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-06T21:40:29+00:00",
+      "summary_zh": "本文介绍了Datasette Apps，这是一种在Datasette内部运行的HTML+JavaScript应用程序。它们可以在沙箱环境中受控地访问和查询附加的数据库，用于构建自定义的数据仪表盘和应用，并以一个关于iNaturalist鹈鹕观测数据的仪表盘为例进行了演示。",
+      "tags": [
+        "open-source",
+        "open-source/datasette",
+        "web",
+        "tools"
+      ]
+    },
+    {
+      "id": "64f62ce36ae48640",
+      "title": "WorkOS: Internal Apps, Protected From Day One",
+      "url": "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-06T21:20:13+00:00",
+      "summary_zh": "文章介绍了WorkOS的Atlas产品，该产品旨在为内部应用程序提供从部署第一天起就内置的安全保护。它集成了公司登录和访问控制，统一管理API密钥和权限，无需为每个应用单独重建身份验证系统。",
+      "tags": [
+        "security",
+        "business",
+        "tools"
+      ]
+    },
+    {
+      "id": "46e08ff0093eeb0b",
+      "title": "Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-06T21:17:20+00:00",
+      "summary_zh": "文章总结了2026年苹果App Store奖项的获奖者，包括年度iPhone应用《Not Boring Camera》等。作者赞赏了这份获奖名单，并特别提及了历久弥新的任务管理应用《Things 3》，认为它提供了独特而有效的组织方式。",
+      "tags": [
+        "mobile",
+        "design",
+        "business"
+      ]
+    },
+    {
+      "id": "3c357328cf631185",
+      "title": "Goldilocks and Elliptic Curve Cryptography",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-06T13:49:36+00:00",
+      "summary_zh": "文章讨论了椭圆曲线密码学（ECC）安全性的最新传闻，指出其安全强度可能从原先认为的n/2比特降至n/3比特。这促使NSA建议从256位曲线（如Curve25519）迁移到他们设计的384位曲线P-384，尽管此举因潜在后门等问题存在争议。",
+      "tags": [
+        "security",
+        "security/cryptography"
+      ]
+    },
+    {
+      "id": "a463e15af1a75108",
+      "title": "Born Against",
+      "url": "https://borretti.me/article/born-against",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2026-12-06T13:00:00+00:00",
+      "summary_zh": "本文探讨了希腊语前缀“anti-”的双重含义（“反对”与“可比”），并以此切入对索福克勒斯悲剧《安提戈涅》的分析。文章简述了剧中安提戈涅在遵守神律与服从暴君法令之间的核心冲突，以及她做出的选择。",
+      "tags": [
+        "culture",
+        "culture/history/technology"
+      ]
+    },
+    {
+      "id": "8c643528c73c14d8",
+      "title": "Every Book I Read in the Last Year",
+      "url": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-06T12:34:21+00:00",
+      "summary_zh": "作者总结了过去一年阅读的74本书，并分享了一些统计数据，包括虚构与非虚构作品的比例、作者性别比例、平均评分以及最古老的书籍。作者解释了自己通过严格交替阅读虚构与非虚构作品来保持阅读习惯的方法。",
+      "tags": [
+        "culture",
+        "culture/media"
+      ]
+    },
+    {
+      "id": "86c3c078678f66d8",
+      "title": "Running Tenable and Qualys agents together at the same time",
+      "url": "https://dfarq.homeip.net/running-tenable-and-qualys-agents-together-at-the-same-time/?utm_source=rss&utm_medium=rss&utm_campaign=running-tenable-and-qualys-agents-together-at-the-same-time",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-06T12:00:24+00:00",
+      "summary_zh": "文章探讨了一个实际运维问题：在同一台机器上同时运行Tenable和Qualys两种安全扫描代理时，它们是否会冲突或能否和谐共存。作者旨在通过实践或调查来解答这个疑问。",
+      "tags": [
+        "security",
+        "devops"
+      ]
+    },
+    {
+      "id": "05040a9d793238a4",
+      "title": "If Europe does not support the ICC, then what good is Europe?",
+      "url": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-06T10:25:00+00:00",
+      "summary_zh": "文章批评了美国对国际刑事法院（ICC）的威胁和制裁，认为这些行为是可耻的。作者质疑，如果欧洲不支持ICC，那么其存在的价值何在，并呼吁欧洲采取行动。",
+      "tags": [
+        "culture",
+        "culture/sociology/technology"
+      ]
+    }
+  ]
+}

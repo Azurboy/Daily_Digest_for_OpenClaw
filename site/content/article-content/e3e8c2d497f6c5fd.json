@@ -1,0 +1,6 @@
+{
+  "id": "e3e8c2d497f6c5fd",
+  "title": "The Tech Stack for My First Book",
+  "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+  "content": "<p>I recently completed my first book, <a href=\"https://refactoringenglish.com/\"><em>Refactoring English</em></a>. I learned a lot in the process, but the biggest surprise was how bad software is for writing a book.</p>\n<p>When I saw other developers talk about the custom tooling they&rsquo;d built for their books, I thought, &ldquo;They got bored of writing and overengineered their tools. <em>I&rsquo;m</em> smart. I&rsquo;ll just write a simple book with boring, off-the-shelf tools.&rdquo; By the end of my book, I&rsquo;d created a custom Markdown compiler, specialized linters, a visual differ, and a build system that generated custom fonts on the fly.</p>"
+}
