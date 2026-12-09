@@ -1,0 +1,6 @@
+{
+  "id": "c5b43adbc8f5760c",
+  "title": "Announcing post-quantum signatures",
+  "url": "https://keygen.sh/blog/announcing-post-quantum-signatures/",
+  "content": "Introducing support for ML-DSA-87, a NIST-standardized post-quantum signature algorithm, alongside ECDSA P-384, for CNSA compliance."
+}
