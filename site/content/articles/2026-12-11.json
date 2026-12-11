@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-11",
+  "article_count": 39,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "1417da3a074b478c",
+      "title": "Simple Self-Sovereign OpenBadges (V3)",
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:34:23+00:00",
+      "summary_zh": "Simple Self-Sovereign OpenBadges (V3)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0f096e9a0f2ca6b6",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "author": "Mathew Duggan",
+      "feed_title": "matduggan.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:01:05+00:00",
+      "summary_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2a027f75fb1aa030",
+      "title": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:22+00:00",
+      "summary_zh": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ce7bc2762ef8ec13",
+      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "summary_zh": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d30d9777c742e108",
+      "title": "Maar waarom toch niet onze cloud?",
+      "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-11T10:45:00+00:00",
+      "summary_zh": "Maar waarom toch niet onze cloud?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fb3cbca66bd377f5",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T08:30:19+00:00",
+      "summary_zh": "Unpatched critical vulnerabilities in orjson",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "38d8d17c827e19c9",
+      "title": "Software factories should have a low output volume",
+      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Software factories should have a low output volume",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97b2f7d623d70c5d",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:29:13+00:00",
+      "summary_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4aec34f217c07087",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:17:18+00:00",
+      "summary_zh": "sqlite-utils 4.3",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8608788bddf028dd",
+      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:01:42+00:00",
+      "summary_zh": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4ec1ab263023f087",
+      "title": "iPhone Duo Is Widely Available",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:28:06+00:00",
+      "summary_zh": "iPhone Duo Is Widely Available",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "64e98a081167a73b",
+      "title": "Are we ever gonna have open source AI?",
+      "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:08:14+00:00",
+      "summary_zh": "Are we ever gonna have open source AI?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93fa967cd5534875",
+      "title": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "url": "https://simplebits.com/n/flyrail-pre-release/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:07:51+00:00",
+      "summary_zh": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2922217e148384da",
+      "title": "The Talk Show: ‘Make Oscar Sing’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T19:18:22+00:00",
+      "summary_zh": "The Talk Show: ‘Make Oscar Sing’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a836bd31bfae856e",
+      "title": "NASA’s Climate Spiral Visualization",
+      "url": "https://svs.gsfc.nasa.gov/5190/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:54:09+00:00",
+      "summary_zh": "NASA’s Climate Spiral Visualization",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3191a51e800b3bb1",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:44:21+00:00",
+      "summary_zh": "How to install an app on your Commodore 64",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e33f24b09cfedc85",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:44:21+00:00",
+      "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b35bc66362a39da2",
+      "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T16:14:33+00:00",
+      "summary_zh": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "12815399e3210418",
+      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:54:47+00:00",
+      "summary_zh": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93430833c485107b",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "author": "",
+      "feed_title": "buttondown.com/hillelwayne",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:37:33+00:00",
+      "summary_zh": "Formal Methods Theater",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "04fab7f3684754de",
+      "title": "The Structure of Technological Search",
+      "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T13:01:59+00:00",
+      "summary_zh": "The Structure of Technological Search",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "13e5a54e36969e63",
+      "title": "uvx livereload is the easiest server for testing static HTML pages",
+      "url": "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-10T12:34:29+00:00",
+      "summary_zh": "uvx livereload is the easiest server for testing static HTML pages",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d7c28f420ef6698f",
+      "title": "Video Toaster introduced December 1990",
+      "url": "https://dfarq.homeip.net/video-toaster-introduced-december-1990/?utm_source=rss&utm_medium=rss&utm_campaign=video-toaster-introduced-december-1990",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T12:00:53+00:00",
+      "summary_zh": "Video Toaster introduced December 1990",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ce7152a2fd90515e",
+      "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T09:20:33+00:00",
+      "summary_zh": "Pluralistic: Swindle or scam (10 Dec 2026)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "636c24a29654ccb3",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T07:35:15+00:00",
+      "summary_zh": "Quoting Claude Model 4",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bb18b251e7fe73bd",
+      "title": "Can we improve macOS System Settings?",
+      "url": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T02:39:00+00:00",
+      "summary_zh": "Can we improve macOS System Settings?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "24e0f6616006568a",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T01:39:20+00:00",
+      "summary_zh": "PSF Fundraiser campaign for 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5d293fcdd731a515",
+      "title": "Portal is now generally available",
+      "url": "https://keygen.sh/blog/portal-is-now-generally-available/",
+      "author": "",
+      "feed_title": "keygen.sh",
+      "category": "Blogs",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary_zh": "Portal is now generally available",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ddf64ef5f115c29f",
+      "title": "advent of places - AT&T; searchlight",
+      "url": "https://computer.rip/2026-12-10-advent-10.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary_zh": "advent of places - AT&T; searchlight",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bdc4caaf08bc9b9b",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-09T23:56:27+00:00",
+      "summary_zh": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e683f87d83324772",
+      "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-09T23:25:00+00:00",
+      "summary_zh": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1bbd1bbba6b6a80e",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-09T22:58:54+00:00",
+      "summary_zh": "datasette-llama-server-mac 1.1.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8e1f3261dca77971",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-09T22:49:53+00:00",
+      "summary_zh": "datasette-llama-server 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7f7c0a8bc035cf5f",
+      "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
+      "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-09T21:50:19+00:00",
+      "summary_zh": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0db12675e74d6e53",
+      "title": "Becoming",
+      "url": "https://blog.jim-nielsen.com/2026/becoming/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "summary_zh": "Becoming",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "22eba877e83f9044",
+      "title": "Completing a partial finite projective plane",
+      "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-09T16:18:24+00:00",
+      "summary_zh": "Completing a partial finite projective plane",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "95f3e4951ad6cd89",
+      "title": "Permanents and Products",
+      "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-09T15:55:54+00:00",
+      "summary_zh": "Permanents and Products",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bd26655ee724faa3",
+      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "summary_zh": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97bfd94628e77af2",
+      "title": "Determinant, Permanent, Immanant",
+      "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-09T13:59:50+00:00",
+      "summary_zh": "Determinant, Permanent, Immanant",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

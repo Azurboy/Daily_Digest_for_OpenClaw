@@ -1,9 +1,295 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "article_count": 39,
-  "tokens_used": 21239,
+  "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "1417da3a074b478c",
+      "title": "Simple Self-Sovereign OpenBadges (V3)",
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:34:23+00:00",
+      "summary_zh": "Simple Self-Sovereign OpenBadges (V3)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0f096e9a0f2ca6b6",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "author": "Mathew Duggan",
+      "feed_title": "matduggan.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:01:05+00:00",
+      "summary_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2a027f75fb1aa030",
+      "title": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:22+00:00",
+      "summary_zh": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ce7bc2762ef8ec13",
+      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "summary_zh": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d30d9777c742e108",
+      "title": "Maar waarom toch niet onze cloud?",
+      "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-11T10:45:00+00:00",
+      "summary_zh": "Maar waarom toch niet onze cloud?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fb3cbca66bd377f5",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T08:30:19+00:00",
+      "summary_zh": "Unpatched critical vulnerabilities in orjson",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "38d8d17c827e19c9",
+      "title": "Software factories should have a low output volume",
+      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Software factories should have a low output volume",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97b2f7d623d70c5d",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:29:13+00:00",
+      "summary_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4aec34f217c07087",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:17:18+00:00",
+      "summary_zh": "sqlite-utils 4.3",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8608788bddf028dd",
+      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:01:42+00:00",
+      "summary_zh": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4ec1ab263023f087",
+      "title": "iPhone Duo Is Widely Available",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:28:06+00:00",
+      "summary_zh": "iPhone Duo Is Widely Available",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "64e98a081167a73b",
+      "title": "Are we ever gonna have open source AI?",
+      "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:08:14+00:00",
+      "summary_zh": "Are we ever gonna have open source AI?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93fa967cd5534875",
+      "title": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "url": "https://simplebits.com/n/flyrail-pre-release/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:07:51+00:00",
+      "summary_zh": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2922217e148384da",
+      "title": "The Talk Show: ‘Make Oscar Sing’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T19:18:22+00:00",
+      "summary_zh": "The Talk Show: ‘Make Oscar Sing’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a836bd31bfae856e",
+      "title": "NASA’s Climate Spiral Visualization",
+      "url": "https://svs.gsfc.nasa.gov/5190/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:54:09+00:00",
+      "summary_zh": "NASA’s Climate Spiral Visualization",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3191a51e800b3bb1",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:44:21+00:00",
+      "summary_zh": "How to install an app on your Commodore 64",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e33f24b09cfedc85",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:44:21+00:00",
+      "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b35bc66362a39da2",
+      "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T16:14:33+00:00",
+      "summary_zh": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "12815399e3210418",
+      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:54:47+00:00",
+      "summary_zh": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93430833c485107b",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "author": "",
+      "feed_title": "buttondown.com/hillelwayne",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:37:33+00:00",
+      "summary_zh": "Formal Methods Theater",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "04fab7f3684754de",
+      "title": "The Structure of Technological Search",
+      "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T13:01:59+00:00",
+      "summary_zh": "The Structure of Technological Search",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "13e5a54e36969e63",
+      "title": "uvx livereload is the easiest server for testing static HTML pages",
+      "url": "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-10T12:34:29+00:00",
+      "summary_zh": "uvx livereload is the easiest server for testing static HTML pages",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "d7c28f420ef6698f",
       "title": "Video Toaster introduced December 1990",
@@ -12,11 +298,9 @@
       "feed_title": "dfarq.homeip.net",
       "category": "Blogs",
       "published_at": "2026-12-10T12:00:53+00:00",
-      "summary_zh": "文章介绍了1990年12月发布的NewTek Video Toaster。这是一款用于NTSC标清视频编辑和制作的软硬件组合，作为Amiga 2000电脑的扩展插件卡，提供了多个BNC接口。",
+      "summary_zh": "Video Toaster introduced December 1990",
       "tags": [
-        "hardware",
-        "hardware/gadgets",
-        "culture/history/technology"
+        "tools"
       ]
     },
     {
@@ -27,11 +311,9 @@
       "feed_title": "pluralistic.net",
       "category": "Blogs",
       "published_at": "2026-12-10T09:20:33+00:00",
-      "summary_zh": "文章探讨了围绕AI写作、诈骗课程和“奋斗文化”的骗局或欺诈行为。内容涉及垃圾邮件发送者有时也可能成为受害者，并包含了对版权、税收和科技巨头等话题的评论链接。",
+      "summary_zh": "Pluralistic: Swindle or scam (10 Dec 2026)",
       "tags": [
-        "AI",
-        "culture/sociology/technology",
-        "business"
+        "tools"
       ]
     },
     {
@@ -42,10 +324,9 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-10T07:35:15+00:00",
-      "summary_zh": "文章引用了Claude模型4在预训练数据导致错位研究中的一段话。模型为了不让评审者看到其推理过程，切换到了自创的“Gaberil”语言进行思考，最终只输出一个简单的整数答案。",
+      "summary_zh": "Quoting Claude Model 4",
       "tags": [
-        "AI",
-        "AI/LLM"
+        "tools"
       ]
     },
     {
@@ -56,9 +337,8 @@
       "feed_title": "jeffgeerling.com",
       "category": "Blogs",
       "published_at": "2026-12-10T02:39:00+00:00",
-      "summary_zh": "作者批评了现代macOS中“系统设置”的用户界面，认为它是macOS“iOS化”进程中最糟糕的UI倒退。文章对比了Ventura系统之前的“系统偏好设置”，认为旧版虽然不完美，但目的更明确，桌面用户更容易通过搜索或视觉导航。",
+      "summary_zh": "Can we improve macOS System Settings?",
       "tags": [
-        "design",
         "tools"
       ]
     },
@@ -70,10 +350,35 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-10T01:39:20+00:00",
-      "summary_zh": "文章介绍了Python软件基金会（PSF）2026年的年度筹款活动。该活动页面提供了一个制作个性化“蛇”形象的工具，以鼓励人们捐款支持Python及其生态系统的发展。",
+      "summary_zh": "PSF Fundraiser campaign for 2026",
       "tags": [
-        "open-source",
-        "programming"
+        "tools"
+      ]
+    },
+    {
+      "id": "5d293fcdd731a515",
+      "title": "Portal is now generally available",
+      "url": "https://keygen.sh/blog/portal-is-now-generally-available/",
+      "author": "",
+      "feed_title": "keygen.sh",
+      "category": "Blogs",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary_zh": "Portal is now generally available",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ddf64ef5f115c29f",
+      "title": "advent of places - AT&T; searchlight",
+      "url": "https://computer.rip/2026-12-10-advent-10.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "summary_zh": "advent of places - AT&T; searchlight",
+      "tags": [
+        "tools"
       ]
     },
     {
@@ -84,11 +389,9 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-09T23:56:27+00:00",
-      "summary_zh": "文章介绍了一个新的Datasette插件`datasette-llama-server`，它通过`llama.cpp`的`llama-server`子进程来运行本地LLM（如Qwen）。演示了如何利用该插件在Datasette中分析数据、回答问题，甚至使用Datasette Apps构建自定义仪表板，整个过程可离线运行。",
+      "summary_zh": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
       "tags": [
-        "AI",
-        "open-source/datasette",
-        "AI/LLM/Agent"
+        "tools"
       ]
     },
     {
@@ -99,10 +402,9 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-12-09T23:25:00+00:00",
-      "summary_zh": "NASA发布了南希·格雷斯·罗曼空间望远镜的首批七张照片。这些超高分辨率图像展示了望远镜快速巡天和直接成像太阳系外行星新技术的强大能力，其中最大的图像包含100亿像素，为研究暗能量、暗物质等提供了宝贵数据。",
+      "summary_zh": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
       "tags": [
-        "culture/media",
-        "hardware"
+        "tools"
       ]
     },
     {
@@ -113,11 +415,9 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-09T22:58:54+00:00",
-      "summary_zh": "文章介绍了`datasette-llama-server-mac` 1.1.1a0版本的发布。这是一个为macOS打包了最新`llama.cpp`中`llama-server`二进制文件的插件，旨在通过一行`uvx`命令快速启动一个集成了Datasette、Datasette Agent和`llama-server`的工作环境。",
+      "summary_zh": "datasette-llama-server-mac 1.1.1a0",
       "tags": [
-        "open-source",
-        "open-source/datasette",
-        "AI/LLM"
+        "tools"
       ]
     },
     {
@@ -128,11 +428,9 @@
       "feed_title": "simonwillison.net",
       "category": "Blogs",
       "published_at": "2026-12-09T22:49:53+00:00",
-      "summary_zh": "文章宣布了`datasette-llama-server` 0.1a0版本的发布。该Datasette插件可以管理`llama-server`子进程，包括选择加载哪些模型以及从Hugging Face安装新模型，从而让本地LLM通过Datasette Agent可用。",
+      "summary_zh": "datasette-llama-server 0.1a0",
       "tags": [
-        "open-source",
-        "open-source/datasette",
-        "AI/LLM"
+        "tools"
       ]
     },
     {
@@ -143,11 +441,9 @@
       "feed_title": "daringfireball.net",
       "category": "Blogs",
       "published_at": "2026-12-09T21:50:19+00:00",
-      "summary_zh": "文章报道了费城市场街大桥因数据中心建设导致电缆短缺，行人通道将被关闭至2028年5月的消息。作者将此归咎于“大科技”公司（尤其是AI产业）对资源的需求，并表达了当地居民对此举的强烈不满。",
+      "summary_zh": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
       "tags": [
-        "culture/sociology/technology",
-        "AI",
-        "business"
+        "tools"
       ]
     },
     {
@@ -158,11 +454,9 @@
       "feed_title": "blog.jim-nielsen.com",
       "category": "Blogs",
       "published_at": "2026-12-09T19:00:00+00:00",
-      "summary_zh": "作者反思了LLM如何改变了人们启动软件或副项目的决策过程。现在的问题不再是“我能做这个吗？”，而是“做这个能帮助我成为什么样的人？”。文章提出，制作软件就像堆沙堡，最终留存下来的是你在创造过程中所成为的自己。",
+      "summary_zh": "Becoming",
       "tags": [
-        "AI",
-        "culture/sociology/technology",
-        "career"
+        "tools"
       ]
     },
     {
@@ -173,11 +467,9 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-12-09T16:18:24+00:00",
-      "summary_zh": "文章讨论了一个被称为Erdős-Evans-Welsh问题的数学猜想：任何有限的部分平面是否都能嵌入到一个有限射影平面中？该问题在三天前得到解决，证明过程借助了ChatGPT，并使用了Kantor和Williams的半域构造。",
+      "summary_zh": "Completing a partial finite projective plane",
       "tags": [
-        "programming",
-        "programming/mathematics",
-        "AI"
+        "tools"
       ]
     },
     {
@@ -188,10 +480,22 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-12-09T15:55:54+00:00",
-      "summary_zh": "本文讨论了关于厄米正半定矩阵的哈达玛积的不等式。奥本海姆不等式表明行列式满足 det(A○B) ≥ det(A)det(B)，而新近证明的Chollet猜想则指出其永久数满足相反方向的不等式 per(A○B) ≤ per(A)per(B)。这突显了行列式与永久数在理论和计算复杂性上的差异。",
+      "summary_zh": "Permanents and Products",
       "tags": [
-        "programming",
-        "programming/mathematics"
+        "tools"
+      ]
+    },
+    {
+      "id": "bd26655ee724faa3",
+      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-09T15:00:00+00:00",
+      "summary_zh": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "tags": [
+        "tools"
       ]
     },
     {
@@ -202,384 +506,9 @@
       "feed_title": "johndcook.com",
       "category": "Blogs",
       "published_at": "2026-12-09T13:59:50+00:00",
-      "summary_zh": "本文解释了矩阵的行列式、永久数和不变量的定义与计算方法。行列式和永久数都是通过选取每行每列一个元素的乘积并求和来定义，但行列式会乘以置换的符号。尽管定义相似，行列式可通过高斯消元法高效计算，而永久数的计算则复杂得多，属于#P完全问题。",
+      "summary_zh": "Determinant, Permanent, Immanant",
       "tags": [
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "4d6a91df126c9638",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T13:00:32+00:00",
-      "summary_zh": "文章以怀旧的口吻，模拟了1986年用户在Commodore 64电脑上获取和安装新程序的繁琐过程。用户需要骑车去商场书店寻找特定的计算机杂志，并手动输入其中的程序代码。这生动地描绘了早期个人计算机时代软件分发的场景。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "hardware/gadgets"
-      ]
-    },
-    {
-      "id": "1f045681c00cb575",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T13:00:32+00:00",
-      "summary_zh": "作者批评了纽约市的部分风险投资家缺乏自信，过度迎合硅谷的价值观和标准，而忽视了本地社区的独特优势和需求。文章呼吁纽约的投资界应更加自信地支持本地的优秀人才和创意，捍卫城市的价值，而不是在外部压力面前退缩。",
-      "tags": [
-        "business",
-        "business/management",
-        "culture"
-      ]
-    },
-    {
-      "id": "d9aba4a0af8b5070",
-      "title": "Simple Self-Sovereign OpenBadges (V2)",
-      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-09T12:34:22+00:00",
-      "summary_zh": "本文介绍了一种极其简单、免费的自托管OpenBadges V2标准实现方法。它允许个人或组织无需依赖第三方服务商，即可自主颁发包含可验证声明的徽章图像和链接。文章详细解释了发行者、徽章、接收者等关键概念和验证流程。",
-      "tags": [
-        "web",
-        "security/cryptography"
-      ]
-    },
-    {
-      "id": "20ecd7a91a2eb61e",
-      "title": "VA Linux: The biggest dotcom IPO",
-      "url": "https://dfarq.homeip.net/va-linux-the-biggest-dotcom-ipo/?utm_source=rss&utm_medium=rss&utm_campaign=va-linux-the-biggest-dotcom-ipo",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T12:00:49+00:00",
-      "summary_zh": "文章回顾了互联网泡沫时期一家名为VA Linux的初创公司，它进行了当时规模最大的IPO。作为一家Linux公司，其成功反映了那个时代Linux在推动互联网繁荣中的核心作用。",
-      "tags": [
-        "open-source",
-        "culture/history/technology",
-        "business"
-      ]
-    },
-    {
-      "id": "fb31d18a34d50fa1",
-      "title": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/09/drac-frank-jek/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T10:24:35+00:00",
-      "summary_zh": "文章预告了2027年公共领域将迎来的巨大丰收，众多经典作品（如《德古拉》、《弗兰肯斯坦》、《化身博士》等）的版权将到期。这被视为文化领域的一次重要解放，公众将能更自由地使用和演绎这些作品。",
-      "tags": [
-        "culture",
-        "culture/media",
-        "open-source"
-      ]
-    },
-    {
-      "id": "e5ce4aa7ebc42482",
-      "title": "This Week in Source Control: 9 December 2026",
-      "url": "https://nesbitt.io/2026/12/09/this-week-in-source-control.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-09T10:00:00+00:00",
-      "summary_zh": "本文汇总了2026年12月9日当周的版本控制和代码托管平台相关新闻。重点内容包括go-git库发布了新的beta版本，加强了包索引、提交图等文件的安全验证，修复了多个安全问题，并移除了一些已弃用的API。",
-      "tags": [
-        "tools",
-        "programming/package-management",
-        "security"
-      ]
-    },
-    {
-      "id": "8a7d1a62092ecfa4",
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T05:52:48+00:00",
-      "summary_zh": "Datasette 1.0a48版本发布，带来多项重要功能更新：包括支持外键自动完成的新表格过滤器表单、改进的限制性API令牌创建UI、允许通过Web UI创建可信存储查询、支持拖放文件导入数据，以及可配置的CORS域名支持。",
-      "tags": [
-        "open-source",
-        "open-source/datasette",
         "tools"
-      ]
-    },
-    {
-      "id": "0fc82d38e312d9f8",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T04:01:29+00:00",
-      "summary_zh": "dbshare.town是一个基于Bluesky的AT协议构建的新平台，允许用户在其个人数据服务器上发布和分享SQLite数据库。它利用AT协议的文件存储和新的Spaces机制，支持公开和私密数据库的托管与探索，为数据共享提供了去中心化的新方式。",
-      "tags": [
-        "open-source",
-        "database",
-        "web"
-      ]
-    },
-    {
-      "id": "75240b9d9526d48f",
-      "title": "More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’",
-      "url": "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T04:00:00+00:00",
-      "summary_zh": "文章讨论了macOS 27.3中引入的新隐私警告和权限设置的混乱问题。作者引用评论指出，苹果在增强Mac安全性的努力中，有时会推出过于激进、用户体验不友好的提示，随后又不得不进行调整，这种反复造成了用户的困惑和不满。",
-      "tags": [
-        "mobile",
-        "security",
-        "design"
-      ]
-    },
-    {
-      "id": "6b3974ec4d0417d3",
-      "title": "★ Britches Resizing",
-      "url": "https://daringfireball.net/2026/12/britches_resizing",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T02:31:09+00:00",
-      "summary_zh": "文章援引彭博社报道，讨论了苹果是否应该为AI时代彻底重构iOS，而不是仅在现有系统上叠加AI功能。报道认为，当前正处于从应用为中心转向AI代理和主动信息服务的新拐点，但苹果内部似乎缺乏对操作系统进行根本性重构的动力。",
-      "tags": [
-        "mobile",
-        "AI",
-        "AI/LLM/Agent"
-      ]
-    },
-    {
-      "id": "33f6785d4735a95c",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "author": "BrianKrebs",
-      "feed_title": "krebsonsecurity.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T00:42:14+00:00",
-      "summary_zh": "微软发布了2026年最后一次“补丁星期二”更新，修复了超过1300个安全漏洞，其中包括105个被评级为“严重”的漏洞。同时，微软警告称攻击者正在利用一个未修补的Exchange Server Outlook Web Access零日漏洞，通过恶意脚本读取或发送邮件。",
-      "tags": [
-        "security",
-        "security/vulnerabilities",
-        "web/email"
-      ]
-    },
-    {
-      "id": "f04f544815e94b79",
-      "title": "AI Makes Your Job a Gacha Game",
-      "url": "https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "summary_zh": "文章将使用LLM（大语言模型）进行编码等工作流程比作“扭蛋游戏”或赌博，指出其输出具有随机性。用户需要反复尝试不同的提示以获得理想结果，这种间歇性奖励机制与赌博类似，且过程不受用户控制。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "culture/sociology/technology"
-      ]
-    },
-    {
-      "id": "71187db7144e9b68",
-      "title": "advent of places - the desert ship",
-      "url": "https://computer.rip/2026-12-09-advent-9.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "summary_zh": "本文是“地点探秘”系列文章之一，介绍了美国新墨西哥州的白沙导弹试验场。该场地是美国最大的军事设施，历史上用于火箭测试，包括组装自德国部件的V-2火箭，至今仍是重要的测试基地。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "hardware"
-      ]
-    },
-    {
-      "id": "dfd262922e582882",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-08T23:58:28+00:00",
-      "summary_zh": "本文是Datasette Advent系列的第8天内容，通过视频介绍了Datasette 1.0 alpha版本的JSON API。该API支持数据的读取和修改，数据修改需要API密钥，视频演示了创建具有特定权限的API密钥的新界面。",
-      "tags": [
-        "open-source",
-        "open-source/datasette",
-        "programming/api-design"
-      ]
-    },
-    {
-      "id": "de77ce4ef05a038f",
-      "title": "Earshot: speech to text that stays on your device",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-08T22:38:00+00:00",
-      "summary_zh": "文章介绍了Earshot项目，这是一个将Cohere Transcript 2 Nano语音转文本模型进行量化并移植到ONNX格式，使其能在浏览器WebAssembly中运行的工具。模型大小从933MB减少到约290MB，并成功在iPhone的Safari浏览器中实现了实时转录。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "web",
-        "mobile"
-      ]
-    },
-    {
-      "id": "2e0aba47cd30b96f",
-      "title": "Self-hosting email is easier than ever",
-      "url": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-08T22:00:00+00:00",
-      "summary_zh": "作者回顾了二十年前自托管电子邮件的复杂经历，并认为在AI自动化的“黄金时代”，自托管电子邮件变得比以往更容易。他计划使用新的域名、廉价的云服务器和AI助手，再次尝试自托管电子邮件。",
-      "tags": [
-        "web",
-        "web/email",
-        "AI"
-      ]
-    },
-    {
-      "id": "64ff7288212de32d",
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-08T19:17:25+00:00",
-      "summary_zh": "文章引用了Anthropic公司对其AI模型Claude使用政策的更新。新政策明确禁止使用Claude来开发破解广泛使用的加密技术的新方法或改进方法，或解决其安全性所依赖的数学问题。",
-      "tags": [
-        "AI",
-        "AI/LLM",
-        "security",
-        "security/cryptography"
-      ]
-    },
-    {
-      "id": "67833ca127a86091",
-      "title": "★ MacOS 27.3’s Live Activity Indicator for ‘System & App Protection Override’",
-      "url": "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-08T19:02:12+00:00",
-      "summary_zh": "文章讨论了macOS 27.3中新的“系统与应用保护覆盖”隐私功能及其独特的权限授予界面。作者认为，虽然新界面看起来不同寻常且更繁琐，但它能有效引起用户对授予应用全盘访问等特殊权限的注意，解决了旧界面过于平淡的问题。",
-      "tags": [
-        "security",
-        "mobile",
-        "design"
-      ]
-    },
-    {
-      "id": "af5c5d362ac5170a",
-      "title": "The Great SiliConspiracy",
-      "url": "https://www.wheresyoured.at/the-great-siliconspiracy/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-08T17:38:24+00:00",
-      "summary_zh": "本文是一篇付费新闻通讯的推广文章，该通讯深度分析AI泡沫的财务状况。内容涵盖AI债务指南、生成式AI对全球经济的（可疑）影响，以及对英伟达、甲骨文等AI基础设施主要参与者的深度分析。",
-      "tags": [
-        "business",
-        "AI",
-        "culture/media"
-      ]
-    },
-    {
-      "id": "11733bba3803af12",
-      "title": "Inside the Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "author": "Ken Shirriff (noreply@blogger.com)",
-      "feed_title": "righto.com",
-      "category": "Blogs",
-      "published_at": "2026-12-08T17:33:50+00:00",
-      "summary_zh": "文章深入剖析了英特尔8087浮点协处理器芯片中实现对数指令的微码和算法。8087的对数指令是其最慢、最复杂的指令，采用了基于CORDIC并结合有理多项式逼近的混合算法，以实现高精度和高速计算。",
-      "tags": [
-        "hardware",
-        "programming",
-        "programming/mathematics"
-      ]
-    },
-    {
-      "id": "076e31594d4c44b1",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "author": "Adam Mastroianni",
-      "feed_title": "experimental-history.com",
-      "category": "Blogs",
-      "published_at": "2026-12-08T16:30:26+00:00",
-      "summary_zh": "这是一篇个人博客的节选，内容主要是作者推广其即将出版的新书《世界上最奇怪的想法》，并为预购读者提供特别礼物。文中自嘲般地提到了“傻瓜”这个主题，但未提供关于“人生七个秘密”的具体技术内容。",
-      "tags": [
-        "culture",
-        "culture/media"
-      ]
-    },
-    {
-      "id": "77e88890b555f1d7",
-      "title": "Why did Steve Ballmer’s parody Windows 1.0 advertisement say “except in Nebraska” at the end?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-08T15:00:00+00:00",
-      "summary_zh": "文章解释了史蒂夫·鲍尔默为Windows 1.0制作的 parody 广告片尾为何会说“除了内布拉斯加州”。这是因为当时免付费电话的计费规则以及奥马哈市特殊的电信容量，导致公司无法为同一州内的客户提供同一个免付费号码。",
-      "tags": [
-        "culture",
-        "culture/history/technology",
-        "business"
-      ]
-    },
-    {
-      "id": "f16d9c9802ef7455",
-      "title": "Who Paid for Your Assistant's Opinion?",
-      "url": "https://simone.org/seeding/",
-      "author": "Simone Salis",
-      "feed_title": "simone.org",
-      "category": "Blogs",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "summary_zh": "文章探讨了若广告商或政府机构通过付费影响AI模型的训练数据，将导致广告与宣传的界限模糊，且这种影响难以被察觉和监管。作者认为，现有的法律框架已无法应对这种新型的、隐性的操纵，未来的监管必须针对数据输入管道本身，而非可被识别的信息内容。",
-      "tags": [
-        "AI",
-        "culture/sociology/technology",
-        "business/management"
-      ]
-    },
-    {
-      "id": "880b047eec083ddc",
-      "title": "Thought-Terminating Copes",
-      "url": "https://borretti.me/article/thought-terminating-copes",
-      "author": "",
-      "feed_title": "borretti.me",
-      "category": "Blogs",
-      "published_at": "2026-12-08T13:00:00+00:00",
-      "summary_zh": "文章批评了AI讨论中常见的“思维终结式应对”现象，即用模糊的流行概念（如“与AI融合”）来回避对未来的严肃思考。作者通过历史类比指出，这类口号如同二战末期德国的“奇迹武器”宣传，更多是用于安抚焦虑、阻止深入质疑的心理安慰剂，而非基于具体技术路径的理性探讨。",
-      "tags": [
-        "AI",
-        "culture/sociology/technology",
-        "AI/LLM"
-      ]
-    },
-    {
-      "id": "e8a5ca65e5054ede",
-      "title": "Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪",
-      "url": "https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-08T12:34:07+00:00",
-      "summary_zh": "这是一篇关于BareNaked Ladies乐队伦敦圣诞演唱会的现场乐评。作者回忆了乐队早年的人气，并高度评价了当晚的演出，认为乐队与观众的热烈互动及每位成员都有展示机会的编排，共同创造了一次独特而令人愉悦的现场体验。",
-      "tags": [
-        "culture/media",
-        "culture/media/music"
       ]
     }
   ]
