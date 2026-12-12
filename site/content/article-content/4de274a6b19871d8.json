@@ -1,0 +1,6 @@
+{
+  "id": "4de274a6b19871d8",
+  "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+  "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+  "content": "<p>I bought a <a href=\"https://link.amazon/B084Mewqt\">NanoVNA-H4</a> for RF antenna and cable testing in 2024, but I only used it occasionally—mostly because the UI felt like it was designed in the 90s, and required deep knowledge of ham radio arts just to find the chart or measurement I was looking for.</p>\n<figure class=\"insert-image\"><img alt=\"NanoVNA running its original UI\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/nanovna-original-ui.jpeg\" width=\"700\" />\n</figure>\n\n<p>The NanoVNA has useful tools like <a href=\"https://en.wikipedia.org/wiki/Smith_chart\">Smith</a> charts and <a href=\"https://www.arrl.org/files/file/Technology/tis/info/pdf/q1106037.pdf\">SWR</a> for antenna tuning, a cable length tester (using Time Domain Reflectometry, or TDR), and more—but even switching modes and calibrating the thing was disastrously confusing (at least for me).</p>"
+}

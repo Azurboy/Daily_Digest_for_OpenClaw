@@ -1,0 +1,6 @@
+{
+  "id": "f878207815694a36",
+  "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+  "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+  "content": "<figure class=\"insert-image\"><img alt=\"Dragon Labs CR-8\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/dragon-labs-cr8-hero.jpg\" width=\"700\" />\n</figure>\n\n<p>This is the Dragon Labs CR-8. It's a receive-only 8-channel SDR designed for coherent phase-aligned reception, meaning you can use it for RF direction finding (wayfinding), diversity reception, and other interesting RF experiments.</p>\n<p>The <a href=\"https://www.crowdsupply.com/dragon-labs/cr-8\">CR-8 is on Crowd Supply</a> right now for $650 (crowdfunding caveats apply), and Dragon Labs sent a board to me a few months ago for testing.</p>\n<p>But quick aside: if you're new to the world of SDR (Software Defined Radio), start with an RTL-SDR. A good starter kit with <em>one</em> radio is <a href=\"https://link.amazon/B05VNgmba\">$50 on Amazon</a>, and if you grow tired of the hobby, you won't have buyer's remorse (especially since the things are so darn useful!).</p>"
+}

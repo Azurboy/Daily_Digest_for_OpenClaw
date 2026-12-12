@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-12",
+  "article_count": 37,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "cd448a46d51a5117",
+      "title": "Reading List 12/12/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-12T13:02:22+00:00",
+      "summary_zh": "Reading List 12/12/26",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fb76b47029ba23c3",
+      "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-12T12:34:39+00:00",
+      "summary_zh": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c0d73d6906de1826",
+      "title": "Rebuilding Dallas DS1287 and similar RTC modules",
+      "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T12:00:39+00:00",
+      "summary_zh": "Rebuilding Dallas DS1287 and similar RTC modules",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "344e4e1d8aa51070",
+      "title": "This Week in Package Management: 12 December 2026",
+      "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-12T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 12 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "921bd3f501f17f11",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "summary_zh": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ba4a52074ba01104",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "summary_zh": "GPT-6.3 Astra",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ceabf40805ab1a5b",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "summary_zh": "datasette-graphql 3.2a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4de274a6b19871d8",
+      "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T21:10:00+00:00",
+      "summary_zh": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "165d20eeb3792a35",
+      "title": "‘Rebuild What, Exactly?’",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T20:29:45+00:00",
+      "summary_zh": "‘Rebuild What, Exactly?’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "43de4f57474c69f1",
+      "title": "Loud",
+      "url": "https://idiallo.com/blog/loud",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "summary_zh": "Loud",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "236da64a478cbd41",
+      "title": "re: Infecting",
+      "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "summary_zh": "re: Infecting",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0ae46be851101e1f",
+      "title": "Premium: Did SoftBank Work With Alice Huang?",
+      "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-11T17:39:12+00:00",
+      "summary_zh": "Premium: Did SoftBank Work With Alice Huang?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4c3acd940c0f00d2",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T16:43:50+00:00",
+      "summary_zh": "This Week on The Analog Antiquarian",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f878207815694a36",
+      "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "summary_zh": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "351cb2b1df9c9017",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T13:07:34+00:00",
+      "summary_zh": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1417da3a074b478c",
+      "title": "Simple Self-Sovereign OpenBadges (V3)",
+      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:34:23+00:00",
+      "summary_zh": "Simple Self-Sovereign OpenBadges (V3)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0f096e9a0f2ca6b6",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "author": "Mathew Duggan",
+      "feed_title": "matduggan.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:01:05+00:00",
+      "summary_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2a027f75fb1aa030",
+      "title": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:22+00:00",
+      "summary_zh": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ce7bc2762ef8ec13",
+      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "summary_zh": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d30d9777c742e108",
+      "title": "Maar waarom toch niet onze cloud?",
+      "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-11T10:45:00+00:00",
+      "summary_zh": "Maar waarom toch niet onze cloud?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fb3cbca66bd377f5",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T08:30:19+00:00",
+      "summary_zh": "Unpatched critical vulnerabilities in orjson",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "38d8d17c827e19c9",
+      "title": "Software factories should have a low output volume",
+      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Software factories should have a low output volume",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dbb9e542b217eb62",
+      "title": "Photos, Ready-to-Link",
+      "url": "https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos",
+      "author": "Ernie Smith",
+      "feed_title": "tedium.co",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Photos, Ready-to-Link",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "94717face91dddf9",
+      "title": "Looking at IR is good, actually",
+      "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+      "author": "",
+      "feed_title": "bernsteinbear.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Looking at IR is good, actually",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0a4b019a32d38eef",
+      "title": "advent of places - the monarch pass tram",
+      "url": "https://computer.rip/2026-12-11-advent-11.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "advent of places - the monarch pass tram",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97b2f7d623d70c5d",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:29:13+00:00",
+      "summary_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4aec34f217c07087",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:17:18+00:00",
+      "summary_zh": "sqlite-utils 4.3",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8608788bddf028dd",
+      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T23:01:42+00:00",
+      "summary_zh": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4ec1ab263023f087",
+      "title": "iPhone Duo Is Widely Available",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:28:06+00:00",
+      "summary_zh": "iPhone Duo Is Widely Available",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "64e98a081167a73b",
+      "title": "Are we ever gonna have open source AI?",
+      "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:08:14+00:00",
+      "summary_zh": "Are we ever gonna have open source AI?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93fa967cd5534875",
+      "title": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "url": "https://simplebits.com/n/flyrail-pre-release/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T22:07:51+00:00",
+      "summary_zh": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2922217e148384da",
+      "title": "The Talk Show: ‘Make Oscar Sing’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T19:18:22+00:00",
+      "summary_zh": "The Talk Show: ‘Make Oscar Sing’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a836bd31bfae856e",
+      "title": "NASA’s Climate Spiral Visualization",
+      "url": "https://svs.gsfc.nasa.gov/5190/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T18:54:09+00:00",
+      "summary_zh": "NASA’s Climate Spiral Visualization",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b35bc66362a39da2",
+      "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T16:14:33+00:00",
+      "summary_zh": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "12815399e3210418",
+      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:54:47+00:00",
+      "summary_zh": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93430833c485107b",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "author": "",
+      "feed_title": "buttondown.com/hillelwayne",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:37:33+00:00",
+      "summary_zh": "Formal Methods Theater",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "13e449655692caef",
+      "title": "What happens when you set a local value on a XAML property that has a binding?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "summary_zh": "What happens when you set a local value on a XAML property that has a binding?",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

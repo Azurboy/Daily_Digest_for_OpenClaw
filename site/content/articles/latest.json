@@ -1,9 +1,204 @@
 {
-  "date": "2026-12-11",
-  "article_count": 39,
+  "date": "2026-12-12",
+  "article_count": 37,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "cd448a46d51a5117",
+      "title": "Reading List 12/12/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121226",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-12T13:02:22+00:00",
+      "summary_zh": "Reading List 12/12/26",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fb76b47029ba23c3",
+      "title": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-12T12:34:39+00:00",
+      "summary_zh": "Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c0d73d6906de1826",
+      "title": "Rebuilding Dallas DS1287 and similar RTC modules",
+      "url": "https://dfarq.homeip.net/rebuilding-dallas-ds1287-and-similar-rtc-modules/?utm_source=rss&utm_medium=rss&utm_campaign=rebuilding-dallas-ds1287-and-similar-rtc-modules",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T12:00:39+00:00",
+      "summary_zh": "Rebuilding Dallas DS1287 and similar RTC modules",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "344e4e1d8aa51070",
+      "title": "This Week in Package Management: 12 December 2026",
+      "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-12T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 12 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "921bd3f501f17f11",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "summary_zh": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ba4a52074ba01104",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "summary_zh": "GPT-6.3 Astra",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ceabf40805ab1a5b",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "summary_zh": "datasette-graphql 3.2a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4de274a6b19871d8",
+      "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T21:10:00+00:00",
+      "summary_zh": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "165d20eeb3792a35",
+      "title": "‘Rebuild What, Exactly?’",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T20:29:45+00:00",
+      "summary_zh": "‘Rebuild What, Exactly?’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "43de4f57474c69f1",
+      "title": "Loud",
+      "url": "https://idiallo.com/blog/loud",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "summary_zh": "Loud",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "236da64a478cbd41",
+      "title": "re: Infecting",
+      "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "summary_zh": "re: Infecting",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0ae46be851101e1f",
+      "title": "Premium: Did SoftBank Work With Alice Huang?",
+      "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-11T17:39:12+00:00",
+      "summary_zh": "Premium: Did SoftBank Work With Alice Huang?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4c3acd940c0f00d2",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-11T16:43:50+00:00",
+      "summary_zh": "This Week on The Analog Antiquarian",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f878207815694a36",
+      "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "summary_zh": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "351cb2b1df9c9017",
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T13:07:34+00:00",
+      "summary_zh": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "1417da3a074b478c",
       "title": "Simple Self-Sovereign OpenBadges (V3)",
@@ -91,6 +286,45 @@
       "category": "Blogs",
       "published_at": "2026-12-11T00:00:00+00:00",
       "summary_zh": "Software factories should have a low output volume",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dbb9e542b217eb62",
+      "title": "Photos, Ready-to-Link",
+      "url": "https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos",
+      "author": "Ernie Smith",
+      "feed_title": "tedium.co",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Photos, Ready-to-Link",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "94717face91dddf9",
+      "title": "Looking at IR is good, actually",
+      "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
+      "author": "",
+      "feed_title": "bernsteinbear.com",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "Looking at IR is good, actually",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0a4b019a32d38eef",
+      "title": "advent of places - the monarch pass tram",
+      "url": "https://computer.rip/2026-12-11-advent-11.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "summary_zh": "advent of places - the monarch pass tram",
       "tags": [
         "tools"
       ]
@@ -200,32 +434,6 @@
       ]
     },
     {
-      "id": "3191a51e800b3bb1",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-10T18:44:21+00:00",
-      "summary_zh": "How to install an app on your Commodore 64",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e33f24b09cfedc85",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-10T18:44:21+00:00",
-      "summary_zh": "NYC’s venture capitalists need to love themselves",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "id": "b35bc66362a39da2",
       "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
       "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
@@ -265,248 +473,14 @@
       ]
     },
     {
-      "id": "04fab7f3684754de",
-      "title": "The Structure of Technological Search",
-      "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
-      "author": "Brian Potter",
-      "feed_title": "construction-physics.com",
-      "category": "Blogs",
-      "published_at": "2026-12-10T13:01:59+00:00",
-      "summary_zh": "The Structure of Technological Search",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "13e5a54e36969e63",
-      "title": "uvx livereload is the easiest server for testing static HTML pages",
-      "url": "https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-10T12:34:29+00:00",
-      "summary_zh": "uvx livereload is the easiest server for testing static HTML pages",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d7c28f420ef6698f",
-      "title": "Video Toaster introduced December 1990",
-      "url": "https://dfarq.homeip.net/video-toaster-introduced-december-1990/?utm_source=rss&utm_medium=rss&utm_campaign=video-toaster-introduced-december-1990",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T12:00:53+00:00",
-      "summary_zh": "Video Toaster introduced December 1990",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ce7152a2fd90515e",
-      "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T09:20:33+00:00",
-      "summary_zh": "Pluralistic: Swindle or scam (10 Dec 2026)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "636c24a29654ccb3",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T07:35:15+00:00",
-      "summary_zh": "Quoting Claude Model 4",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bb18b251e7fe73bd",
-      "title": "Can we improve macOS System Settings?",
-      "url": "https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-10T02:39:00+00:00",
-      "summary_zh": "Can we improve macOS System Settings?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "24e0f6616006568a",
-      "title": "PSF Fundraiser campaign for 2026",
-      "url": "https://simonwillison.net/2026/Dec/10/donate/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T01:39:20+00:00",
-      "summary_zh": "PSF Fundraiser campaign for 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5d293fcdd731a515",
-      "title": "Portal is now generally available",
-      "url": "https://keygen.sh/blog/portal-is-now-generally-available/",
-      "author": "",
-      "feed_title": "keygen.sh",
-      "category": "Blogs",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "summary_zh": "Portal is now generally available",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ddf64ef5f115c29f",
-      "title": "advent of places - AT&T; searchlight",
-      "url": "https://computer.rip/2026-12-10-advent-10.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "summary_zh": "advent of places - AT&T; searchlight",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bdc4caaf08bc9b9b",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T23:56:27+00:00",
-      "summary_zh": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e683f87d83324772",
-      "title": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
-      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T23:25:00+00:00",
-      "summary_zh": "NASA Releases First Photos From Nancy Grace Roman Space Telescope",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1bbd1bbba6b6a80e",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T22:58:54+00:00",
-      "summary_zh": "datasette-llama-server-mac 1.1.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8e1f3261dca77971",
-      "title": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T22:49:53+00:00",
-      "summary_zh": "datasette-llama-server 0.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7f7c0a8bc035cf5f",
-      "title": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
-      "url": "https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-09T21:50:19+00:00",
-      "summary_zh": "Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "0db12675e74d6e53",
-      "title": "Becoming",
-      "url": "https://blog.jim-nielsen.com/2026/becoming/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "summary_zh": "Becoming",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "22eba877e83f9044",
-      "title": "Completing a partial finite projective plane",
-      "url": "https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T16:18:24+00:00",
-      "summary_zh": "Completing a partial finite projective plane",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "95f3e4951ad6cd89",
-      "title": "Permanents and Products",
-      "url": "https://www.johndcook.com/blog/2026/12/09/permanents-and-products/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T15:55:54+00:00",
-      "summary_zh": "Permanents and Products",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bd26655ee724faa3",
-      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+      "id": "13e449655692caef",
+      "title": "What happens when you set a local value on a XAML property that has a binding?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
       "author": "Raymond Chen",
       "feed_title": "devblogs.microsoft.com/oldnewthing",
       "category": "Blogs",
-      "published_at": "2026-12-09T15:00:00+00:00",
-      "summary_zh": "Why was the undefined opcode fault defined as a fault rather than a trap?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "97bfd94628e77af2",
-      "title": "Determinant, Permanent, Immanant",
-      "url": "https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-09T13:59:50+00:00",
-      "summary_zh": "Determinant, Permanent, Immanant",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "summary_zh": "What happens when you set a local value on a XAML property that has a binding?",
       "tags": [
         "tools"
       ]
