@@ -1,9 +1,113 @@
 {
-  "date": "2026-12-12",
-  "article_count": 37,
+  "date": "2026-12-13",
+  "article_count": 29,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "54b8622a547098b5",
+      "title": "Software bugs are socially constructed",
+      "url": "https://seangoedecke.com/software-bugs-are-socially-constructed/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "summary_zh": "Software bugs are socially constructed",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "809d5ea15c65ed5e",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T23:54:53+00:00",
+      "summary_zh": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9fdbd5802e16af95",
+      "title": "Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T23:39:16+00:00",
+      "summary_zh": "Copilot Money",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4c67cf659ca71700",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T23:35:39+00:00",
+      "summary_zh": "datasette-auth-atproto 0.1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7419c64033673197",
+      "title": "ERH and abc",
+      "url": "https://www.johndcook.com/blog/2026/12/12/erh-and-abc/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-12T22:50:46+00:00",
+      "summary_zh": "ERH and abc",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ff8fa179692bb3b8",
+      "title": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T19:18:41+00:00",
+      "summary_zh": "SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1ec07386e92e9fc0",
+      "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/12/vaderism/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T19:01:54+00:00",
+      "summary_zh": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "79f77ff6a123782c",
+      "title": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+      "url": "https://2007.mobile/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-12T18:16:19+00:00",
+      "summary_zh": "Original 2007 iPhone OS 1.0, Emulated on the Web",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "cd448a46d51a5117",
       "title": "Reading List 12/12/26",
@@ -52,6 +156,32 @@
       "category": "Blogs",
       "published_at": "2026-12-12T10:00:00+00:00",
       "summary_zh": "This Week in Package Management: 12 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7ca3e87ea2e61044",
+      "title": "Debugging Routers",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "author": "Armin Ronacher",
+      "feed_title": "lucumr.pocoo.org",
+      "category": "Blogs",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "summary_zh": "Debugging Routers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b08b1443d225c5ee",
+      "title": "advent of places - the vermilion plains",
+      "url": "https://computer.rip/2026-12-12-advent-12.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-12T00:00:00+00:00",
+      "summary_zh": "advent of places - the vermilion plains",
       "tags": [
         "tools"
       ]
@@ -247,240 +377,6 @@
       "category": "Blogs",
       "published_at": "2026-12-11T12:00:00+00:00",
       "summary_zh": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d30d9777c742e108",
-      "title": "Maar waarom toch niet onze cloud?",
-      "url": "https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/",
-      "author": "",
-      "feed_title": "berthub.eu",
-      "category": "Blogs",
-      "published_at": "2026-12-11T10:45:00+00:00",
-      "summary_zh": "Maar waarom toch niet onze cloud?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fb3cbca66bd377f5",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T08:30:19+00:00",
-      "summary_zh": "Unpatched critical vulnerabilities in orjson",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "38d8d17c827e19c9",
-      "title": "Software factories should have a low output volume",
-      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "summary_zh": "Software factories should have a low output volume",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dbb9e542b217eb62",
-      "title": "Photos, Ready-to-Link",
-      "url": "https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos",
-      "author": "Ernie Smith",
-      "feed_title": "tedium.co",
-      "category": "Blogs",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "summary_zh": "Photos, Ready-to-Link",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "94717face91dddf9",
-      "title": "Looking at IR is good, actually",
-      "url": "https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss",
-      "author": "",
-      "feed_title": "bernsteinbear.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "summary_zh": "Looking at IR is good, actually",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "0a4b019a32d38eef",
-      "title": "advent of places - the monarch pass tram",
-      "url": "https://computer.rip/2026-12-11-advent-11.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "summary_zh": "advent of places - the monarch pass tram",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "97b2f7d623d70c5d",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T23:29:13+00:00",
-      "summary_zh": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4aec34f217c07087",
-      "title": "sqlite-utils 4.3",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T23:17:18+00:00",
-      "summary_zh": "sqlite-utils 4.3",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8608788bddf028dd",
-      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T23:01:42+00:00",
-      "summary_zh": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4ec1ab263023f087",
-      "title": "iPhone Duo Is Widely Available",
-      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T22:28:06+00:00",
-      "summary_zh": "iPhone Duo Is Widely Available",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "64e98a081167a73b",
-      "title": "Are we ever gonna have open source AI?",
-      "url": "https://idiallo.com/byte-size/where-is-open-source-ai",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-10T22:08:14+00:00",
-      "summary_zh": "Are we ever gonna have open source AI?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "93fa967cd5534875",
-      "title": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
-      "url": "https://simplebits.com/n/flyrail-pre-release/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T22:07:51+00:00",
-      "summary_zh": "Flyrail — New (Pre-Release) Font by Dan Cederholm",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2922217e148384da",
-      "title": "The Talk Show: ‘Make Oscar Sing’",
-      "url": "https://daringfireball.net/thetalkshow/2026/12/04/ep-459",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T19:18:22+00:00",
-      "summary_zh": "The Talk Show: ‘Make Oscar Sing’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a836bd31bfae856e",
-      "title": "NASA’s Climate Spiral Visualization",
-      "url": "https://svs.gsfc.nasa.gov/5190/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T18:54:09+00:00",
-      "summary_zh": "NASA’s Climate Spiral Visualization",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b35bc66362a39da2",
-      "title": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
-      "url": "https://daringfireball.net/linked/2026/12/05/chatgpt-classic-looking-for-replacement",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T16:14:33+00:00",
-      "summary_zh": "You Can ‘Swipe Up’ to Dismiss ChatGPT Classic’s Daily Dickover",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "12815399e3210418",
-      "title": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-10T15:54:47+00:00",
-      "summary_zh": "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "93430833c485107b",
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "author": "",
-      "feed_title": "buttondown.com/hillelwayne",
-      "category": "Blogs",
-      "published_at": "2026-12-10T15:37:33+00:00",
-      "summary_zh": "Formal Methods Theater",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "13e449655692caef",
-      "title": "What happens when you set a local value on a XAML property that has a binding?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "summary_zh": "What happens when you set a local value on a XAML property that has a binding?",
       "tags": [
         "tools"
       ]
