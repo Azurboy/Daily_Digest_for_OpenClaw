@@ -1,9 +1,126 @@
 {
-  "date": "2026-12-13",
-  "article_count": 29,
+  "date": "2026-12-14",
+  "article_count": 24,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "f5f41c1be094c66d",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-14T08:30:00+00:00",
+      "summary_zh": "I Already Had OpenSSH",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f95c27d3864091cd",
+      "title": "A Brief History of Modern AI Systems",
+      "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+      "author": "Bradford Morgan White",
+      "feed_title": "abortretry.fail",
+      "category": "Blogs",
+      "published_at": "2026-12-14T03:24:44+00:00",
+      "summary_zh": "A Brief History of Modern AI Systems",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9d35743a556c5e15",
+      "title": "Bound a function, bound its series coefficients",
+      "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-14T01:32:00+00:00",
+      "summary_zh": "Bound a function, bound its series coefficients",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "18236e1bbaabaed1",
+      "title": "Feed readers have colossal screaming design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "author": "dynomight",
+      "feed_title": "dynomight.net",
+      "category": "Blogs",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "summary_zh": "Feed readers have colossal screaming design issues",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c7705fb4ece042b3",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-13T23:45:15+00:00",
+      "summary_zh": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e778e8e8502a35e8",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "summary_zh": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8f11c2da09494dea",
+      "title": "Absorbing Friction For Others",
+      "url": "https://blog.jim-nielsen.com/2026/absorbing-friction/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-13T19:00:00+00:00",
+      "summary_zh": "Absorbing Friction For Others",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1f4ad43d2542958e",
+      "title": "RSS to LinkedIn",
+      "url": "https://shkspr.mobi/blog/2026/12/rss-to-linkedin/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-13T12:34:17+00:00",
+      "summary_zh": "RSS to LinkedIn",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b7593add0b89e198",
+      "title": "Connect electric train track easily with simple tools",
+      "url": "https://dfarq.homeip.net/connect-electric-train-track-easily-with-simple-tools/?utm_source=rss&utm_medium=rss&utm_campaign=connect-electric-train-track-easily-with-simple-tools",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-13T12:00:24+00:00",
+      "summary_zh": "Connect electric train track easily with simple tools",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "54b8622a547098b5",
       "title": "Software bugs are socially constructed",
@@ -13,6 +130,58 @@
       "category": "Blogs",
       "published_at": "2026-12-13T00:00:00+00:00",
       "summary_zh": "Software bugs are socially constructed",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6a960424b57126e1",
+      "title": "AI cyberattacks will be good for software engineers",
+      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "summary_zh": "AI cyberattacks will be good for software engineers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "82ade600dd1145db",
+      "title": "Bullying works",
+      "url": "https://xeiaso.net/blog/2026/bullying-works/",
+      "author": "",
+      "feed_title": "xeiaso.net",
+      "category": "Blogs",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "summary_zh": "Bullying works",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4a556f532d07338a",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "author": "Armin Ronacher",
+      "feed_title": "lucumr.pocoo.org",
+      "category": "Blogs",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "summary_zh": "A Language For Nobody",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "76d8d193d4720985",
+      "title": "advent of places - sun sites",
+      "url": "https://computer.rip/2026-12-13-advent-13.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-13T00:00:00+00:00",
+      "summary_zh": "advent of places - sun sites",
       "tags": [
         "tools"
       ]
@@ -143,240 +312,6 @@
       "category": "Blogs",
       "published_at": "2026-12-12T12:00:39+00:00",
       "summary_zh": "Rebuilding Dallas DS1287 and similar RTC modules",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "344e4e1d8aa51070",
-      "title": "This Week in Package Management: 12 December 2026",
-      "url": "https://nesbitt.io/2026/12/12/this-week-in-package-management.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-12T10:00:00+00:00",
-      "summary_zh": "This Week in Package Management: 12 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7ca3e87ea2e61044",
-      "title": "Debugging Routers",
-      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
-      "author": "Armin Ronacher",
-      "feed_title": "lucumr.pocoo.org",
-      "category": "Blogs",
-      "published_at": "2026-12-12T00:00:00+00:00",
-      "summary_zh": "Debugging Routers",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b08b1443d225c5ee",
-      "title": "advent of places - the vermilion plains",
-      "url": "https://computer.rip/2026-12-12-advent-12.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-12T00:00:00+00:00",
-      "summary_zh": "advent of places - the vermilion plains",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "921bd3f501f17f11",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T23:52:35+00:00",
-      "summary_zh": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ba4a52074ba01104",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T22:30:41+00:00",
-      "summary_zh": "GPT-6.3 Astra",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ceabf40805ab1a5b",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T21:16:05+00:00",
-      "summary_zh": "datasette-graphql 3.2a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4de274a6b19871d8",
-      "title": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
-      "url": "https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T21:10:00+00:00",
-      "summary_zh": "Flashing the NanoVNA DipStick Firmware for a modern VNA UI",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "165d20eeb3792a35",
-      "title": "‘Rebuild What, Exactly?’",
-      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T20:29:45+00:00",
-      "summary_zh": "‘Rebuild What, Exactly?’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "43de4f57474c69f1",
-      "title": "Loud",
-      "url": "https://idiallo.com/blog/loud",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "summary_zh": "Loud",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "236da64a478cbd41",
-      "title": "re: Infecting",
-      "url": "https://blog.jim-nielsen.com/2026/re-infecting/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "summary_zh": "re: Infecting",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "0ae46be851101e1f",
-      "title": "Premium: Did SoftBank Work With Alice Huang?",
-      "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-11T17:39:12+00:00",
-      "summary_zh": "Premium: Did SoftBank Work With Alice Huang?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4c3acd940c0f00d2",
-      "title": "This Week on The Analog Antiquarian",
-      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/",
-      "author": "Jimmy Maher",
-      "feed_title": "filfre.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T16:43:50+00:00",
-      "summary_zh": "This Week on The Analog Antiquarian",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f878207815694a36",
-      "title": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
-      "url": "https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T15:00:00+00:00",
-      "summary_zh": "Dragon Labs CR-8 8-channel SDR is great for RF experiments",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "351cb2b1df9c9017",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "author": "BrianKrebs",
-      "feed_title": "krebsonsecurity.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T13:07:34+00:00",
-      "summary_zh": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1417da3a074b478c",
-      "title": "Simple Self-Sovereign OpenBadges (V3)",
-      "url": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-11T12:34:23+00:00",
-      "summary_zh": "Simple Self-Sovereign OpenBadges (V3)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "0f096e9a0f2ca6b6",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "author": "Mathew Duggan",
-      "feed_title": "matduggan.com",
-      "category": "Blogs",
-      "published_at": "2026-12-11T12:01:05+00:00",
-      "summary_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2a027f75fb1aa030",
-      "title": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
-      "url": "https://dfarq.homeip.net/65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more/?utm_source=rss&utm_medium=rss&utm_campaign=65c816-cpu-the-chip-in-the-apple-iigs-snes-and-more",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-11T12:00:22+00:00",
-      "summary_zh": "65c816 CPU: The chip in the Apple IIgs, SNES, and more",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ce7bc2762ef8ec13",
-      "title": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
-      "url": "https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-11T12:00:00+00:00",
-      "summary_zh": "Package Management Devroom at FOSDEM 2027: Schedule Announced",
       "tags": [
         "tools"
       ]
