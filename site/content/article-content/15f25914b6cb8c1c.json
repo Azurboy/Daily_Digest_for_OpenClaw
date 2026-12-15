@@ -1,0 +1,6 @@
+{
+  "id": "15f25914b6cb8c1c",
+  "title": "Major Generalization of Fermat’s Theorem",
+  "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
+  "content": "<p>Let <em>x</em>, <em>y</em>, and <em>z</em> be positive integers and <em>i</em>, <em>j</em>, and <em>k</em> be integers ≥ 3. then if</p>\n<p style=\"padding-left: 40px;\"><em>x</em><sup><em>i</em></sup> + <em>y</em><sup><em>j</em></sup> = <em>z</em><sup><em>k</em></sup></p>\n<p>then <em>x</em>, <em>y</em>, and <em>z</em> have a common prime factor.</p>\n<p>This is Theorem 1.1 of a <a href=\"https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf\">paper</a> published yesterday by OpenAI, proving what was formerly Beal&#8217;s conjecture.</p>\n<p>Fermat&#8217;s last theorem is the special case <em>i</em> = <em>j</em> = <em>k</em>.</p>\n<p>Note that the theorem above does not say that the equation has no solutions. For example,</p>\n<p style=\"padding-left: 40px;\">2<sup>3</sup> + 2<sup>3</sup> = 2<sup>4</sup>,</p>\n<p>but obviously each term is divisible by 2.</p>The post <a href=\"https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/\">Major Generalization of Fermat’s Theorem</a> first appeared on <a href=\"https://www.johndcook.com/blog\">John D. Cook</a>."
+}

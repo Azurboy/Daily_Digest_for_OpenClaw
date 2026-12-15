@@ -1,0 +1,6 @@
+{
+  "id": "b7dc08b9e66e960c",
+  "title": "New sphere packing result",
+  "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
+  "content": "<p>Optimal <strong>lattice</strong> sphere packings are known for dimensions 1 through 8 and in dimension 24, but in some dimensions it is unknown whether an <strong>irregular</strong> (i.e. non-lattice) packing can do better.</p>\n<p>A new <a href=\"https://hexagonmath.org/2612.02146\">paper</a> by Kevin Li claims to prove that the best lattice sphere packing in 4 dimensions is in fact optimal. All irregular packings are less efficient.</p>\n<p>The best lattice packings in dimensions 1–4, 8, and 24 are optimal. We don&#8217;t know yet for dimensions 5, 6, and 7.</p>\n<p>&nbsp;</p>\n<p><strong>Related post</strong>: <a href=\"https://www.johndcook.com/blog/2026/08/13/hadamard-sphere-packing/\">Hadamard codes and sphere packing</a></p>The post <a href=\"https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/\">New sphere packing result</a> first appeared on <a href=\"https://www.johndcook.com/blog\">John D. Cook</a>."
+}

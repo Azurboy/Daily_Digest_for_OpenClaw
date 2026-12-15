@@ -1,0 +1,6 @@
+{
+  "id": "fd959265dffa2415",
+  "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+  "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+  "content": "<p>I recently acquired an Xserve RAID through Facebook Marketplace. Along with it I got two mostly functional Intel Xserves, spare (brand new) Xserve motherboards<sup id=\"fnref:1\"><a class=\"footnote-ref\" href=\"#fn:1\">1</a></sup>, spare power supplies, IDE 'Deathstar' hard drives, and even a spare Xserve RAID Battery Module (Apple P/N 620-2743):</p>\n<figure class=\"insert-image\"><img alt=\"Xserve RAID Battery Module\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/xserve-raid-battery-module.jpeg\" width=\"700\" />\n</figure>\n\n<p>The Xserve RAID booted up just fine, though one of the 10 installed IDE HDDs had a ton of errors, so I'll replace that eventually. One of the two batteries had a red status LED, so I replaced it with the brand new spare.</p>"
+}
