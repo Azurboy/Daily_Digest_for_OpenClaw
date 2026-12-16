@@ -1,0 +1,6 @@
+{
+  "id": "b0c7c451e8732056",
+  "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+  "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+  "content": "<p>Over the weekend, I noticed a few new 'macOS on Raspberry Pi' projects in my feeds, most notably <a href=\"https://github.com/yrlmz14/MacOS-on-Raspberry-Pi\">MacOS-on-Raspberry-Pi</a> and <a href=\"https://github.com/Cam396/ProjectMalum\">ProjectMalum</a>.</p>\n<p>I've seen plenty of emulator-based approaches to running one OS on a device it doesn't support, so even though it is technically interesting, I didn't pursue testing the former project, as it is based on <a href=\"https://github.com/tiann/iDroid\">iDroid</a> and runs macOS within a stripped-down HLE (High-Level Emulation) layer.</p>\n<figure class=\"insert-image\"><img alt=\"Pi 5 ProjectMalum running macOS 27.2\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/pi-5-macos-malum.jpg\" width=\"700\" />\n</figure>\n\n<p>Instead, I spent a couple days tinkering with ProjectMalum, and at the end, had a functional, though <em>very</em> sluggish macOS 27.2 install booting natively on the Pi, with Metal GPU acceleration through the Pi's VideoCore VII iGPU.</p>"
+}

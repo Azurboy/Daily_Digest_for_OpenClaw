@@ -1,9 +1,139 @@
 {
-  "date": "2026-12-15",
-  "article_count": 36,
+  "date": "2026-12-16",
+  "article_count": 47,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "904038a4f33e7c5b",
+      "title": "This Week in Source Control: 16 December 2026",
+      "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "summary_zh": "This Week in Source Control: 16 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "88d95fea3b9c0691",
+      "title": "IT, gehacked worden via AI, digitale autonomie",
+      "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-16T08:45:00+00:00",
+      "summary_zh": "IT, gehacked worden via AI, digitale autonomie",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b84ea4c7f761c909",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T05:30:37+00:00",
+      "summary_zh": "datasette 1.0a49",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b0c7c451e8732056",
+      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+      "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-16T03:50:00+00:00",
+      "summary_zh": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9f8fa196a1f04f68",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-16T03:00:29+00:00",
+      "summary_zh": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "03c9bd64c7051991",
+      "title": "New discrete logarithm algorithm for elliptic curves",
+      "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-16T00:25:31+00:00",
+      "summary_zh": "New discrete logarithm algorithm for elliptic curves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9ffe27ef094a6aa3",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "summary_zh": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4f2db7d58c6615c9",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "summary_zh": "datasette-agent-sandbox-sprites 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a6468020bf9802ab",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T22:50:58+00:00",
+      "summary_zh": "datasette-agent-sandbox 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "185080442fe29985",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T22:27:05+00:00",
+      "summary_zh": "datasette-secrets 0.3a1",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "3191a51e800b3bb1",
       "title": "How to install an app on your Commodore 64",
@@ -11,7 +141,7 @@
       "author": "",
       "feed_title": "anildash.com",
       "category": "Blogs",
-      "published_at": "2026-12-15T17:47:19+00:00",
+      "published_at": "2026-12-15T21:36:56+00:00",
       "summary_zh": "How to install an app on your Commodore 64",
       "tags": [
         "tools"
@@ -24,8 +154,60 @@
       "author": "",
       "feed_title": "anildash.com",
       "category": "Blogs",
-      "published_at": "2026-12-15T17:47:19+00:00",
+      "published_at": "2026-12-15T21:36:56+00:00",
       "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f30b970c08f36744",
+      "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/15/hoa/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T21:31:16+00:00",
+      "summary_zh": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6c5f3460d27134d2",
+      "title": "Apple Begins Mac Mini Final Assembly in Houston",
+      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T19:50:58+00:00",
+      "summary_zh": "Apple Begins Mac Mini Final Assembly in Houston",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ed064f42c35422c1",
+      "title": "re: Motivated Explanations",
+      "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-15T19:00:00+00:00",
+      "summary_zh": "re: Motivated Explanations",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fcb71d16c784e35e",
+      "title": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
+      "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T18:26:01+00:00",
+      "summary_zh": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
       "tags": [
         "tools"
       ]
@@ -52,6 +234,19 @@
       "category": "Blogs",
       "published_at": "2026-12-15T16:05:21+00:00",
       "summary_zh": "Introducing Pwned Rewind: Your Data Breach History in Review",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "74d255a1c32cdbed",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-15T15:58:40+00:00",
+      "summary_zh": "Ask HN: How do I stop getting dumber",
       "tags": [
         "tools"
       ]
@@ -104,6 +299,19 @@
       "category": "Blogs",
       "published_at": "2026-12-15T13:15:56+00:00",
       "summary_zh": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e5601b0112068c73",
+      "title": "Gadget Review: Thermal Master's THOR ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-15T12:34:56+00:00",
+      "summary_zh": "Gadget Review: Thermal Master's THOR ★★★★☆",
       "tags": [
         "tools"
       ]
@@ -182,6 +390,19 @@
       "category": "Blogs",
       "published_at": "2026-12-15T00:00:00+00:00",
       "summary_zh": "You can have power over AI’s presence in your life",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "426e231f8d2849a4",
+      "title": "advent of places - the glass beach",
+      "url": "https://computer.rip/2026-12-15-advent-15.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "summary_zh": "advent of places - the glass beach",
       "tags": [
         "tools"
       ]
@@ -330,6 +551,19 @@
       ]
     },
     {
+      "id": "cfd39dc921c9adae",
+      "title": "Why didn’t Explorer automatically clean up broken notification icons?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "summary_zh": "Why didn’t Explorer automatically clean up broken notification icons?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "3c817aab5ac281f9",
       "title": "Asymptotic of Asymptotic Coefficients",
       "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
@@ -356,6 +590,19 @@
       ]
     },
     {
+      "id": "460b72585b0742cd",
+      "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-14T12:34:44+00:00",
+      "summary_zh": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "6d8f7b7a8ca681dc",
       "title": "How Jeff Bruette trolled his boss, Jack Tramiel",
       "url": "https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel",
@@ -364,110 +611,6 @@
       "category": "Blogs",
       "published_at": "2026-12-14T12:00:00+00:00",
       "summary_zh": "How Jeff Bruette trolled his boss, Jack Tramiel",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f5f41c1be094c66d",
-      "title": "I Already Had OpenSSH",
-      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
-      "author": "Stefano Marinelli",
-      "feed_title": "it-notes.dragas.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T08:30:00+00:00",
-      "summary_zh": "I Already Had OpenSSH",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f95c27d3864091cd",
-      "title": "A Brief History of Modern AI Systems",
-      "url": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
-      "author": "Bradford Morgan White",
-      "feed_title": "abortretry.fail",
-      "category": "Blogs",
-      "published_at": "2026-12-14T03:24:44+00:00",
-      "summary_zh": "A Brief History of Modern AI Systems",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9d35743a556c5e15",
-      "title": "Bound a function, bound its series coefficients",
-      "url": "https://www.johndcook.com/blog/2026/12/13/krzyz/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T01:32:00+00:00",
-      "summary_zh": "Bound a function, bound its series coefficients",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "18236e1bbaabaed1",
-      "title": "Feed readers have colossal screaming design issues",
-      "url": "https://dynomight.net/feed-readers/",
-      "author": "dynomight",
-      "feed_title": "dynomight.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "summary_zh": "Feed readers have colossal screaming design issues",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4112967e394a72f1",
-      "title": "advent of places - la merced del pueblo de chilili",
-      "url": "https://computer.rip/2026-12-14-advent-14.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "summary_zh": "advent of places - la merced del pueblo de chilili",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c7705fb4ece042b3",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-13T23:45:15+00:00",
-      "summary_zh": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e778e8e8502a35e8",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-13T22:16:51+00:00",
-      "summary_zh": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8f11c2da09494dea",
-      "title": "Absorbing Friction For Others",
-      "url": "https://blog.jim-nielsen.com/2026/absorbing-friction/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-13T19:00:00+00:00",
-      "summary_zh": "Absorbing Friction For Others",
       "tags": [
         "tools"
       ]
