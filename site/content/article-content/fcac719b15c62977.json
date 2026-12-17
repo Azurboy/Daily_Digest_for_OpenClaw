@@ -1,0 +1,6 @@
+{
+  "id": "fcac719b15c62977",
+  "title": "A Lean introduction to dependent types",
+  "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+  "content": "<p>This post is a brief introduction to <a class=\"reference external\" href=\"https://en.wikipedia.org/wiki/Dependent_type\">dependent types</a>,\nusing Lean 4. This topic is very deep, and the goal of the\npost is just to provide a brief taste with a bit of motivation for why such\ncapabilities are useful. I hope to elaborate on these subjects much more …</p>"
+}

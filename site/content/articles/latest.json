@@ -1,9 +1,139 @@
 {
-  "date": "2026-12-16",
-  "article_count": 47,
+  "date": "2026-12-17",
+  "article_count": 38,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "fcac719b15c62977",
+      "title": "A Lean introduction to dependent types",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "author": "Eli Bendersky",
+      "feed_title": "eli.thegreenplace.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T01:56:00+00:00",
+      "summary_zh": "A Lean introduction to dependent types",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3c7778c1c260bd4c",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T23:54:15+00:00",
+      "summary_zh": "Datasette Enrichments (Datasette Advent Day 16)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3fce5f4bf46a5d05",
+      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T23:46:41+00:00",
+      "summary_zh": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f62a50479ca50cd1",
+      "title": "Pluralistic: More of something worse (16 Dec 2026)",
+      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+      "author": "Cory Doctorow",
+      "feed_title": "pluralistic.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T22:54:32+00:00",
+      "summary_zh": "Pluralistic: More of something worse (16 Dec 2026)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3c7778c1c260bd4c",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T22:37:40+00:00",
+      "summary_zh": "datasette-enrichments 0.7a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97b54fc9f57a3373",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T22:17:40+00:00",
+      "summary_zh": "xkcd 3338: Internet Friends",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7d6b64d973da6289",
+      "title": "Apple + Micron, Sitting in a Tree",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T16:40:53+00:00",
+      "summary_zh": "Apple + Micron, Sitting in a Tree",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7ba05cd5e5d14979",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T16:35:00+00:00",
+      "summary_zh": "California Brown Pelican",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "81460fdccd766947",
+      "title": "Variable Tab Widths in Pure CSS",
+      "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-16T12:34:01+00:00",
+      "summary_zh": "Variable Tab Widths in Pure CSS",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e4db041365b806fc",
+      "title": "What happened to 3dfx",
+      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss&utm_medium=rss&utm_campaign=why-3dfx-failed-in-the-year-2000",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-16T12:00:55+00:00",
+      "summary_zh": "What happened to 3dfx",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "904038a4f33e7c5b",
       "title": "This Week in Source Control: 16 December 2026",
@@ -19,13 +149,13 @@
     },
     {
       "id": "88d95fea3b9c0691",
-      "title": "IT, gehacked worden via AI, digitale autonomie",
+      "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
       "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
       "author": "",
       "feed_title": "berthub.eu",
       "category": "Blogs",
       "published_at": "2026-12-16T08:45:00+00:00",
-      "summary_zh": "IT, gehacked worden via AI, digitale autonomie",
+      "summary_zh": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
       "tags": [
         "tools"
       ]
@@ -78,6 +208,19 @@
       "category": "Blogs",
       "published_at": "2026-12-16T00:25:31+00:00",
       "summary_zh": "New discrete logarithm algorithm for elliptic curves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dfa8dbe51b96c363",
+      "title": "Anthropic has a new remote browser in Claude",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "author": "martin@martinalderson.com (Martin Alderson)",
+      "feed_title": "martinalderson.com",
+      "category": "Blogs",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "summary_zh": "Anthropic has a new remote browser in Claude",
       "tags": [
         "tools"
       ]
@@ -278,6 +421,19 @@
       ]
     },
     {
+      "id": "5b83771c113800cc",
+      "title": "The case of the bug that caused network cards to catch fire, literally",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "summary_zh": "The case of the bug that caused network cards to catch fire, literally",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "15f25914b6cb8c1c",
       "title": "Major Generalization of Fermat’s Theorem",
       "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
@@ -338,279 +494,6 @@
       "category": "Blogs",
       "published_at": "2026-12-15T05:00:00+00:00",
       "summary_zh": "Technofeudalism",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1747448e162be7ad",
-      "title": "New discrete logarithm algorithm",
-      "url": "https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T02:00:05+00:00",
-      "summary_zh": "New discrete logarithm algorithm",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "353e31bbeeac0f4b",
-      "title": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
-      "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
-      "author": "Daring Fireball Department of Commerce",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T01:14:14+00:00",
-      "summary_zh": "[Sponsor] WorkOS: Give AI Agents Their Own Identity",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "6aeea5b121aeb21a",
-      "title": "By the Way, Those Siri AI By-the-Way’s Suck",
-      "url": "https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T01:05:24+00:00",
-      "summary_zh": "By the Way, Those Siri AI By-the-Way’s Suck",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "125571b4f0f8a0db",
-      "title": "You can have power over AI’s presence in your life",
-      "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "summary_zh": "You can have power over AI’s presence in your life",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "426e231f8d2849a4",
-      "title": "advent of places - the glass beach",
-      "url": "https://computer.rip/2026-12-15-advent-15.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-15T00:00:00+00:00",
-      "summary_zh": "advent of places - the glass beach",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3d130829cffe16e6",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T23:52:55+00:00",
-      "summary_zh": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bd333cb29006a72d",
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T23:01:10+00:00",
-      "summary_zh": "Quoting Sarah Drasner",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "908c7c37548eab37",
-      "title": "LLMs set alert thresholds",
-      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
-      "author": "a@xkqr.org (kqr)",
-      "feed_title": "entropicthoughts.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T23:00:00+00:00",
-      "summary_zh": "LLMs set alert thresholds",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fd959265dffa2415",
-      "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
-      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T22:47:00+00:00",
-      "summary_zh": "The Xserve RAID Battery Module has an iBook G3 battery inside",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b578db562ab91744",
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T22:41:58+00:00",
-      "summary_zh": "sqlite-utils 4.4",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8eba95e999be5aa6",
-      "title": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T21:22:58+00:00",
-      "summary_zh": "Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a7d4eb94aa596eac",
-      "title": "How Can I Prove This Wasn’t Written by an LLM?",
-      "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/",
-      "author": "Mathew Duggan",
-      "feed_title": "matduggan.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T20:40:54+00:00",
-      "summary_zh": "How Can I Prove This Wasn’t Written by an LLM?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "325c1494f5bf4a40",
-      "title": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
-      "url": "https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T20:05:45+00:00",
-      "summary_zh": "Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5a8a218ca09183de",
-      "title": "TinyHand",
-      "url": "https://tinyhand.app/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T18:08:34+00:00",
-      "summary_zh": "TinyHand",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dcc6efaac047652c",
-      "title": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
-      "url": "https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T17:57:53+00:00",
-      "summary_zh": "The Internet Archive: ‘Preserving 30 Years of Salon Journalism’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "50fb57c5314af2ef",
-      "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/14/filial-piety-2/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T15:54:20+00:00",
-      "summary_zh": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "cfd39dc921c9adae",
-      "title": "Why didn’t Explorer automatically clean up broken notification icons?",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-14T15:00:00+00:00",
-      "summary_zh": "Why didn’t Explorer automatically clean up broken notification icons?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3c817aab5ac281f9",
-      "title": "Asymptotic of Asymptotic Coefficients",
-      "url": "https://www.johndcook.com/blog/2026/12/14/log-gamma-coefficients/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T14:30:54+00:00",
-      "summary_zh": "Asymptotic of Asymptotic Coefficients",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "14f3fdab3fcb4efb",
-      "title": "What We Learned at the Lean Educator Conference",
-      "url": "https://steveblank.com/2026/12/14/what-we-learned-at-the-lean-educator-conference/",
-      "author": "steve blank",
-      "feed_title": "steveblank.com",
-      "category": "Blogs",
-      "published_at": "2026-12-14T14:00:10+00:00",
-      "summary_zh": "What We Learned at the Lean Educator Conference",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "460b72585b0742cd",
-      "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-14T12:34:44+00:00",
-      "summary_zh": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "6d8f7b7a8ca681dc",
-      "title": "How Jeff Bruette trolled his boss, Jack Tramiel",
-      "url": "https://dfarq.homeip.net/how-jeff-bruette-trolled-his-boss-jack-tramiel/?utm_source=rss&utm_medium=rss&utm_campaign=how-jeff-bruette-trolled-his-boss-jack-tramiel",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "summary_zh": "How Jeff Bruette trolled his boss, Jack Tramiel",
       "tags": [
         "tools"
       ]
