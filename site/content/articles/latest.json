@@ -1,9 +1,165 @@
 {
-  "date": "2026-12-17",
-  "article_count": 38,
+  "date": "2026-12-18",
+  "article_count": 30,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "968f3faff706db5a",
+      "title": "XKCD: ‘Internet Friends’",
+      "url": "https://xkcd.com/3338/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:34:21+00:00",
+      "summary_zh": "XKCD: ‘Internet Friends’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ac56995a57c51b97",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:27:27+00:00",
+      "summary_zh": "Quoting Gilad Edelman",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "63f469cfddb6328f",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary_zh": "The internet didn't get worse, you just got old",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "351f3b23c9a7de7f",
+      "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+      "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T23:45:01+00:00",
+      "summary_zh": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "70a910c60642ee21",
+      "title": "In-Store Good vs. At-Home Good",
+      "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T22:56:47+00:00",
+      "summary_zh": "In-Store Good vs. At-Home Good",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "73d42aebec9febe0",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T22:32:19+00:00",
+      "summary_zh": "UK mountains in the Grand Canyon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fc91640e9e6e4ffc",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T21:14:21+00:00",
+      "summary_zh": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "64f31090e92be964",
+      "title": "★ Skydemo",
+      "url": "https://daringfireball.net/2026/12/skydemo",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T20:37:29+00:00",
+      "summary_zh": "★ Skydemo",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fe4fb3ade2cc7ba4",
+      "title": "Pell’s equation and Chebyshev’s polynomials",
+      "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-17T17:09:41+00:00",
+      "summary_zh": "Pell’s equation and Chebyshev’s polynomials",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5b5b1d257dadb619",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-17T12:34:47+00:00",
+      "summary_zh": "Theatre Review: Choir of Man ★★☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3a1282a4d894c1af",
+      "title": "IBM ends sales of OS/2, December 16, 2005",
+      "url": "https://dfarq.homeip.net/ibm-ends-sales-of-os-2-december-16-2005/?utm_source=rss&utm_medium=rss&utm_campaign=ibm-ends-sales-of-os-2-december-16-2005",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T12:00:40+00:00",
+      "summary_zh": "IBM ends sales of OS/2, December 16, 2005",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7e33c38ff75232b8",
+      "title": "I’M COMING WITH YOU",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary_zh": "I’M COMING WITH YOU",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "fcac719b15c62977",
       "title": "A Lean introduction to dependent types",
@@ -13,6 +169,58 @@
       "category": "Blogs",
       "published_at": "2026-12-17T01:56:00+00:00",
       "summary_zh": "A Lean introduction to dependent types",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f04031cd102b196c",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T01:02:01+00:00",
+      "summary_zh": "datasette-enrichments-re2 0.2a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2cab766c5d6e1464",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T00:42:42+00:00",
+      "summary_zh": "re2-pyodide v1.1.20261208",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dd306109e76e9b5c",
+      "title": "Superintelligence Is Not a Useful Concept",
+      "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary_zh": "Superintelligence Is Not a Useful Concept",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3ce6322b0d2de4d0",
+      "title": "advent of places - clines corners",
+      "url": "https://computer.rip/2026-12-17-advent-17.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "summary_zh": "advent of places - clines corners",
       "tags": [
         "tools"
       ]
@@ -182,318 +390,6 @@
       "category": "Blogs",
       "published_at": "2026-12-16T03:50:00+00:00",
       "summary_zh": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9f8fa196a1f04f68",
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "author": "BrianKrebs",
-      "feed_title": "krebsonsecurity.com",
-      "category": "Blogs",
-      "published_at": "2026-12-16T03:00:29+00:00",
-      "summary_zh": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "03c9bd64c7051991",
-      "title": "New discrete logarithm algorithm for elliptic curves",
-      "url": "https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-16T00:25:31+00:00",
-      "summary_zh": "New discrete logarithm algorithm for elliptic curves",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dfa8dbe51b96c363",
-      "title": "Anthropic has a new remote browser in Claude",
-      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-      "author": "martin@martinalderson.com (Martin Alderson)",
-      "feed_title": "martinalderson.com",
-      "category": "Blogs",
-      "published_at": "2026-12-16T00:00:00+00:00",
-      "summary_zh": "Anthropic has a new remote browser in Claude",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9ffe27ef094a6aa3",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T23:54:07+00:00",
-      "summary_zh": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4f2db7d58c6615c9",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "summary_zh": "datasette-agent-sandbox-sprites 0.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a6468020bf9802ab",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T22:50:58+00:00",
-      "summary_zh": "datasette-agent-sandbox 0.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "185080442fe29985",
-      "title": "datasette-secrets 0.3a1",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T22:27:05+00:00",
-      "summary_zh": "datasette-secrets 0.3a1",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3191a51e800b3bb1",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T21:36:56+00:00",
-      "summary_zh": "How to install an app on your Commodore 64",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e33f24b09cfedc85",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T21:36:56+00:00",
-      "summary_zh": "NYC’s venture capitalists need to love themselves",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f30b970c08f36744",
-      "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/15/hoa/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T21:31:16+00:00",
-      "summary_zh": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "6c5f3460d27134d2",
-      "title": "Apple Begins Mac Mini Final Assembly in Houston",
-      "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T19:50:58+00:00",
-      "summary_zh": "Apple Begins Mac Mini Final Assembly in Houston",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ed064f42c35422c1",
-      "title": "re: Motivated Explanations",
-      "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T19:00:00+00:00",
-      "summary_zh": "re: Motivated Explanations",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fcb71d16c784e35e",
-      "title": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
-      "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T18:26:01+00:00",
-      "summary_zh": "The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "33123372d3e94b88",
-      "title": "SkyVault Doesn't Want You Reading This Article",
-      "url": "https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-15T16:29:41+00:00",
-      "summary_zh": "SkyVault Doesn't Want You Reading This Article",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ce4bd012a7fda554",
-      "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "author": "Troy Hunt",
-      "feed_title": "troyhunt.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T16:05:21+00:00",
-      "summary_zh": "Introducing Pwned Rewind: Your Data Breach History in Review",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "74d255a1c32cdbed",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T15:58:40+00:00",
-      "summary_zh": "Ask HN: How do I stop getting dumber",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8835fa7d5363f277",
-      "title": "Discrete logarithm for fields with odd characteristic",
-      "url": "https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T15:46:16+00:00",
-      "summary_zh": "Discrete logarithm for fields with odd characteristic",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b7dc08b9e66e960c",
-      "title": "New sphere packing result",
-      "url": "https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T15:03:44+00:00",
-      "summary_zh": "New sphere packing result",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5b83771c113800cc",
-      "title": "The case of the bug that caused network cards to catch fire, literally",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "summary_zh": "The case of the bug that caused network cards to catch fire, literally",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "15f25914b6cb8c1c",
-      "title": "Major Generalization of Fermat’s Theorem",
-      "url": "https://www.johndcook.com/blog/2026/12/15/beal-conjecture-proved/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T14:38:31+00:00",
-      "summary_zh": "Major Generalization of Fermat’s Theorem",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "420cb118974bfd99",
-      "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-      "url": "https://www.troyhunt.com/weekly-update-534/",
-      "author": "Troy Hunt",
-      "feed_title": "troyhunt.com",
-      "category": "Blogs",
-      "published_at": "2026-12-15T13:15:56+00:00",
-      "summary_zh": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e5601b0112068c73",
-      "title": "Gadget Review: Thermal Master's THOR ★★★★☆",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-15T12:34:56+00:00",
-      "summary_zh": "Gadget Review: Thermal Master's THOR ★★★★☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f4c8bc73fbb26258",
-      "title": "Xerox sues Apple for $150 million, December 1989",
-      "url": "https://dfarq.homeip.net/xerox-sues-apple-for-150-million-december-1989/?utm_source=rss&utm_medium=rss&utm_campaign=xerox-sues-apple-for-150-million-december-1989",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-15T12:00:15+00:00",
-      "summary_zh": "Xerox sues Apple for $150 million, December 1989",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f0fc09563590eb1b",
-      "title": "Technofeudalism",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html",
-      "author": "",
-      "feed_title": "geohot.github.io",
-      "category": "Blogs",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "summary_zh": "Technofeudalism",
       "tags": [
         "tools"
       ]
