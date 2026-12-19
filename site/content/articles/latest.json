@@ -1,9 +1,269 @@
 {
-  "date": "2026-12-18",
-  "article_count": 30,
+  "date": "2026-12-19",
+  "article_count": 34,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "277f63c93f3ff1ee",
+      "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+      "url": "https://www.lux.camera/iphone-18-pro-review/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T22:02:06+00:00",
+      "summary_zh": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "33c5e0af4795b598",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T21:31:00+00:00",
+      "summary_zh": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2fe18573db416609",
+      "title": "Ben Sandofsky’s iPhone Duo Camera Review",
+      "url": "https://www.lux.camera/iphone-duo-camera-review/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:22:53+00:00",
+      "summary_zh": "Ben Sandofsky’s iPhone Duo Camera Review",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "52b2488ce3002025",
+      "title": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+      "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:15:18+00:00",
+      "summary_zh": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f7adc9cd8b7e7bf1",
+      "title": "Premium: The Hater's Guide to Supermicro",
+      "url": "https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:11:33+00:00",
+      "summary_zh": "Premium: The Hater's Guide to Supermicro",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d4285496f8e413a4",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T19:58:31+00:00",
+      "summary_zh": "datasette-import-from-url 0.1a1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dfed14ff9fe8d32f",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T19:54:46+00:00",
+      "summary_zh": "datasette-open-data-search 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9068ee8072bbe203",
+      "title": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:34:27+00:00",
+      "summary_zh": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d93f4de4d095be2d",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:30:39+00:00",
+      "summary_zh": "ijson-pyodide 3.6.0.post1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6701adee8b717446",
+      "title": "Baldur’s Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:06:53+00:00",
+      "summary_zh": "Baldur’s Gate II",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e07c17d09cbdcb1f",
+      "title": "One of These News Organizations Is Not Like the Others",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:33:49+00:00",
+      "summary_zh": "One of These News Organizations Is Not Like the Others",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a1d5156aea52d709",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:33:37+00:00",
+      "summary_zh": "datasette-unsafe-root-for-all 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4c97faa0355cdfec",
+      "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:19:43+00:00",
+      "summary_zh": "Jensen Huang Admitted to Affairs With More Foreign Women",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "270b6f541d014a26",
+      "title": "FLAME — Marco Arment’s New MP3 Encoder",
+      "url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:06:28+00:00",
+      "summary_zh": "FLAME — Marco Arment’s New MP3 Encoder",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "099e6a21436764de",
+      "title": "Biking through your feelings in Copenhagen",
+      "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
+      "author": "Mathew Duggan",
+      "feed_title": "matduggan.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T13:00:00+00:00",
+      "summary_zh": "Biking through your feelings in Copenhagen",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b56803ea069f393b",
+      "title": "Crossing the unread book event horizon",
+      "url": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:34:16+00:00",
+      "summary_zh": "Crossing the unread book event horizon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a0bdc5e37f01a376",
+      "title": "Stumbling into an interesting problem",
+      "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:09:47+00:00",
+      "summary_zh": "Stumbling into an interesting problem",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bce9fdd55a6e0830",
+      "title": "Altair 8800 kits went on sale December 19, 1974",
+      "url": "https://dfarq.homeip.net/altair-8800-kits-went-on-sale-december-19-1974/?utm_source=rss&utm_medium=rss&utm_campaign=altair-8800-kits-went-on-sale-december-19-1974",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:00:15+00:00",
+      "summary_zh": "Altair 8800 kits went on sale December 19, 1974",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e80cb4a54bf6eb10",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T08:03:51+00:00",
+      "summary_zh": "Quoting Hang Xu",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b08a8c21b977119f",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "summary_zh": "llm-openai-via-codex 0.1a1",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "968f3faff706db5a",
       "title": "XKCD: ‘Internet Friends’",
@@ -39,6 +299,19 @@
       "category": "Blogs",
       "published_at": "2026-12-18T00:00:00+00:00",
       "summary_zh": "The internet didn't get worse, you just got old",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "33bd7344d37193e7",
+      "title": "advent of places - radar station B-71",
+      "url": "https://computer.rip/2026-12-18-advent-18.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary_zh": "advent of places - radar station B-71",
       "tags": [
         "tools"
       ]
@@ -109,6 +382,19 @@
       ]
     },
     {
+      "id": "164162e8cf9b192e",
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-17T19:00:00+00:00",
+      "summary_zh": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "fe4fb3ade2cc7ba4",
       "title": "Pell’s equation and Chebyshev’s polynomials",
       "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
@@ -156,240 +442,6 @@
       "category": "Blogs",
       "published_at": "2026-12-17T05:00:00+00:00",
       "summary_zh": "I’M COMING WITH YOU",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fcac719b15c62977",
-      "title": "A Lean introduction to dependent types",
-      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
-      "author": "Eli Bendersky",
-      "feed_title": "eli.thegreenplace.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T01:56:00+00:00",
-      "summary_zh": "A Lean introduction to dependent types",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f04031cd102b196c",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T01:02:01+00:00",
-      "summary_zh": "datasette-enrichments-re2 0.2a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2cab766c5d6e1464",
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T00:42:42+00:00",
-      "summary_zh": "re2-pyodide v1.1.20261208",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dd306109e76e9b5c",
-      "title": "Superintelligence Is Not a Useful Concept",
-      "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
-      "author": "",
-      "feed_title": "borretti.me",
-      "category": "Blogs",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "summary_zh": "Superintelligence Is Not a Useful Concept",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3ce6322b0d2de4d0",
-      "title": "advent of places - clines corners",
-      "url": "https://computer.rip/2026-12-17-advent-17.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "summary_zh": "advent of places - clines corners",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3c7778c1c260bd4c",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T23:54:15+00:00",
-      "summary_zh": "Datasette Enrichments (Datasette Advent Day 16)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3fce5f4bf46a5d05",
-      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T23:46:41+00:00",
-      "summary_zh": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f62a50479ca50cd1",
-      "title": "Pluralistic: More of something worse (16 Dec 2026)",
-      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
-      "author": "Cory Doctorow",
-      "feed_title": "pluralistic.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T22:54:32+00:00",
-      "summary_zh": "Pluralistic: More of something worse (16 Dec 2026)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3c7778c1c260bd4c",
-      "title": "datasette-enrichments 0.7a0",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T22:37:40+00:00",
-      "summary_zh": "datasette-enrichments 0.7a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "97b54fc9f57a3373",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T22:17:40+00:00",
-      "summary_zh": "xkcd 3338: Internet Friends",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7d6b64d973da6289",
-      "title": "Apple + Micron, Sitting in a Tree",
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T16:40:53+00:00",
-      "summary_zh": "Apple + Micron, Sitting in a Tree",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7ba05cd5e5d14979",
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T16:35:00+00:00",
-      "summary_zh": "California Brown Pelican",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "81460fdccd766947",
-      "title": "Variable Tab Widths in Pure CSS",
-      "url": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-16T12:34:01+00:00",
-      "summary_zh": "Variable Tab Widths in Pure CSS",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e4db041365b806fc",
-      "title": "What happened to 3dfx",
-      "url": "https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/?utm_source=rss&utm_medium=rss&utm_campaign=why-3dfx-failed-in-the-year-2000",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T12:00:55+00:00",
-      "summary_zh": "What happened to 3dfx",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "904038a4f33e7c5b",
-      "title": "This Week in Source Control: 16 December 2026",
-      "url": "https://nesbitt.io/2026/12/16/this-week-in-source-control.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "summary_zh": "This Week in Source Control: 16 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "88d95fea3b9c0691",
-      "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
-      "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/",
-      "author": "",
-      "feed_title": "berthub.eu",
-      "category": "Blogs",
-      "published_at": "2026-12-16T08:45:00+00:00",
-      "summary_zh": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b84ea4c7f761c909",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-16T05:30:37+00:00",
-      "summary_zh": "datasette 1.0a49",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b0c7c451e8732056",
-      "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
-      "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-16T03:50:00+00:00",
-      "summary_zh": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
       "tags": [
         "tools"
       ]

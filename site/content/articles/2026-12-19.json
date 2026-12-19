@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-19",
+  "article_count": 34,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "277f63c93f3ff1ee",
+      "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+      "url": "https://www.lux.camera/iphone-18-pro-review/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T22:02:06+00:00",
+      "summary_zh": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "33c5e0af4795b598",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T21:31:00+00:00",
+      "summary_zh": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2fe18573db416609",
+      "title": "Ben Sandofsky’s iPhone Duo Camera Review",
+      "url": "https://www.lux.camera/iphone-duo-camera-review/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:22:53+00:00",
+      "summary_zh": "Ben Sandofsky’s iPhone Duo Camera Review",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "52b2488ce3002025",
+      "title": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+      "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:15:18+00:00",
+      "summary_zh": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f7adc9cd8b7e7bf1",
+      "title": "Premium: The Hater's Guide to Supermicro",
+      "url": "https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-18T20:11:33+00:00",
+      "summary_zh": "Premium: The Hater's Guide to Supermicro",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d4285496f8e413a4",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T19:58:31+00:00",
+      "summary_zh": "datasette-import-from-url 0.1a1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dfed14ff9fe8d32f",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T19:54:46+00:00",
+      "summary_zh": "datasette-open-data-search 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9068ee8072bbe203",
+      "title": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:34:27+00:00",
+      "summary_zh": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d93f4de4d095be2d",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:30:39+00:00",
+      "summary_zh": "ijson-pyodide 3.6.0.post1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6701adee8b717446",
+      "title": "Baldur’s Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T17:06:53+00:00",
+      "summary_zh": "Baldur’s Gate II",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e07c17d09cbdcb1f",
+      "title": "One of These News Organizations Is Not Like the Others",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:33:49+00:00",
+      "summary_zh": "One of These News Organizations Is Not Like the Others",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a1d5156aea52d709",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:33:37+00:00",
+      "summary_zh": "datasette-unsafe-root-for-all 0.1a0",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4c97faa0355cdfec",
+      "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:19:43+00:00",
+      "summary_zh": "Jensen Huang Admitted to Affairs With More Foreign Women",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "270b6f541d014a26",
+      "title": "FLAME — Marco Arment’s New MP3 Encoder",
+      "url": "https://mastodon.social/@marcoarment/117804529493248057",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T15:06:28+00:00",
+      "summary_zh": "FLAME — Marco Arment’s New MP3 Encoder",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "099e6a21436764de",
+      "title": "Biking through your feelings in Copenhagen",
+      "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
+      "author": "Mathew Duggan",
+      "feed_title": "matduggan.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T13:00:00+00:00",
+      "summary_zh": "Biking through your feelings in Copenhagen",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b56803ea069f393b",
+      "title": "Crossing the unread book event horizon",
+      "url": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:34:16+00:00",
+      "summary_zh": "Crossing the unread book event horizon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a0bdc5e37f01a376",
+      "title": "Stumbling into an interesting problem",
+      "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:09:47+00:00",
+      "summary_zh": "Stumbling into an interesting problem",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bce9fdd55a6e0830",
+      "title": "Altair 8800 kits went on sale December 19, 1974",
+      "url": "https://dfarq.homeip.net/altair-8800-kits-went-on-sale-december-19-1974/?utm_source=rss&utm_medium=rss&utm_campaign=altair-8800-kits-went-on-sale-december-19-1974",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T12:00:15+00:00",
+      "summary_zh": "Altair 8800 kits went on sale December 19, 1974",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e80cb4a54bf6eb10",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T08:03:51+00:00",
+      "summary_zh": "Quoting Hang Xu",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b08a8c21b977119f",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "summary_zh": "llm-openai-via-codex 0.1a1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "968f3faff706db5a",
+      "title": "XKCD: ‘Internet Friends’",
+      "url": "https://xkcd.com/3338/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:34:21+00:00",
+      "summary_zh": "XKCD: ‘Internet Friends’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ac56995a57c51b97",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:27:27+00:00",
+      "summary_zh": "Quoting Gilad Edelman",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "63f469cfddb6328f",
+      "title": "The internet didn't get worse, you just got old",
+      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary_zh": "The internet didn't get worse, you just got old",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "33bd7344d37193e7",
+      "title": "advent of places - radar station B-71",
+      "url": "https://computer.rip/2026-12-18-advent-18.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "summary_zh": "advent of places - radar station B-71",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "351f3b23c9a7de7f",
+      "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+      "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T23:45:01+00:00",
+      "summary_zh": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "70a910c60642ee21",
+      "title": "In-Store Good vs. At-Home Good",
+      "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T22:56:47+00:00",
+      "summary_zh": "In-Store Good vs. At-Home Good",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "73d42aebec9febe0",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T22:32:19+00:00",
+      "summary_zh": "UK mountains in the Grand Canyon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fc91640e9e6e4ffc",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T21:14:21+00:00",
+      "summary_zh": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "64f31090e92be964",
+      "title": "★ Skydemo",
+      "url": "https://daringfireball.net/2026/12/skydemo",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T20:37:29+00:00",
+      "summary_zh": "★ Skydemo",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "164162e8cf9b192e",
+      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-17T19:00:00+00:00",
+      "summary_zh": "If We’re Not Being Honest, This Whole Thing Is Stupid",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fe4fb3ade2cc7ba4",
+      "title": "Pell’s equation and Chebyshev’s polynomials",
+      "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-17T17:09:41+00:00",
+      "summary_zh": "Pell’s equation and Chebyshev’s polynomials",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5b5b1d257dadb619",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-17T12:34:47+00:00",
+      "summary_zh": "Theatre Review: Choir of Man ★★☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3a1282a4d894c1af",
+      "title": "IBM ends sales of OS/2, December 16, 2005",
+      "url": "https://dfarq.homeip.net/ibm-ends-sales-of-os-2-december-16-2005/?utm_source=rss&utm_medium=rss&utm_campaign=ibm-ends-sales-of-os-2-december-16-2005",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-17T12:00:40+00:00",
+      "summary_zh": "IBM ends sales of OS/2, December 16, 2005",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7e33c38ff75232b8",
+      "title": "I’M COMING WITH YOU",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-12-17T05:00:00+00:00",
+      "summary_zh": "I’M COMING WITH YOU",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

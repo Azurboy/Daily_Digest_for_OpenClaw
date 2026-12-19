@@ -1,0 +1,6 @@
+{
+  "id": "b08a8c21b977119f",
+  "title": "llm-openai-via-codex 0.1a1",
+  "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p>\n        <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a></p>"
+}
