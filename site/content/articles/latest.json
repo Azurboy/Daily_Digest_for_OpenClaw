@@ -1,9 +1,152 @@
 {
-  "date": "2026-12-19",
-  "article_count": 34,
+  "date": "2026-12-20",
+  "article_count": 29,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "5788c3ae7d4c623c",
+      "title": "Finding hay in a haystack",
+      "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T02:09:08+00:00",
+      "summary_zh": "Finding hay in a haystack",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "09f4f39bbaa4d32c",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T23:56:01+00:00",
+      "summary_zh": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c67c8d9b0a496c7d",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T21:53:24+00:00",
+      "summary_zh": "Quoting Maciej Cegłowski",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ef6a4e393de341ce",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "author": "Ken Shirriff (noreply@blogger.com)",
+      "feed_title": "righto.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T17:56:10+00:00",
+      "summary_zh": "Brilliant Computer Chip Diné Weaving",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f3d91d99b09a86a7",
+      "title": "Fermat’s Latest Theorem",
+      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T16:52:15+00:00",
+      "summary_zh": "Fermat’s Latest Theorem",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "104e83013e8fdd63",
+      "title": "Connecting statistics and complex analysis",
+      "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T15:48:25+00:00",
+      "summary_zh": "Connecting statistics and complex analysis",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9eeb7ef326f15310",
+      "title": "Reading List 12/19/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121926",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T13:02:24+00:00",
+      "summary_zh": "Reading List 12/19/26",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "94d28acab36899e2",
+      "title": "Actiplaque: Options for discolored Activision labels",
+      "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T12:00:38+00:00",
+      "summary_zh": "Actiplaque: Options for discolored Activision labels",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "da2d6ab50ca05669",
+      "title": "This Week in Package Management: 19 December 2026",
+      "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-19T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 19 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e7a5db5c7217c53f",
+      "title": "The Talk Show: ‘Scheme Theorists’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T03:58:20+00:00",
+      "summary_zh": "The Talk Show: ‘Scheme Theorists’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9daf3edc84dedcb4",
+      "title": "advent of places - alameda non-potable pumping station",
+      "url": "https://computer.rip/2026-12-19-advent-19.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "summary_zh": "advent of places - alameda non-potable pumping station",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "277f63c93f3ff1ee",
       "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
@@ -122,19 +265,6 @@
       ]
     },
     {
-      "id": "6701adee8b717446",
-      "title": "Baldur’s Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "author": "Jimmy Maher",
-      "feed_title": "filfre.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T17:06:53+00:00",
-      "summary_zh": "Baldur’s Gate II",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "id": "e07c17d09cbdcb1f",
       "title": "One of These News Organizations Is Not Like the Others",
       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
@@ -200,19 +330,6 @@
       ]
     },
     {
-      "id": "b56803ea069f393b",
-      "title": "Crossing the unread book event horizon",
-      "url": "https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-18T12:34:16+00:00",
-      "summary_zh": "Crossing the unread book event horizon",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "id": "a0bdc5e37f01a376",
       "title": "Stumbling into an interesting problem",
       "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
@@ -260,188 +377,6 @@
       "category": "Blogs",
       "published_at": "2026-12-18T07:10:13+00:00",
       "summary_zh": "llm-openai-via-codex 0.1a1",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "968f3faff706db5a",
-      "title": "XKCD: ‘Internet Friends’",
-      "url": "https://xkcd.com/3338/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T00:34:21+00:00",
-      "summary_zh": "XKCD: ‘Internet Friends’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ac56995a57c51b97",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T00:27:27+00:00",
-      "summary_zh": "Quoting Gilad Edelman",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "63f469cfddb6328f",
-      "title": "The internet didn't get worse, you just got old",
-      "url": "https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "summary_zh": "The internet didn't get worse, you just got old",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "33bd7344d37193e7",
-      "title": "advent of places - radar station B-71",
-      "url": "https://computer.rip/2026-12-18-advent-18.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "summary_zh": "advent of places - radar station B-71",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "351f3b23c9a7de7f",
-      "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
-      "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T23:45:01+00:00",
-      "summary_zh": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "70a910c60642ee21",
-      "title": "In-Store Good vs. At-Home Good",
-      "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T22:56:47+00:00",
-      "summary_zh": "In-Store Good vs. At-Home Good",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "73d42aebec9febe0",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T22:32:19+00:00",
-      "summary_zh": "UK mountains in the Grand Canyon",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fc91640e9e6e4ffc",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T21:14:21+00:00",
-      "summary_zh": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "64f31090e92be964",
-      "title": "★ Skydemo",
-      "url": "https://daringfireball.net/2026/12/skydemo",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T20:37:29+00:00",
-      "summary_zh": "★ Skydemo",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "164162e8cf9b192e",
-      "title": "If We’re Not Being Honest, This Whole Thing Is Stupid",
-      "url": "https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-17T19:00:00+00:00",
-      "summary_zh": "If We’re Not Being Honest, This Whole Thing Is Stupid",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fe4fb3ade2cc7ba4",
-      "title": "Pell’s equation and Chebyshev’s polynomials",
-      "url": "https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-17T17:09:41+00:00",
-      "summary_zh": "Pell’s equation and Chebyshev’s polynomials",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5b5b1d257dadb619",
-      "title": "Theatre Review: Choir of Man ★★☆☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-17T12:34:47+00:00",
-      "summary_zh": "Theatre Review: Choir of Man ★★☆☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3a1282a4d894c1af",
-      "title": "IBM ends sales of OS/2, December 16, 2005",
-      "url": "https://dfarq.homeip.net/ibm-ends-sales-of-os-2-december-16-2005/?utm_source=rss&utm_medium=rss&utm_campaign=ibm-ends-sales-of-os-2-december-16-2005",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-17T12:00:40+00:00",
-      "summary_zh": "IBM ends sales of OS/2, December 16, 2005",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7e33c38ff75232b8",
-      "title": "I’M COMING WITH YOU",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html",
-      "author": "",
-      "feed_title": "geohot.github.io",
-      "category": "Blogs",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "summary_zh": "I’M COMING WITH YOU",
       "tags": [
         "tools"
       ]
