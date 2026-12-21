@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-21",
+  "article_count": 22,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "e006ff0f05c8082c",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T22:50:17+00:00",
+      "summary_zh": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "88b585d98d21605d",
+      "title": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+      "author": "",
+      "feed_title": "minimaxir.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T21:15:00+00:00",
+      "summary_zh": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2c43bffb1ea02bf0",
+      "title": "Write What You Understood, Don't Send a Copy and Paste",
+      "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T17:58:45+00:00",
+      "summary_zh": "Write What You Understood, Don't Send a Copy and Paste",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "353e31bbeeac0f4b",
+      "title": "WorkOS: Give AI Agents Their Own Identity",
+      "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T16:30:06+00:00",
+      "summary_zh": "WorkOS: Give AI Agents Their Own Identity",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "32c9ae94169c5324",
+      "title": "Winter solstice",
+      "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T13:32:44+00:00",
+      "summary_zh": "Winter solstice",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "65759ca087e9203a",
+      "title": "Tensor rank",
+      "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T13:25:55+00:00",
+      "summary_zh": "Tensor rank",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "492abe4ad8a805aa",
+      "title": "Two Years of FIRE - what's worked, what hasn't",
+      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-20T12:34:32+00:00",
+      "summary_zh": "Two Years of FIRE - what's worked, what hasn't",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "acfa3378d98252a9",
+      "title": "How to use heat sinks",
+      "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T12:00:34+00:00",
+      "summary_zh": "How to use heat sinks",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c98798dac129daff",
+      "title": "It’s already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-12-20T05:00:00+00:00",
+      "summary_zh": "It’s already too late",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f9cc8a9285ede187",
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+      "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+      "author": "ClassicHasClass (noreply@blogger.com)",
+      "feed_title": "oldvcr.blogspot.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T03:36:54+00:00",
+      "summary_zh": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5788c3ae7d4c623c",
+      "title": "Finding hay in a haystack",
+      "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T02:09:08+00:00",
+      "summary_zh": "Finding hay in a haystack",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "32af076eb449a28e",
+      "title": "advent of places - the cal-linn building",
+      "url": "https://computer.rip/2026-12-20-advent-20.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "summary_zh": "advent of places - the cal-linn building",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "09f4f39bbaa4d32c",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T23:56:01+00:00",
+      "summary_zh": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c67c8d9b0a496c7d",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T21:53:24+00:00",
+      "summary_zh": "Quoting Maciej Cegłowski",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ef6a4e393de341ce",
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "author": "Ken Shirriff (noreply@blogger.com)",
+      "feed_title": "righto.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T17:56:10+00:00",
+      "summary_zh": "Brilliant Computer Chip Diné Weaving",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f3d91d99b09a86a7",
+      "title": "Fermat’s Latest Theorem",
+      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T16:52:15+00:00",
+      "summary_zh": "Fermat’s Latest Theorem",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "104e83013e8fdd63",
+      "title": "Connecting statistics and complex analysis",
+      "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T15:48:25+00:00",
+      "summary_zh": "Connecting statistics and complex analysis",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9eeb7ef326f15310",
+      "title": "Reading List 12/19/26",
+      "url": "https://www.construction-physics.com/p/reading-list-121926",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-19T13:02:24+00:00",
+      "summary_zh": "Reading List 12/19/26",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f9e4a8e9a516b77c",
+      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-19T12:34:11+00:00",
+      "summary_zh": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "94d28acab36899e2",
+      "title": "Actiplaque: Options for discolored Activision labels",
+      "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T12:00:38+00:00",
+      "summary_zh": "Actiplaque: Options for discolored Activision labels",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "da2d6ab50ca05669",
+      "title": "This Week in Package Management: 19 December 2026",
+      "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-19T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 19 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e7a5db5c7217c53f",
+      "title": "The Talk Show: ‘Scheme Theorists’",
+      "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-19T03:58:20+00:00",
+      "summary_zh": "The Talk Show: ‘Scheme Theorists’",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

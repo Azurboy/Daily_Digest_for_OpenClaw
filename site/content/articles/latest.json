@@ -1,9 +1,139 @@
 {
-  "date": "2026-12-20",
-  "article_count": 29,
+  "date": "2026-12-21",
+  "article_count": 22,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "e006ff0f05c8082c",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T22:50:17+00:00",
+      "summary_zh": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "88b585d98d21605d",
+      "title": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
+      "author": "",
+      "feed_title": "minimaxir.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T21:15:00+00:00",
+      "summary_zh": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2c43bffb1ea02bf0",
+      "title": "Write What You Understood, Don't Send a Copy and Paste",
+      "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T17:58:45+00:00",
+      "summary_zh": "Write What You Understood, Don't Send a Copy and Paste",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "353e31bbeeac0f4b",
+      "title": "WorkOS: Give AI Agents Their Own Identity",
+      "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T16:30:06+00:00",
+      "summary_zh": "WorkOS: Give AI Agents Their Own Identity",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "32c9ae94169c5324",
+      "title": "Winter solstice",
+      "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T13:32:44+00:00",
+      "summary_zh": "Winter solstice",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "65759ca087e9203a",
+      "title": "Tensor rank",
+      "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T13:25:55+00:00",
+      "summary_zh": "Tensor rank",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "492abe4ad8a805aa",
+      "title": "Two Years of FIRE - what's worked, what hasn't",
+      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-20T12:34:32+00:00",
+      "summary_zh": "Two Years of FIRE - what's worked, what hasn't",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "acfa3378d98252a9",
+      "title": "How to use heat sinks",
+      "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-20T12:00:34+00:00",
+      "summary_zh": "How to use heat sinks",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c98798dac129daff",
+      "title": "It’s already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "author": "",
+      "feed_title": "geohot.github.io",
+      "category": "Blogs",
+      "published_at": "2026-12-20T05:00:00+00:00",
+      "summary_zh": "It’s already too late",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f9cc8a9285ede187",
+      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+      "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
+      "author": "ClassicHasClass (noreply@blogger.com)",
+      "feed_title": "oldvcr.blogspot.com",
+      "category": "Blogs",
+      "published_at": "2026-12-20T03:36:54+00:00",
+      "summary_zh": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "5788c3ae7d4c623c",
       "title": "Finding hay in a haystack",
@@ -13,6 +143,19 @@
       "category": "Blogs",
       "published_at": "2026-12-20T02:09:08+00:00",
       "summary_zh": "Finding hay in a haystack",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "32af076eb449a28e",
+      "title": "advent of places - the cal-linn building",
+      "url": "https://computer.rip/2026-12-20-advent-20.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "summary_zh": "advent of places - the cal-linn building",
       "tags": [
         "tools"
       ]
@@ -96,6 +239,19 @@
       ]
     },
     {
+      "id": "f9e4a8e9a516b77c",
+      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-19T12:34:11+00:00",
+      "summary_zh": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "94d28acab36899e2",
       "title": "Actiplaque: Options for discolored Activision labels",
       "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
@@ -130,253 +286,6 @@
       "category": "Blogs",
       "published_at": "2026-12-19T03:58:20+00:00",
       "summary_zh": "The Talk Show: ‘Scheme Theorists’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9daf3edc84dedcb4",
-      "title": "advent of places - alameda non-potable pumping station",
-      "url": "https://computer.rip/2026-12-19-advent-19.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-19T00:00:00+00:00",
-      "summary_zh": "advent of places - alameda non-potable pumping station",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "277f63c93f3ff1ee",
-      "title": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
-      "url": "https://www.lux.camera/iphone-18-pro-review/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T22:02:06+00:00",
-      "summary_zh": "Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "33c5e0af4795b598",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T21:31:00+00:00",
-      "summary_zh": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2fe18573db416609",
-      "title": "Ben Sandofsky’s iPhone Duo Camera Review",
-      "url": "https://www.lux.camera/iphone-duo-camera-review/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T20:22:53+00:00",
-      "summary_zh": "Ben Sandofsky’s iPhone Duo Camera Review",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "52b2488ce3002025",
-      "title": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
-      "url": "https://www.youtube.com/watch?v=dxF1r2BMqjU",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T20:15:18+00:00",
-      "summary_zh": "Tyler Stalman’s Photographer’s Review of the iPhone Duo",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f7adc9cd8b7e7bf1",
-      "title": "Premium: The Hater's Guide to Supermicro",
-      "url": "https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-18T20:11:33+00:00",
-      "summary_zh": "Premium: The Hater's Guide to Supermicro",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d4285496f8e413a4",
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T19:58:31+00:00",
-      "summary_zh": "datasette-import-from-url 0.1a1",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dfed14ff9fe8d32f",
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T19:54:46+00:00",
-      "summary_zh": "datasette-open-data-search 0.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9068ee8072bbe203",
-      "title": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
-      "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T17:34:27+00:00",
-      "summary_zh": "The iPhone Duo Is Marques Brownlee’s Phone of the Year",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d93f4de4d095be2d",
-      "title": "ijson-pyodide 3.6.0.post1",
-      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T17:30:39+00:00",
-      "summary_zh": "ijson-pyodide 3.6.0.post1",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e07c17d09cbdcb1f",
-      "title": "One of These News Organizations Is Not Like the Others",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T15:33:49+00:00",
-      "summary_zh": "One of These News Organizations Is Not Like the Others",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a1d5156aea52d709",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T15:33:37+00:00",
-      "summary_zh": "datasette-unsafe-root-for-all 0.1a0",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4c97faa0355cdfec",
-      "title": "Jensen Huang Admitted to Affairs With More Foreign Women",
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&smid=nytcore-ios-share",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T15:19:43+00:00",
-      "summary_zh": "Jensen Huang Admitted to Affairs With More Foreign Women",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "270b6f541d014a26",
-      "title": "FLAME — Marco Arment’s New MP3 Encoder",
-      "url": "https://mastodon.social/@marcoarment/117804529493248057",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T15:06:28+00:00",
-      "summary_zh": "FLAME — Marco Arment’s New MP3 Encoder",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "099e6a21436764de",
-      "title": "Biking through your feelings in Copenhagen",
-      "url": "https://matduggan.com/biking-through-your-feelings-in-copenhagen/",
-      "author": "Mathew Duggan",
-      "feed_title": "matduggan.com",
-      "category": "Blogs",
-      "published_at": "2026-12-18T13:00:00+00:00",
-      "summary_zh": "Biking through your feelings in Copenhagen",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a0bdc5e37f01a376",
-      "title": "Stumbling into an interesting problem",
-      "url": "https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-18T12:09:47+00:00",
-      "summary_zh": "Stumbling into an interesting problem",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bce9fdd55a6e0830",
-      "title": "Altair 8800 kits went on sale December 19, 1974",
-      "url": "https://dfarq.homeip.net/altair-8800-kits-went-on-sale-december-19-1974/?utm_source=rss&utm_medium=rss&utm_campaign=altair-8800-kits-went-on-sale-december-19-1974",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T12:00:15+00:00",
-      "summary_zh": "Altair 8800 kits went on sale December 19, 1974",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e80cb4a54bf6eb10",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T08:03:51+00:00",
-      "summary_zh": "Quoting Hang Xu",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b08a8c21b977119f",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-18T07:10:13+00:00",
-      "summary_zh": "llm-openai-via-codex 0.1a1",
       "tags": [
         "tools"
       ]
