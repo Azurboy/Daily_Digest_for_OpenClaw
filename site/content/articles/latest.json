@@ -1,9 +1,256 @@
 {
-  "date": "2026-12-21",
-  "article_count": 22,
+  "date": "2026-12-22",
+  "article_count": 27,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "5dcff24983cf9341",
+      "title": "2026 was another great year for this blog",
+      "url": "https://seangoedecke.com/2026-wrapup/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary_zh": "2026 was another great year for this blog",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "77021dadb6f519a8",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "summary_zh": "Quoting Artificial Analysis",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "30ae68a82da6ca76",
+      "title": "[Sponsor] Queue: Your New Contacts App",
+      "url": "https://queue.community/?ref=df-post",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T23:48:28+00:00",
+      "summary_zh": "[Sponsor] Queue: Your New Contacts App",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c4be88a329f7690a",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T23:47:39+00:00",
+      "summary_zh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b5adacb2321c57a3",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T23:05:56+00:00",
+      "summary_zh": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3191a51e800b3bb1",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T22:26:43+00:00",
+      "summary_zh": "How to install an app on your Commodore 64",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e33f24b09cfedc85",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T22:26:43+00:00",
+      "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3dfe39ce7564497d",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T20:27:51+00:00",
+      "summary_zh": "Datasette Files (Datasette Advent Day 21)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1042138e7332bf67",
+      "title": "A Two-Minute Taste of Newsmax",
+      "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T19:03:40+00:00",
+      "summary_zh": "A Two-Minute Taste of Newsmax",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7b750b5d22f8e421",
+      "title": "A Link To Links About Links",
+      "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T19:00:00+00:00",
+      "summary_zh": "A Link To Links About Links",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6de873c2704499e2",
+      "title": "Weekly Update 535: Live From Oslo With Stefán",
+      "url": "https://www.troyhunt.com/weekly-update-535/",
+      "author": "Troy Hunt",
+      "feed_title": "troyhunt.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T17:40:04+00:00",
+      "summary_zh": "Weekly Update 535: Live From Oslo With Stefán",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "bd08b735d629db4c",
+      "title": "Shape vs Position",
+      "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T15:09:10+00:00",
+      "summary_zh": "Shape vs Position",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7e12b24143872c6e",
+      "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
+      "author": "Raymond Chen",
+      "feed_title": "devblogs.microsoft.com/oldnewthing",
+      "category": "Blogs",
+      "published_at": "2026-12-21T15:00:00+00:00",
+      "summary_zh": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5723f149184671f3",
+      "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-21T12:34:42+00:00",
+      "summary_zh": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6349db2b1d1490c9",
+      "title": "The biggest CRT ever made: Sony’s PVM-4300",
+      "url": "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T12:00:50+00:00",
+      "summary_zh": "The biggest CRT ever made: Sony’s PVM-4300",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a9da4103bed90ac1",
+      "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
+      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T08:35:00+00:00",
+      "summary_zh": "The NetBSD Underneath: Xen, NVMM and ZFS",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "835ea6c94a78f383",
+      "title": "Proposal for Anubis v2's configuration parser via HCL",
+      "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
+      "author": "",
+      "feed_title": "xeiaso.net",
+      "category": "Blogs",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary_zh": "Proposal for Anubis v2's configuration parser via HCL",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "125be3f3abccccb1",
+      "title": "Human Knowledge and Misuse Risk",
+      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary_zh": "Human Knowledge and Misuse Risk",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8de8e518ab95cae4",
+      "title": "advent of places - little devil's slide military reservation",
+      "url": "https://computer.rip/2026-12-21-advent-21.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "summary_zh": "advent of places - little devil's slide military reservation",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "e006ff0f05c8082c",
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -104,188 +351,6 @@
       "category": "Blogs",
       "published_at": "2026-12-20T12:00:34+00:00",
       "summary_zh": "How to use heat sinks",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c98798dac129daff",
-      "title": "It’s already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "author": "",
-      "feed_title": "geohot.github.io",
-      "category": "Blogs",
-      "published_at": "2026-12-20T05:00:00+00:00",
-      "summary_zh": "It’s already too late",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f9cc8a9285ede187",
-      "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
-      "url": "https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-      "author": "ClassicHasClass (noreply@blogger.com)",
-      "feed_title": "oldvcr.blogspot.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T03:36:54+00:00",
-      "summary_zh": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5788c3ae7d4c623c",
-      "title": "Finding hay in a haystack",
-      "url": "https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T02:09:08+00:00",
-      "summary_zh": "Finding hay in a haystack",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "32af076eb449a28e",
-      "title": "advent of places - the cal-linn building",
-      "url": "https://computer.rip/2026-12-20-advent-20.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-20T00:00:00+00:00",
-      "summary_zh": "advent of places - the cal-linn building",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "09f4f39bbaa4d32c",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-19T23:56:01+00:00",
-      "summary_zh": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c67c8d9b0a496c7d",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-19T21:53:24+00:00",
-      "summary_zh": "Quoting Maciej Cegłowski",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ef6a4e393de341ce",
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "author": "Ken Shirriff (noreply@blogger.com)",
-      "feed_title": "righto.com",
-      "category": "Blogs",
-      "published_at": "2026-12-19T17:56:10+00:00",
-      "summary_zh": "Brilliant Computer Chip Diné Weaving",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f3d91d99b09a86a7",
-      "title": "Fermat’s Latest Theorem",
-      "url": "https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-19T16:52:15+00:00",
-      "summary_zh": "Fermat’s Latest Theorem",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "104e83013e8fdd63",
-      "title": "Connecting statistics and complex analysis",
-      "url": "https://www.johndcook.com/blog/2026/12/19/r-variance/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-19T15:48:25+00:00",
-      "summary_zh": "Connecting statistics and complex analysis",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9eeb7ef326f15310",
-      "title": "Reading List 12/19/26",
-      "url": "https://www.construction-physics.com/p/reading-list-121926",
-      "author": "Brian Potter",
-      "feed_title": "construction-physics.com",
-      "category": "Blogs",
-      "published_at": "2026-12-19T13:02:24+00:00",
-      "summary_zh": "Reading List 12/19/26",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f9e4a8e9a516b77c",
-      "title": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-19T12:34:11+00:00",
-      "summary_zh": "Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "94d28acab36899e2",
-      "title": "Actiplaque: Options for discolored Activision labels",
-      "url": "https://dfarq.homeip.net/actiplaque-options-for-discolored-activision-labels/?utm_source=rss&utm_medium=rss&utm_campaign=actiplaque-options-for-discolored-activision-labels",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-19T12:00:38+00:00",
-      "summary_zh": "Actiplaque: Options for discolored Activision labels",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "da2d6ab50ca05669",
-      "title": "This Week in Package Management: 19 December 2026",
-      "url": "https://nesbitt.io/2026/12/19/this-week-in-package-management.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "summary_zh": "This Week in Package Management: 19 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e7a5db5c7217c53f",
-      "title": "The Talk Show: ‘Scheme Theorists’",
-      "url": "https://daringfireball.net/thetalkshow/2026/12/18/ep-460",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-19T03:58:20+00:00",
-      "summary_zh": "The Talk Show: ‘Scheme Theorists’",
       "tags": [
         "tools"
       ]
