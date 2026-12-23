@@ -1,9 +1,152 @@
 {
-  "date": "2026-12-22",
-  "article_count": 27,
+  "date": "2026-12-23",
+  "article_count": 31,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "c7728613848b88fe",
+      "title": "Dec '26 Notes",
+      "url": "https://susam.net/26l.html",
+      "author": "",
+      "feed_title": "susam.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "summary_zh": "Dec '26 Notes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "92c366383e30cea8",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T23:58:27+00:00",
+      "summary_zh": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "eb850db32ab8532e",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T23:57:20+00:00",
+      "summary_zh": "datasette-export-database 0.3a3",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9a919a35cbf83acc",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "summary_zh": "llm-anthropic 0.32",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f4b33855187dd6d1",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T23:49:26+00:00",
+      "summary_zh": "asgi-gzip 0.4",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ace2951800772577",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "author": "Dwarkesh Patel",
+      "feed_title": "dwarkesh.com",
+      "category": "Blogs",
+      "published_at": "2026-12-22T17:17:06+00:00",
+      "summary_zh": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ddc79daef4490be2",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "author": "",
+      "feed_title": "buttondown.com/hillelwayne",
+      "category": "Blogs",
+      "published_at": "2026-12-22T17:07:43+00:00",
+      "summary_zh": "My challenge to everyone making TLA+ model checkers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2a2f913f13e2ddab",
+      "title": "Post-quantum digital signatures",
+      "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-22T12:42:33+00:00",
+      "summary_zh": "Post-quantum digital signatures",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c04804c5089605fa",
+      "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-22T12:34:30+00:00",
+      "summary_zh": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dbb8516c22cf1733",
+      "title": "What happened to Maxtor hard drives",
+      "url": "https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T12:00:22+00:00",
+      "summary_zh": "What happened to Maxtor hard drives",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1269be2c082d2b93",
+      "title": "What's that file on your computer?",
+      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "summary_zh": "What's that file on your computer?",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "5dcff24983cf9341",
       "title": "2026 was another great year for this blog",
@@ -13,6 +156,32 @@
       "category": "Blogs",
       "published_at": "2026-12-22T00:00:00+00:00",
       "summary_zh": "2026 was another great year for this blog",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ad9f4bdc98c6994b",
+      "title": "On living well",
+      "url": "https://danieldelaney.net/cogito/",
+      "author": "",
+      "feed_title": "danieldelaney.net",
+      "category": "Blogs",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary_zh": "On living well",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f30fecaffe92c4b1",
+      "title": "advent of places - the albuquerque air defense sector",
+      "url": "https://computer.rip/2026-12-22-advent-22.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "summary_zh": "advent of places - the albuquerque air defense sector",
       "tags": [
         "tools"
       ]
@@ -65,6 +234,19 @@
       "category": "Blogs",
       "published_at": "2026-12-21T23:05:56+00:00",
       "summary_zh": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4760ea28ca4547f4",
+      "title": "VC time travelling in Emacs",
+      "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
+      "author": "a@xkqr.org (kqr)",
+      "feed_title": "entropicthoughts.com",
+      "category": "Blogs",
+      "published_at": "2026-12-21T23:00:00+00:00",
+      "summary_zh": "VC time travelling in Emacs",
       "tags": [
         "tools"
       ]
@@ -213,144 +395,14 @@
       ]
     },
     {
-      "id": "835ea6c94a78f383",
-      "title": "Proposal for Anubis v2's configuration parser via HCL",
-      "url": "https://xeiaso.net/blog/2026/anubis-v2-hcl/",
-      "author": "",
-      "feed_title": "xeiaso.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "summary_zh": "Proposal for Anubis v2's configuration parser via HCL",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "125be3f3abccccb1",
-      "title": "Human Knowledge and Misuse Risk",
-      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
-      "author": "",
-      "feed_title": "borretti.me",
-      "category": "Blogs",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "summary_zh": "Human Knowledge and Misuse Risk",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8de8e518ab95cae4",
-      "title": "advent of places - little devil's slide military reservation",
-      "url": "https://computer.rip/2026-12-21-advent-21.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "summary_zh": "advent of places - little devil's slide military reservation",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e006ff0f05c8082c",
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "id": "1d365f8435dffefb",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
       "author": "",
       "feed_title": "simonwillison.net",
       "category": "Blogs",
-      "published_at": "2026-12-20T22:50:17+00:00",
-      "summary_zh": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "88b585d98d21605d",
-      "title": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
-      "url": "https://minimaxir.com/2026/12/nano-banana-3/",
-      "author": "",
-      "feed_title": "minimaxir.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T21:15:00+00:00",
-      "summary_zh": "Nano Banana 3 can reliably generate images that are not “AI Slop”",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2c43bffb1ea02bf0",
-      "title": "Write What You Understood, Don't Send a Copy and Paste",
-      "url": "https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T17:58:45+00:00",
-      "summary_zh": "Write What You Understood, Don't Send a Copy and Paste",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "353e31bbeeac0f4b",
-      "title": "WorkOS: Give AI Agents Their Own Identity",
-      "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-20T16:30:06+00:00",
-      "summary_zh": "WorkOS: Give AI Agents Their Own Identity",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "32c9ae94169c5324",
-      "title": "Winter solstice",
-      "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T13:32:44+00:00",
-      "summary_zh": "Winter solstice",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "65759ca087e9203a",
-      "title": "Tensor rank",
-      "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-20T13:25:55+00:00",
-      "summary_zh": "Tensor rank",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "492abe4ad8a805aa",
-      "title": "Two Years of FIRE - what's worked, what hasn't",
-      "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-20T12:34:32+00:00",
-      "summary_zh": "Two Years of FIRE - what's worked, what hasn't",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "acfa3378d98252a9",
-      "title": "How to use heat sinks",
-      "url": "https://dfarq.homeip.net/how-to-use-heat-sinks/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-use-heat-sinks",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-20T12:00:34+00:00",
-      "summary_zh": "How to use heat sinks",
+      "published_at": "2026-12-21T04:55:00+00:00",
+      "summary_zh": "Fetching and streaming user-provided URLs with safehttpx",
       "tags": [
         "tools"
       ]

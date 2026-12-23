@@ -1,0 +1,6 @@
+{
+  "id": "eb850db32ab8532e",
+  "title": "datasette-export-database 0.3a3",
+  "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p>\n        <blockquote>\n<ul>\n<li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>\n</ul>\n</blockquote>\n<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>"
+}
