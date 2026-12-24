@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "article_count": 31,
+  "date": "2026-12-24",
+  "article_count": 22,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
@@ -13,6 +13,149 @@
       "category": "Blogs",
       "published_at": "2026-12-28T00:00:00+00:00",
       "summary_zh": "Dec '26 Notes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1fd3e9e09515d2a0",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-23T23:55:15+00:00",
+      "summary_zh": "Datasette Edit (Datasette Advent Day 23)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "700ee8050e6b6456",
+      "title": "Clint Eastwood Dies at 96",
+      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-23T22:19:49+00:00",
+      "summary_zh": "Clint Eastwood Dies at 96",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "872e5ee4dbecadef",
+      "title": "The 2026 Hater's Guide To The AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-23T16:16:51+00:00",
+      "summary_zh": "The 2026 Hater's Guide To The AI Bubble",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "170c33102d603cc4",
+      "title": "The 2026 Hater's Guide To The AI Bubble [Ad-Free]",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/",
+      "author": "Ed Zitron",
+      "feed_title": "wheresyoured.at",
+      "category": "Blogs",
+      "published_at": "2026-12-23T16:01:05+00:00",
+      "summary_zh": "The 2026 Hater's Guide To The AI Bubble [Ad-Free]",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "94a2941f415c19ec",
+      "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-23T14:03:49+00:00",
+      "summary_zh": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6f69ce8f7dc59a6d",
+      "title": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
+      "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-23T12:34:18+00:00",
+      "summary_zh": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d95838da5931503d",
+      "title": "The Egghead breach of 2000",
+      "url": "https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&utm_medium=rss&utm_campaign=the-egghead-breach-of-2000",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-23T12:00:26+00:00",
+      "summary_zh": "The Egghead breach of 2000",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "772401b2d9abb155",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "summary_zh": "Quoting Boris Cherny",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "15e6d8667b7c2366",
+      "title": "This Week in Source Control: 23 December 2026",
+      "url": "https://nesbitt.io/2026/12/23/this-week-in-source-control.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "summary_zh": "This Week in Source Control: 23 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8cf404a30bc10fb8",
+      "title": "Mega Pebble software update!",
+      "url": "https://repebble.com/blog/mega-pebble-software-update",
+      "author": "",
+      "feed_title": "ericmigi.com",
+      "category": "Blogs",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "summary_zh": "Mega Pebble software update!",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "9da4b58206e9e513",
+      "title": "An overview of inference economics",
+      "url": "https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+      "author": "martin@martinalderson.com (Martin Alderson)",
+      "feed_title": "martinalderson.com",
+      "category": "Blogs",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "summary_zh": "An overview of inference economics",
       "tags": [
         "tools"
       ]
@@ -143,266 +286,6 @@
       "category": "Blogs",
       "published_at": "2026-12-22T08:00:00+00:00",
       "summary_zh": "What's that file on your computer?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5dcff24983cf9341",
-      "title": "2026 was another great year for this blog",
-      "url": "https://seangoedecke.com/2026-wrapup/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "summary_zh": "2026 was another great year for this blog",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ad9f4bdc98c6994b",
-      "title": "On living well",
-      "url": "https://danieldelaney.net/cogito/",
-      "author": "",
-      "feed_title": "danieldelaney.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "summary_zh": "On living well",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f30fecaffe92c4b1",
-      "title": "advent of places - the albuquerque air defense sector",
-      "url": "https://computer.rip/2026-12-22-advent-22.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "summary_zh": "advent of places - the albuquerque air defense sector",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "77021dadb6f519a8",
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T23:59:32+00:00",
-      "summary_zh": "Quoting Artificial Analysis",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "30ae68a82da6ca76",
-      "title": "[Sponsor] Queue: Your New Contacts App",
-      "url": "https://queue.community/?ref=df-post",
-      "author": "Daring Fireball Department of Commerce",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T23:48:28+00:00",
-      "summary_zh": "[Sponsor] Queue: Your New Contacts App",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c4be88a329f7690a",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T23:47:39+00:00",
-      "summary_zh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b5adacb2321c57a3",
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "author": "BrianKrebs",
-      "feed_title": "krebsonsecurity.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T23:05:56+00:00",
-      "summary_zh": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4760ea28ca4547f4",
-      "title": "VC time travelling in Emacs",
-      "url": "https://entropicthoughts.com/time-travelling-with-vc-mode",
-      "author": "a@xkqr.org (kqr)",
-      "feed_title": "entropicthoughts.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T23:00:00+00:00",
-      "summary_zh": "VC time travelling in Emacs",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3191a51e800b3bb1",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T22:26:43+00:00",
-      "summary_zh": "How to install an app on your Commodore 64",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e33f24b09cfedc85",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T22:26:43+00:00",
-      "summary_zh": "NYC’s venture capitalists need to love themselves",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3dfe39ce7564497d",
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T20:27:51+00:00",
-      "summary_zh": "Datasette Files (Datasette Advent Day 21)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1042138e7332bf67",
-      "title": "A Two-Minute Taste of Newsmax",
-      "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T19:03:40+00:00",
-      "summary_zh": "A Two-Minute Taste of Newsmax",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7b750b5d22f8e421",
-      "title": "A Link To Links About Links",
-      "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
-      "author": "",
-      "feed_title": "blog.jim-nielsen.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T19:00:00+00:00",
-      "summary_zh": "A Link To Links About Links",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "6de873c2704499e2",
-      "title": "Weekly Update 535: Live From Oslo With Stefán",
-      "url": "https://www.troyhunt.com/weekly-update-535/",
-      "author": "Troy Hunt",
-      "feed_title": "troyhunt.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T17:40:04+00:00",
-      "summary_zh": "Weekly Update 535: Live From Oslo With Stefán",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "bd08b735d629db4c",
-      "title": "Shape vs Position",
-      "url": "https://www.johndcook.com/blog/2026/12/21/shape-vs-position/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-21T15:09:10+00:00",
-      "summary_zh": "Shape vs Position",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7e12b24143872c6e",
-      "title": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
-      "url": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/",
-      "author": "Raymond Chen",
-      "feed_title": "devblogs.microsoft.com/oldnewthing",
-      "category": "Blogs",
-      "published_at": "2026-12-21T15:00:00+00:00",
-      "summary_zh": "Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "5723f149184671f3",
-      "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-21T12:34:42+00:00",
-      "summary_zh": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "6349db2b1d1490c9",
-      "title": "The biggest CRT ever made: Sony’s PVM-4300",
-      "url": "https://dfarq.homeip.net/the-biggest-crt-ever-made-sonys-pvm-4300/?utm_source=rss&utm_medium=rss&utm_campaign=the-biggest-crt-ever-made-sonys-pvm-4300",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T12:00:50+00:00",
-      "summary_zh": "The biggest CRT ever made: Sony’s PVM-4300",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "a9da4103bed90ac1",
-      "title": "The NetBSD Underneath: Xen, NVMM and ZFS",
-      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
-      "author": "Stefano Marinelli",
-      "feed_title": "it-notes.dragas.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T08:35:00+00:00",
-      "summary_zh": "The NetBSD Underneath: Xen, NVMM and ZFS",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1d365f8435dffefb",
-      "title": "Fetching and streaming user-provided URLs with safehttpx",
-      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-21T04:55:00+00:00",
-      "summary_zh": "Fetching and streaming user-provided URLs with safehttpx",
       "tags": [
         "tools"
       ]
