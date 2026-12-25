@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "article_count": 22,
+  "date": "2026-12-25",
+  "article_count": 14,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
@@ -13,6 +13,71 @@
       "category": "Blogs",
       "published_at": "2026-12-28T00:00:00+00:00",
       "summary_zh": "Dec '26 Notes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4cbfdd8eeca26412",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "summary_zh": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "23231379e34a6bb3",
+      "title": "Another Southern Hemisphere classic computer Christmas",
+      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+      "author": "ClassicHasClass (noreply@blogger.com)",
+      "feed_title": "oldvcr.blogspot.com",
+      "category": "Blogs",
+      "published_at": "2026-12-24T21:17:05+00:00",
+      "summary_zh": "Another Southern Hemisphere classic computer Christmas",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ef8f77eee74e67a3",
+      "title": "Watch the watch!",
+      "url": "https://garymarcus.substack.com/p/watch-the-watch",
+      "author": "Gary Marcus",
+      "feed_title": "garymarcus.substack.com",
+      "category": "Blogs",
+      "published_at": "2026-12-24T18:55:02+00:00",
+      "summary_zh": "Watch the watch!",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "073f56fa4b20f446",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "summary_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "82161c9b3c2bd1dd",
+      "title": "The first web server",
+      "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-24T12:00:14+00:00",
+      "summary_zh": "The first web server",
       "tags": [
         "tools"
       ]
@@ -83,19 +148,6 @@
       ]
     },
     {
-      "id": "6f69ce8f7dc59a6d",
-      "title": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
-      "url": "https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-23T12:34:18+00:00",
-      "summary_zh": "Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "id": "d95838da5931503d",
       "title": "The Egghead breach of 2000",
       "url": "https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&utm_medium=rss&utm_campaign=the-egghead-breach-of-2000",
@@ -130,162 +182,6 @@
       "category": "Blogs",
       "published_at": "2026-12-23T10:00:00+00:00",
       "summary_zh": "This Week in Source Control: 23 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "8cf404a30bc10fb8",
-      "title": "Mega Pebble software update!",
-      "url": "https://repebble.com/blog/mega-pebble-software-update",
-      "author": "",
-      "feed_title": "ericmigi.com",
-      "category": "Blogs",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "summary_zh": "Mega Pebble software update!",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9da4b58206e9e513",
-      "title": "An overview of inference economics",
-      "url": "https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-      "author": "martin@martinalderson.com (Martin Alderson)",
-      "feed_title": "martinalderson.com",
-      "category": "Blogs",
-      "published_at": "2026-12-23T00:00:00+00:00",
-      "summary_zh": "An overview of inference economics",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "92c366383e30cea8",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T23:58:27+00:00",
-      "summary_zh": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "eb850db32ab8532e",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T23:57:20+00:00",
-      "summary_zh": "datasette-export-database 0.3a3",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "9a919a35cbf83acc",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T23:53:09+00:00",
-      "summary_zh": "llm-anthropic 0.32",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f4b33855187dd6d1",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T23:49:26+00:00",
-      "summary_zh": "asgi-gzip 0.4",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ace2951800772577",
-      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
-      "author": "Dwarkesh Patel",
-      "feed_title": "dwarkesh.com",
-      "category": "Blogs",
-      "published_at": "2026-12-22T17:17:06+00:00",
-      "summary_zh": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ddc79daef4490be2",
-      "title": "My challenge to everyone making TLA+ model checkers",
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-      "author": "",
-      "feed_title": "buttondown.com/hillelwayne",
-      "category": "Blogs",
-      "published_at": "2026-12-22T17:07:43+00:00",
-      "summary_zh": "My challenge to everyone making TLA+ model checkers",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2a2f913f13e2ddab",
-      "title": "Post-quantum digital signatures",
-      "url": "https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-22T12:42:33+00:00",
-      "summary_zh": "Post-quantum digital signatures",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c04804c5089605fa",
-      "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-22T12:34:30+00:00",
-      "summary_zh": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dbb8516c22cf1733",
-      "title": "What happened to Maxtor hard drives",
-      "url": "https://dfarq.homeip.net/what-happened-to-maxtor-hard-drives/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-maxtor-hard-drives",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-22T12:00:22+00:00",
-      "summary_zh": "What happened to Maxtor hard drives",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1269be2c082d2b93",
-      "title": "What's that file on your computer?",
-      "url": "https://idiallo.com/blog/whats-that-file-on-your-computer",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-22T08:00:00+00:00",
-      "summary_zh": "What's that file on your computer?",
       "tags": [
         "tools"
       ]

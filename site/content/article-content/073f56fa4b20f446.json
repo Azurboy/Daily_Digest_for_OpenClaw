@@ -1,0 +1,6 @@
+{
+  "id": "073f56fa4b20f446",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+  "content": "<figure class=\"insert-image\"><img alt=\"System76 Thelio Astra Arm Ampere Altra Max Workstation running macOS\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/thelio-astra-macos-hackintosh-hero.jpg\" width=\"700\" />\n</figure>\n\n<p>This is a Mac.</p>\n<p>Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's <a href=\"https://github.com/geerlingguy/macos-on-ampere\">booting macOS 27 natively</a>. It's the Mac Pro I always wanted: arm64 with UEFI, 128 CPU cores (with a socketed CPU!), 8x DDR4 RAM slots, NVMe expansion, dual 25 Gbps SFP28 Ethernet<sup id=\"fnref:1\"><a class=\"footnote-ref\" href=\"#fn:1\">1</a></sup>, and 128 lanes of PCIe.</p>\n<p>In the video I published on my YouTube channel today, I show it <em>and a Raspberry Pi 5</em> booting macOS with custom Metal drivers for a variety of discrete AMD GPUs<sup id=\"fnref:2\"><a class=\"footnote-ref\" href=\"#fn:2\">2</a></sup>—as well as Metal for the Pi's own VideoCore VII GPU!</p>"
+}
