@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-26",
+  "article_count": 13,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "c7728613848b88fe",
+      "title": "Dec '26 Notes",
+      "url": "https://susam.net/26l.html",
+      "author": "",
+      "feed_title": "susam.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "summary_zh": "Dec '26 Notes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "249103414a4ff87b",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "summary_zh": "Pelican brass band Christmas carols",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "83edb3ce8c7f5875",
+      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-25T12:34:38+00:00",
+      "summary_zh": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "39fd800a584e01dd",
+      "title": "Time names the computer its person of the year, 1982",
+      "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T12:00:05+00:00",
+      "summary_zh": "Time names the computer its person of the year, 1982",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4bb83deed9165c19",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "summary_zh": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ff29e14af4239c53",
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "author": "",
+      "feed_title": "michael.stapelberg.ch",
+      "category": "Blogs",
+      "published_at": "2026-12-25T08:36:00+00:00",
+      "summary_zh": "My vibe-coded Go WiFi supplicant gets me online!",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ca5688f1fe1521ee",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T08:16:59+00:00",
+      "summary_zh": "This Week on The Analog Antiquarian",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d1e5c62336cc0b1e",
+      "title": "advent of places - colmor cutoff",
+      "url": "https://computer.rip/2026-12-25-advent-25.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "summary_zh": "advent of places - colmor cutoff",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4cbfdd8eeca26412",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-24T22:58:15+00:00",
+      "summary_zh": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "23231379e34a6bb3",
+      "title": "Another Southern Hemisphere classic computer Christmas",
+      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
+      "author": "ClassicHasClass (noreply@blogger.com)",
+      "feed_title": "oldvcr.blogspot.com",
+      "category": "Blogs",
+      "published_at": "2026-12-24T21:17:05+00:00",
+      "summary_zh": "Another Southern Hemisphere classic computer Christmas",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "073f56fa4b20f446",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "summary_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fc276215e95555e4",
+      "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-24T12:34:39+00:00",
+      "summary_zh": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "82161c9b3c2bd1dd",
+      "title": "The first web server",
+      "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-24T12:00:14+00:00",
+      "summary_zh": "The first web server",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

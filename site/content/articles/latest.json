@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "article_count": 14,
+  "date": "2026-12-26",
+  "article_count": 13,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
@@ -13,6 +13,97 @@
       "category": "Blogs",
       "published_at": "2026-12-28T00:00:00+00:00",
       "summary_zh": "Dec '26 Notes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "249103414a4ff87b",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "summary_zh": "Pelican brass band Christmas carols",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "83edb3ce8c7f5875",
+      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-25T12:34:38+00:00",
+      "summary_zh": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "39fd800a584e01dd",
+      "title": "Time names the computer its person of the year, 1982",
+      "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T12:00:05+00:00",
+      "summary_zh": "Time names the computer its person of the year, 1982",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4bb83deed9165c19",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T11:31:54+00:00",
+      "summary_zh": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ff29e14af4239c53",
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "author": "",
+      "feed_title": "michael.stapelberg.ch",
+      "category": "Blogs",
+      "published_at": "2026-12-25T08:36:00+00:00",
+      "summary_zh": "My vibe-coded Go WiFi supplicant gets me online!",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ca5688f1fe1521ee",
+      "title": "This Week on The Analog Antiquarian",
+      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+      "author": "Jimmy Maher",
+      "feed_title": "filfre.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T08:16:59+00:00",
+      "summary_zh": "This Week on The Analog Antiquarian",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d1e5c62336cc0b1e",
+      "title": "advent of places - colmor cutoff",
+      "url": "https://computer.rip/2026-12-25-advent-25.html",
+      "author": "",
+      "feed_title": "computer.rip",
+      "category": "Blogs",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "summary_zh": "advent of places - colmor cutoff",
       "tags": [
         "tools"
       ]
@@ -44,19 +135,6 @@
       ]
     },
     {
-      "id": "ef8f77eee74e67a3",
-      "title": "Watch the watch!",
-      "url": "https://garymarcus.substack.com/p/watch-the-watch",
-      "author": "Gary Marcus",
-      "feed_title": "garymarcus.substack.com",
-      "category": "Blogs",
-      "published_at": "2026-12-24T18:55:02+00:00",
-      "summary_zh": "Watch the watch!",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
       "id": "073f56fa4b20f446",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
@@ -70,6 +148,19 @@
       ]
     },
     {
+      "id": "fc276215e95555e4",
+      "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-24T12:34:39+00:00",
+      "summary_zh": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "82161c9b3c2bd1dd",
       "title": "The first web server",
       "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
@@ -78,110 +169,6 @@
       "category": "Blogs",
       "published_at": "2026-12-24T12:00:14+00:00",
       "summary_zh": "The first web server",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1fd3e9e09515d2a0",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-23T23:55:15+00:00",
-      "summary_zh": "Datasette Edit (Datasette Advent Day 23)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "700ee8050e6b6456",
-      "title": "Clint Eastwood Dies at 96",
-      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-23T22:19:49+00:00",
-      "summary_zh": "Clint Eastwood Dies at 96",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "872e5ee4dbecadef",
-      "title": "The 2026 Hater's Guide To The AI Bubble",
-      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-23T16:16:51+00:00",
-      "summary_zh": "The 2026 Hater's Guide To The AI Bubble",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "170c33102d603cc4",
-      "title": "The 2026 Hater's Guide To The AI Bubble [Ad-Free]",
-      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/",
-      "author": "Ed Zitron",
-      "feed_title": "wheresyoured.at",
-      "category": "Blogs",
-      "published_at": "2026-12-23T16:01:05+00:00",
-      "summary_zh": "The 2026 Hater's Guide To The AI Bubble [Ad-Free]",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "94a2941f415c19ec",
-      "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
-      "author": "Brian Potter",
-      "feed_title": "construction-physics.com",
-      "category": "Blogs",
-      "published_at": "2026-12-23T14:03:49+00:00",
-      "summary_zh": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d95838da5931503d",
-      "title": "The Egghead breach of 2000",
-      "url": "https://dfarq.homeip.net/the-egghead-breach-of-2000/?utm_source=rss&utm_medium=rss&utm_campaign=the-egghead-breach-of-2000",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-23T12:00:26+00:00",
-      "summary_zh": "The Egghead breach of 2000",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "772401b2d9abb155",
-      "title": "Quoting Boris Cherny",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-23T10:29:47+00:00",
-      "summary_zh": "Quoting Boris Cherny",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "15e6d8667b7c2366",
-      "title": "This Week in Source Control: 23 December 2026",
-      "url": "https://nesbitt.io/2026/12/23/this-week-in-source-control.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-23T10:00:00+00:00",
-      "summary_zh": "This Week in Source Control: 23 December 2026",
       "tags": [
         "tools"
       ]
