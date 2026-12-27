@@ -1,18 +1,135 @@
 {
-  "date": "2026-12-26",
-  "article_count": 13,
+  "date": "2026-12-27",
+  "article_count": 17,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
     {
-      "id": "c7728613848b88fe",
-      "title": "Dec '26 Notes",
-      "url": "https://susam.net/26l.html",
-      "author": "",
-      "feed_title": "susam.net",
+      "id": "015ce18847de6338",
+      "title": "★ Textism, Retooled and Rejoiced",
+      "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
       "category": "Blogs",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "summary_zh": "Dec '26 Notes",
+      "published_at": "2026-12-26T23:08:16+00:00",
+      "summary_zh": "★ Textism, Retooled and Rejoiced",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ecd93ac0ec9198dd",
+      "title": "Widest possible Möbius strip",
+      "url": "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T16:59:36+00:00",
+      "summary_zh": "Widest possible Möbius strip",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1e65668a8fd2a226",
+      "title": "Good Integers",
+      "url": "https://www.johndcook.com/blog/2026/12/26/good-integers/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:39:35+00:00",
+      "summary_zh": "Good Integers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e32776f420bb8da0",
+      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:37:13+00:00",
+      "summary_zh": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "04fc874452d56cbd",
+      "title": "Solving configuration issues",
+      "url": "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:14:26+00:00",
+      "summary_zh": "Solving configuration issues",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b8438a3e4940e21a",
+      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-26T12:34:14+00:00",
+      "summary_zh": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "70cef85f726c8b27",
+      "title": "Convert PS/2 to USB",
+      "url": "https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&utm_medium=rss&utm_campaign=convert-ps-2-to-usb",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-26T12:00:49+00:00",
+      "summary_zh": "Convert PS/2 to USB",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "00d985bdd5ad0c60",
+      "title": "This Week in Package Management: 26 December 2026",
+      "url": "https://nesbitt.io/2026/12/26/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 26 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f47efeb53b6d5c40",
+      "title": "AI Videos are a lot like Six Seven",
+      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T08:45:00+00:00",
+      "summary_zh": "AI Videos are a lot like Six Seven",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "421042f0916d81e4",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "summary_zh": "Quoting Sholto Douglas, Anthropic",
       "tags": [
         "tools"
       ]
@@ -70,6 +187,19 @@
       ]
     },
     {
+      "id": "64ff10c9281d930c",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-25T08:57:27+00:00",
+      "summary_zh": "datasette-sparklines 0.1",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
       "id": "ff29e14af4239c53",
       "title": "My vibe-coded Go WiFi supplicant gets me online!",
       "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
@@ -91,84 +221,6 @@
       "category": "Blogs",
       "published_at": "2026-12-25T08:16:59+00:00",
       "summary_zh": "This Week on The Analog Antiquarian",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "d1e5c62336cc0b1e",
-      "title": "advent of places - colmor cutoff",
-      "url": "https://computer.rip/2026-12-25-advent-25.html",
-      "author": "",
-      "feed_title": "computer.rip",
-      "category": "Blogs",
-      "published_at": "2026-12-25T00:00:00+00:00",
-      "summary_zh": "advent of places - colmor cutoff",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4cbfdd8eeca26412",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-24T22:58:15+00:00",
-      "summary_zh": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "23231379e34a6bb3",
-      "title": "Another Southern Hemisphere classic computer Christmas",
-      "url": "https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html",
-      "author": "ClassicHasClass (noreply@blogger.com)",
-      "feed_title": "oldvcr.blogspot.com",
-      "category": "Blogs",
-      "published_at": "2026-12-24T21:17:05+00:00",
-      "summary_zh": "Another Southern Hemisphere classic computer Christmas",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "073f56fa4b20f446",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
-      "feed_title": "jeffgeerling.com",
-      "category": "Blogs",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "summary_zh": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fc276215e95555e4",
-      "title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-24T12:34:39+00:00",
-      "summary_zh": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "82161c9b3c2bd1dd",
-      "title": "The first web server",
-      "url": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-24T12:00:14+00:00",
-      "summary_zh": "The first web server",
       "tags": [
         "tools"
       ]

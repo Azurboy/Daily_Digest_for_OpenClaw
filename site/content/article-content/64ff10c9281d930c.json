@@ -1,0 +1,6 @@
+{
+  "id": "64ff10c9281d930c",
+  "title": "datasette-sparklines 0.1",
+  "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+  "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p>\n        <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p>\n<p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.net/static/2026/datasette-sparklines.webp\" /></p>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>"
+}
