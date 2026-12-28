@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-28",
+  "article_count": 20,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "2779a5d1ac3b5a8e",
+      "title": "Nobody Complains About Freedom of Speech",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T02:55:58+00:00",
+      "summary_zh": "Nobody Complains About Freedom of Speech",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "30ae68a82da6ca76",
+      "title": "Queue",
+      "url": "https://queue.community/?ref=df-post",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T20:13:43+00:00",
+      "summary_zh": "Queue",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97ffa512cd9bc88b",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:34:35+00:00",
+      "summary_zh": "\"Goodbye, World!\" A funeral for coding",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "58cf9baac8631fed",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "summary_zh": "Publishing Git repos with a static site generator",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0b413494f557edfd",
+      "title": "Should I take a pay cut for a new job?",
+      "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:00:02+00:00",
+      "summary_zh": "Should I take a pay cut for a new job?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0a8fe079a7b55dc6",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "summary_zh": "Endings and Beginnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "447b87e5e785ae3e",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "summary_zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "aa4cbdc80b1e299c",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Managers, here's why you should still hire human engineers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7c2586deef2fbdd1",
+      "title": "Endings and Beginnings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "author": "Armin Ronacher",
+      "feed_title": "lucumr.pocoo.org",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Endings and Beginnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4805d28f18f2c889",
+      "title": "Happy Holidays!",
+      "url": "https://susam.net/fc.html",
+      "author": "",
+      "feed_title": "susam.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Happy Holidays!",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "015ce18847de6338",
+      "title": "★ Textism, Retooled and Rejoiced",
+      "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-26T23:08:16+00:00",
+      "summary_zh": "★ Textism, Retooled and Rejoiced",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ecd93ac0ec9198dd",
+      "title": "Widest possible Möbius strip",
+      "url": "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T16:59:36+00:00",
+      "summary_zh": "Widest possible Möbius strip",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1e65668a8fd2a226",
+      "title": "Good Integers",
+      "url": "https://www.johndcook.com/blog/2026/12/26/good-integers/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:39:35+00:00",
+      "summary_zh": "Good Integers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e32776f420bb8da0",
+      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:37:13+00:00",
+      "summary_zh": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "04fc874452d56cbd",
+      "title": "Solving configuration issues",
+      "url": "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T13:14:26+00:00",
+      "summary_zh": "Solving configuration issues",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b8438a3e4940e21a",
+      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-26T12:34:14+00:00",
+      "summary_zh": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "70cef85f726c8b27",
+      "title": "Convert PS/2 to USB",
+      "url": "https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&utm_medium=rss&utm_campaign=convert-ps-2-to-usb",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-26T12:00:49+00:00",
+      "summary_zh": "Convert PS/2 to USB",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "00d985bdd5ad0c60",
+      "title": "This Week in Package Management: 26 December 2026",
+      "url": "https://nesbitt.io/2026/12/26/this-week-in-package-management.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "summary_zh": "This Week in Package Management: 26 December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f47efeb53b6d5c40",
+      "title": "AI Videos are a lot like Six Seven",
+      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-26T08:45:00+00:00",
+      "summary_zh": "AI Videos are a lot like Six Seven",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "421042f0916d81e4",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "summary_zh": "Quoting Sholto Douglas, Anthropic",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}

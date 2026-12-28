@@ -1,9 +1,139 @@
 {
-  "date": "2026-12-27",
-  "article_count": 17,
+  "date": "2026-12-28",
+  "article_count": 20,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "2779a5d1ac3b5a8e",
+      "title": "Nobody Complains About Freedom of Speech",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T02:55:58+00:00",
+      "summary_zh": "Nobody Complains About Freedom of Speech",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "30ae68a82da6ca76",
+      "title": "Queue",
+      "url": "https://queue.community/?ref=df-post",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T20:13:43+00:00",
+      "summary_zh": "Queue",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97ffa512cd9bc88b",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:34:35+00:00",
+      "summary_zh": "\"Goodbye, World!\" A funeral for coding",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "58cf9baac8631fed",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "summary_zh": "Publishing Git repos with a static site generator",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0b413494f557edfd",
+      "title": "Should I take a pay cut for a new job?",
+      "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:00:02+00:00",
+      "summary_zh": "Should I take a pay cut for a new job?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0a8fe079a7b55dc6",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "summary_zh": "Endings and Beginnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "447b87e5e785ae3e",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "summary_zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "aa4cbdc80b1e299c",
+      "title": "Managers, here's why you should still hire human engineers",
+      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Managers, here's why you should still hire human engineers",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "7c2586deef2fbdd1",
+      "title": "Endings and Beginnings",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "author": "Armin Ronacher",
+      "feed_title": "lucumr.pocoo.org",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Endings and Beginnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4805d28f18f2c889",
+      "title": "Happy Holidays!",
+      "url": "https://susam.net/fc.html",
+      "author": "",
+      "feed_title": "susam.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "summary_zh": "Happy Holidays!",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "015ce18847de6338",
       "title": "★ Textism, Retooled and Rejoiced",
@@ -130,97 +260,6 @@
       "category": "Blogs",
       "published_at": "2026-12-26T05:10:47+00:00",
       "summary_zh": "Quoting Sholto Douglas, Anthropic",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "249103414a4ff87b",
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-25T15:45:33+00:00",
-      "summary_zh": "Pelican brass band Christmas carols",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "83edb3ce8c7f5875",
-      "title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
-      "url": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-25T12:34:38+00:00",
-      "summary_zh": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "39fd800a584e01dd",
-      "title": "Time names the computer its person of the year, 1982",
-      "url": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-25T12:00:05+00:00",
-      "summary_zh": "Time names the computer its person of the year, 1982",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4bb83deed9165c19",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-25T11:31:54+00:00",
-      "summary_zh": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "64ff10c9281d930c",
-      "title": "datasette-sparklines 0.1",
-      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-25T08:57:27+00:00",
-      "summary_zh": "datasette-sparklines 0.1",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ff29e14af4239c53",
-      "title": "My vibe-coded Go WiFi supplicant gets me online!",
-      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-      "author": "",
-      "feed_title": "michael.stapelberg.ch",
-      "category": "Blogs",
-      "published_at": "2026-12-25T08:36:00+00:00",
-      "summary_zh": "My vibe-coded Go WiFi supplicant gets me online!",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ca5688f1fe1521ee",
-      "title": "This Week on The Analog Antiquarian",
-      "url": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
-      "author": "Jimmy Maher",
-      "feed_title": "filfre.net",
-      "category": "Blogs",
-      "published_at": "2026-12-25T08:16:59+00:00",
-      "summary_zh": "This Week on The Analog Antiquarian",
       "tags": [
         "tools"
       ]
