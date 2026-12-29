@@ -1,9 +1,113 @@
 {
-  "date": "2026-12-28",
-  "article_count": 20,
+  "date": "2026-12-29",
+  "article_count": 16,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "feb6a4dd80a29a3c",
+      "title": "In the Bunker With Larry David",
+      "url": "https://new.life.com/stories-details/larry-david-golf",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T00:29:30+00:00",
+      "summary_zh": "In the Bunker With Larry David",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fd51af4d62caaf55",
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T22:23:56+00:00",
+      "summary_zh": "[Sponsor] Copilot Money",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "67e8b25d2ff6b909",
+      "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T17:31:34+00:00",
+      "summary_zh": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a8c44367cc95644a",
+      "title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:42:57+00:00",
+      "summary_zh": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8912c4bba4aeb0c6",
+      "title": "Top 10 posts of 2026",
+      "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:13:18+00:00",
+      "summary_zh": "Top 10 posts of 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "722b036c6f8adb36",
+      "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:34:12+00:00",
+      "summary_zh": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6dfb3ed8f75b3ef2",
+      "title": "How Stewart Cheifet introduced computers to the USA",
+      "url": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:00:04+00:00",
+      "summary_zh": "How Stewart Cheifet introduced computers to the USA",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0e7fc55a96399ed6",
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T08:15:00+00:00",
+      "summary_zh": "I Already Had tmux",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "2779a5d1ac3b5a8e",
       "title": "Nobody Complains About Freedom of Speech",
@@ -26,6 +130,19 @@
       "category": "Blogs",
       "published_at": "2026-12-27T20:13:43+00:00",
       "summary_zh": "Queue",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1b4e658b08806f96",
+      "title": "Making Things vs. Saying Things",
+      "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-27T19:00:00+00:00",
+      "summary_zh": "Making Things vs. Saying Things",
       "tags": [
         "tools"
       ]
@@ -91,175 +208,6 @@
       "category": "Blogs",
       "published_at": "2026-12-27T10:05:56+00:00",
       "summary_zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "aa4cbdc80b1e299c",
-      "title": "Managers, here's why you should still hire human engineers",
-      "url": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-      "author": "",
-      "feed_title": "seangoedecke.com",
-      "category": "Blogs",
-      "published_at": "2026-12-27T00:00:00+00:00",
-      "summary_zh": "Managers, here's why you should still hire human engineers",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "7c2586deef2fbdd1",
-      "title": "Endings and Beginnings",
-      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-      "author": "Armin Ronacher",
-      "feed_title": "lucumr.pocoo.org",
-      "category": "Blogs",
-      "published_at": "2026-12-27T00:00:00+00:00",
-      "summary_zh": "Endings and Beginnings",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4805d28f18f2c889",
-      "title": "Happy Holidays!",
-      "url": "https://susam.net/fc.html",
-      "author": "",
-      "feed_title": "susam.net",
-      "category": "Blogs",
-      "published_at": "2026-12-27T00:00:00+00:00",
-      "summary_zh": "Happy Holidays!",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "015ce18847de6338",
-      "title": "★ Textism, Retooled and Rejoiced",
-      "url": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-26T23:08:16+00:00",
-      "summary_zh": "★ Textism, Retooled and Rejoiced",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ecd93ac0ec9198dd",
-      "title": "Widest possible Möbius strip",
-      "url": "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-26T16:59:36+00:00",
-      "summary_zh": "Widest possible Möbius strip",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1e65668a8fd2a226",
-      "title": "Good Integers",
-      "url": "https://www.johndcook.com/blog/2026/12/26/good-integers/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-26T13:39:35+00:00",
-      "summary_zh": "Good Integers",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e32776f420bb8da0",
-      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
-      "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
-      "author": "Brian Potter",
-      "feed_title": "construction-physics.com",
-      "category": "Blogs",
-      "published_at": "2026-12-26T13:37:13+00:00",
-      "summary_zh": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "04fc874452d56cbd",
-      "title": "Solving configuration issues",
-      "url": "https://www.johndcook.com/blog/2026/12/26/configuration-issue/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-26T13:14:26+00:00",
-      "summary_zh": "Solving configuration issues",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b8438a3e4940e21a",
-      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-26T12:34:14+00:00",
-      "summary_zh": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "70cef85f726c8b27",
-      "title": "Convert PS/2 to USB",
-      "url": "https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&utm_medium=rss&utm_campaign=convert-ps-2-to-usb",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-26T12:00:49+00:00",
-      "summary_zh": "Convert PS/2 to USB",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "00d985bdd5ad0c60",
-      "title": "This Week in Package Management: 26 December 2026",
-      "url": "https://nesbitt.io/2026/12/26/this-week-in-package-management.html",
-      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
-      "feed_title": "nesbitt.io",
-      "category": "Blogs",
-      "published_at": "2026-12-26T10:00:00+00:00",
-      "summary_zh": "This Week in Package Management: 26 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f47efeb53b6d5c40",
-      "title": "AI Videos are a lot like Six Seven",
-      "url": "https://idiallo.com/blog/ai-videos-are-six-seven",
-      "author": "rss@idiallo.com",
-      "feed_title": "idiallo.com",
-      "category": "Blogs",
-      "published_at": "2026-12-26T08:45:00+00:00",
-      "summary_zh": "AI Videos are a lot like Six Seven",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "421042f0916d81e4",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-26T05:10:47+00:00",
-      "summary_zh": "Quoting Sholto Douglas, Anthropic",
       "tags": [
         "tools"
       ]

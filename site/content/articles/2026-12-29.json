@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-29",
+  "article_count": 16,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "feb6a4dd80a29a3c",
+      "title": "In the Bunker With Larry David",
+      "url": "https://new.life.com/stories-details/larry-david-golf",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T00:29:30+00:00",
+      "summary_zh": "In the Bunker With Larry David",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fd51af4d62caaf55",
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T22:23:56+00:00",
+      "summary_zh": "[Sponsor] Copilot Money",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "67e8b25d2ff6b909",
+      "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T17:31:34+00:00",
+      "summary_zh": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a8c44367cc95644a",
+      "title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:42:57+00:00",
+      "summary_zh": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8912c4bba4aeb0c6",
+      "title": "Top 10 posts of 2026",
+      "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:13:18+00:00",
+      "summary_zh": "Top 10 posts of 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "722b036c6f8adb36",
+      "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:34:12+00:00",
+      "summary_zh": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6dfb3ed8f75b3ef2",
+      "title": "How Stewart Cheifet introduced computers to the USA",
+      "url": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:00:04+00:00",
+      "summary_zh": "How Stewart Cheifet introduced computers to the USA",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0e7fc55a96399ed6",
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T08:15:00+00:00",
+      "summary_zh": "I Already Had tmux",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "2779a5d1ac3b5a8e",
+      "title": "Nobody Complains About Freedom of Speech",
+      "url": "https://idiallo.com/byte-size/free-speech-violation",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T02:55:58+00:00",
+      "summary_zh": "Nobody Complains About Freedom of Speech",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "30ae68a82da6ca76",
+      "title": "Queue",
+      "url": "https://queue.community/?ref=df-post",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T20:13:43+00:00",
+      "summary_zh": "Queue",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1b4e658b08806f96",
+      "title": "Making Things vs. Saying Things",
+      "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-27T19:00:00+00:00",
+      "summary_zh": "Making Things vs. Saying Things",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "97ffa512cd9bc88b",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:34:35+00:00",
+      "summary_zh": "\"Goodbye, World!\" A funeral for coding",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "58cf9baac8631fed",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "summary_zh": "Publishing Git repos with a static site generator",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0b413494f557edfd",
+      "title": "Should I take a pay cut for a new job?",
+      "url": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T12:00:02+00:00",
+      "summary_zh": "Should I take a pay cut for a new job?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0a8fe079a7b55dc6",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "summary_zh": "Endings and Beginnings",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "447b87e5e785ae3e",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "summary_zh": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}
