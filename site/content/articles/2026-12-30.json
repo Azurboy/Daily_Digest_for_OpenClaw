@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-30",
+  "article_count": 25,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "59c1b16195d77b68",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "summary_zh": "Jarvis",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "dbb425f7bc498014",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "summary_zh": "Quoting Amos Wenger",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "cb6d3ab114fc17ab",
+      "title": "I Agree With This Part: ‘Humans Are So Stupid’",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T00:22:22+00:00",
+      "summary_zh": "I Agree With This Part: ‘Humans Are So Stupid’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3eb439b31fc83dc3",
+      "title": "A Brief History of Human Condition",
+      "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
+      "author": "Alex Kladov",
+      "feed_title": "matklad.github.io",
+      "category": "Blogs",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "summary_zh": "A Brief History of Human Condition",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f58461bea72bd68c",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "author": "BrianKrebs",
+      "feed_title": "krebsonsecurity.com",
+      "category": "Blogs",
+      "published_at": "2026-12-29T23:17:21+00:00",
+      "summary_zh": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "552b96803f83421a",
+      "title": "You Can’t Reorder StandBy Faces, Either",
+      "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T21:40:13+00:00",
+      "summary_zh": "You Can’t Reorder StandBy Faces, Either",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b52f3959d2476ee5",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "summary_zh": "Datasette video advent calendar retrospective",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "cacf4bb853241468",
+      "title": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+      "url": "https://mbbischoff.com/radars/FB26086302/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T18:57:06+00:00",
+      "summary_zh": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e8f209053aa2665d",
+      "title": "Follow-Up on Last Month’s 1Password Breach",
+      "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T18:36:42+00:00",
+      "summary_zh": "Follow-Up on Last Month’s 1Password Breach",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1222509e211319ae",
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T18:33:42+00:00",
+      "summary_zh": "Trust in Claude Is Eroding",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "32351a72ff058e4c",
+      "title": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
+      "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T18:00:28+00:00",
+      "summary_zh": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "93f5339e260f2147",
+      "title": "Site updates",
+      "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-29T16:57:22+00:00",
+      "summary_zh": "Site updates",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fd601673258a4804",
+      "title": "How Anthropic Runs",
+      "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T15:15:09+00:00",
+      "summary_zh": "How Anthropic Runs",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "831401b686fe432b",
+      "title": "Game Review: Split Fiction ★★★☆☆",
+      "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-29T12:34:14+00:00",
+      "summary_zh": "Game Review: Split Fiction ★★★☆☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "4b773b5fc63155ef",
+      "title": "What happened to Abit motherboards",
+      "url": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T12:00:04+00:00",
+      "summary_zh": "What happened to Abit motherboards",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "feb6a4dd80a29a3c",
+      "title": "In the Bunker With Larry David",
+      "url": "https://new.life.com/stories-details/larry-david-golf",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-29T00:29:30+00:00",
+      "summary_zh": "In the Bunker With Larry David",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "ded90520aa0aa7df",
+      "title": "Simple VM isolation for agents on macOS",
+      "url": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+      "author": "",
+      "feed_title": "rakhim.exotext.com",
+      "category": "Blogs",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "summary_zh": "Simple VM isolation for agents on macOS",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8cf59a6dce7e62a7",
+      "title": "One-liner for percentile annotations",
+      "url": "https://entropicthoughts.com/percentile-annotations-oneliner",
+      "author": "a@xkqr.org (kqr)",
+      "feed_title": "entropicthoughts.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T23:00:00+00:00",
+      "summary_zh": "One-liner for percentile annotations",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "fd51af4d62caaf55",
+      "title": "[Sponsor] Copilot Money",
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+      "author": "Daring Fireball Department of Commerce",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T22:23:56+00:00",
+      "summary_zh": "[Sponsor] Copilot Money",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "67e8b25d2ff6b909",
+      "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "url": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T17:31:34+00:00",
+      "summary_zh": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "a8c44367cc95644a",
+      "title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:42:57+00:00",
+      "summary_zh": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "8912c4bba4aeb0c6",
+      "title": "Top 10 posts of 2026",
+      "url": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "author": "John",
+      "feed_title": "johndcook.com",
+      "category": "Blogs",
+      "published_at": "2026-12-28T15:13:18+00:00",
+      "summary_zh": "Top 10 posts of 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "722b036c6f8adb36",
+      "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "url": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:34:12+00:00",
+      "summary_zh": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "6dfb3ed8f75b3ef2",
+      "title": "How Stewart Cheifet introduced computers to the USA",
+      "url": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T12:00:04+00:00",
+      "summary_zh": "How Stewart Cheifet introduced computers to the USA",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0e7fc55a96399ed6",
+      "title": "I Already Had tmux",
+      "url": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+      "author": "Stefano Marinelli",
+      "feed_title": "it-notes.dragas.net",
+      "category": "Blogs",
+      "published_at": "2026-12-28T08:15:00+00:00",
+      "summary_zh": "I Already Had tmux",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}
