@@ -1,0 +1,6 @@
+{
+  "id": "3eff105a4de31957",
+  "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+  "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+  "content": "<p><a href=\"https://github.com/Cosmo/pectin\">Pectin</a> and <a href=\"https://github.com/Cam396/ProjectMalum\">Project Malum</a> (which let you run macOS on a Pi 5) both added <a href=\"https://github.com/Cosmo/pectin/blob/f2a81c1c2155b6d518d06073fb5ff000316802bc/docs/runtime.md#sleep\">Sleep</a> and <a href=\"https://github.com/Cosmo/pectin/blob/f2a81c1c2155b6d518d06073fb5ff000316802bc/docs/runtime.md#wake-on-lan\">Wake-on-LAN</a> support.</p>\n<figure class=\"insert-image\"><img alt=\"macOS Sleep menu item selected on Pi 5 running Pectin\" height=\"auto\" src=\"https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/macos-sleep-menu-item.jpeg\" width=\"700\" />\n</figure>\n\n<p>Wake-on-LAN (WoL) allows computers to be woken from sleep (or in some cases, booted from poweroff) when a 'magic packet' is sent to the computer's Ethernet port.</p>\n<p>The Raspberry Pi 5's RP1 chip can be powered even when the main SoC is powered down, and is where the Ethernet 'GEM' is located, which responds to these packets.</p>"
+}

@@ -1,9 +1,269 @@
 {
-  "date": "2026-12-31",
-  "article_count": 32,
+  "date": "2027-01-01",
+  "article_count": 31,
   "tokens_used": 0,
   "ai_model": "deepseek-ai/DeepSeek-V3.2",
   "articles": [
+    {
+      "id": "9ee1f151064623e1",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2027-01-01T01:39:12+00:00",
+      "summary_zh": "Quoting Ben Collins",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d1aad29156121d15",
+      "title": "Summary of reading: October - December 2026",
+      "url": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+      "author": "Eli Bendersky",
+      "feed_title": "eli.thegreenplace.net",
+      "category": "Blogs",
+      "published_at": "2027-01-01T01:06:00+00:00",
+      "summary_zh": "Summary of reading: October - December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "703bd3446330d330",
+      "title": "My 2026 Web Traffic",
+      "url": "https://idiallo.com/blog/my-2026-web-traffic",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:01+00:00",
+      "summary_zh": "My 2026 Web Traffic",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "10fe7c3b455a5e89",
+      "title": "Moral mazes in big tech companies",
+      "url": "https://seangoedecke.com/moral-mazes/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "summary_zh": "Moral mazes in big tech companies",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5887e999e94bec20",
+      "title": "Books I Enjoyed In 2026H2",
+      "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "summary_zh": "Books I Enjoyed In 2026H2",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "60135369e873e930",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "summary_zh": "unkernel",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c63b89b5cd01be89",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "summary_zh": "Grok 5 and River-1-Base",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b9a890f4454c269e",
+      "title": "You Were Never Getting That Job",
+      "url": "https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:08:01+00:00",
+      "summary_zh": "You Were Never Getting That Job",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "815c88a7a2cdf05d",
+      "title": "★ The Ten Badge Commandments",
+      "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T20:25:47+00:00",
+      "summary_zh": "★ The Ten Badge Commandments",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "615bf4832ff1eb76",
+      "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+      "url": "https://www.troyhunt.com/weekly-update-536/",
+      "author": "Troy Hunt",
+      "feed_title": "troyhunt.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T15:44:51+00:00",
+      "summary_zh": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3eff105a4de31957",
+      "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+      "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T15:30:00+00:00",
+      "summary_zh": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c6de053b689316b0",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-31T14:45:00+00:00",
+      "summary_zh": "How software development lost its way, and how we can continue to make serious software",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "43660efa2c58470b",
+      "title": "Kieran Healy: ‘Cars and Income in New York City’",
+      "url": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T14:02:54+00:00",
+      "summary_zh": "Kieran Healy: ‘Cars and Income in New York City’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e91db4f4702a03ee",
+      "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+      "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T13:02:34+00:00",
+      "summary_zh": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "80364c4639e13c07",
+      "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-31T12:34:18+00:00",
+      "summary_zh": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "cbd03e109c92a571",
+      "title": "Apple II+ discontinued December 31, 1982",
+      "url": "https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T12:00:57+00:00",
+      "summary_zh": "Apple II+ discontinued December 31, 1982",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "25b5deaab204edd1",
+      "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T08:40:00+00:00",
+      "summary_zh": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0ca04e1a85d23bb2",
+      "title": "Notes from December 2026",
+      "url": "https://evanhahn.com/notes-from-december-2026/",
+      "author": "",
+      "feed_title": "evanhahn.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T06:00:00+00:00",
+      "summary_zh": "Notes from December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3191a51e800b3bb1",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T05:32:08+00:00",
+      "summary_zh": "How to install an app on your Commodore 64",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e33f24b09cfedc85",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T05:32:08+00:00",
+      "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
     {
       "id": "1c65d66278c0871a",
       "title": "I was about to delete Ladybird, but they added extensions",
@@ -65,32 +325,6 @@
       "category": "Blogs",
       "published_at": "2026-12-30T18:18:04+00:00",
       "summary_zh": "‘Clear and Present Danger: The AI Broligarchy’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3191a51e800b3bb1",
-      "title": "How to install an app on your Commodore 64",
-      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-30T17:30:10+00:00",
-      "summary_zh": "How to install an app on your Commodore 64",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e33f24b09cfedc85",
-      "title": "NYC’s venture capitalists need to love themselves",
-      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
-      "author": "",
-      "feed_title": "anildash.com",
-      "category": "Blogs",
-      "published_at": "2026-12-30T17:30:10+00:00",
-      "summary_zh": "NYC’s venture capitalists need to love themselves",
       "tags": [
         "tools"
       ]
@@ -169,253 +403,6 @@
       "category": "Blogs",
       "published_at": "2026-12-30T10:00:00+00:00",
       "summary_zh": "This Week in Source Control: 30 December 2026",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "59c1b16195d77b68",
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-30T01:28:11+00:00",
-      "summary_zh": "Jarvis",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "dbb425f7bc498014",
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-30T01:19:23+00:00",
-      "summary_zh": "Quoting Amos Wenger",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "cb6d3ab114fc17ab",
-      "title": "I Agree With This Part: ‘Humans Are So Stupid’",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:22:22+00:00",
-      "summary_zh": "I Agree With This Part: ‘Humans Are So Stupid’",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "ca309eaf5bf30e93",
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "author": "",
-      "feed_title": "xeiaso.net",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "summary_zh": "How to install Anubis on SteamOS",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "3eb439b31fc83dc3",
-      "title": "A Brief History of Human Condition",
-      "url": "https://matklad.github.io/2026/12/30/history-of-human-condition.html",
-      "author": "Alex Kladov",
-      "feed_title": "matklad.github.io",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "summary_zh": "A Brief History of Human Condition",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "2d8bb2819efb4c08",
-      "title": "How They Stuff The Animals",
-      "url": "https://feed.tedium.co/link/15204/17578902/stuffed-animal-history",
-      "author": "Ernie Smith",
-      "feed_title": "tedium.co",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "summary_zh": "How They Stuff The Animals",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "c7728613848b88fe",
-      "title": "Dec '26 Notes",
-      "url": "https://susam.net/26l.html",
-      "author": "",
-      "feed_title": "susam.net",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "summary_zh": "Dec '26 Notes",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "0fa171cae35160f1",
-      "title": "Building a tiny proof checker",
-      "url": "https://bernsteinbear.com/blog/tiny-proof/?utm_source=rss",
-      "author": "",
-      "feed_title": "bernsteinbear.com",
-      "category": "Blogs",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "summary_zh": "Building a tiny proof checker",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "f58461bea72bd68c",
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "author": "BrianKrebs",
-      "feed_title": "krebsonsecurity.com",
-      "category": "Blogs",
-      "published_at": "2026-12-29T23:17:21+00:00",
-      "summary_zh": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "552b96803f83421a",
-      "title": "You Can’t Reorder StandBy Faces, Either",
-      "url": "https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T21:40:13+00:00",
-      "summary_zh": "You Can’t Reorder StandBy Faces, Either",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "b52f3959d2476ee5",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "author": "",
-      "feed_title": "simonwillison.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T20:24:35+00:00",
-      "summary_zh": "Datasette video advent calendar retrospective",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "cacf4bb853241468",
-      "title": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
-      "url": "https://mbbischoff.com/radars/FB26086302/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T18:57:06+00:00",
-      "summary_zh": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "e8f209053aa2665d",
-      "title": "Follow-Up on Last Month’s 1Password Breach",
-      "url": "https://mjtsai.com/blog/2026/12/28/1password-breach/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T18:36:42+00:00",
-      "summary_zh": "Follow-Up on Last Month’s 1Password Breach",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "1222509e211319ae",
-      "title": "Trust in Claude Is Eroding",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T18:33:42+00:00",
-      "summary_zh": "Trust in Claude Is Eroding",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "32351a72ff058e4c",
-      "title": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
-      "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T18:00:28+00:00",
-      "summary_zh": "★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "93f5339e260f2147",
-      "title": "Site updates",
-      "url": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
-      "author": "John",
-      "feed_title": "johndcook.com",
-      "category": "Blogs",
-      "published_at": "2026-12-29T16:57:22+00:00",
-      "summary_zh": "Site updates",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "fd601673258a4804",
-      "title": "How Anthropic Runs",
-      "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
-      "author": "John Gruber",
-      "feed_title": "daringfireball.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T15:15:09+00:00",
-      "summary_zh": "How Anthropic Runs",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "831401b686fe432b",
-      "title": "Game Review: Split Fiction ★★★☆☆",
-      "url": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
-      "author": "Terence Eden",
-      "feed_title": "shkspr.mobi",
-      "category": "Blogs",
-      "published_at": "2026-12-29T12:34:14+00:00",
-      "summary_zh": "Game Review: Split Fiction ★★★☆☆",
-      "tags": [
-        "tools"
-      ]
-    },
-    {
-      "id": "4b773b5fc63155ef",
-      "title": "What happened to Abit motherboards",
-      "url": "https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&utm_medium=rss&utm_campaign=what-happened-to-abit-motherboards",
-      "author": "Dave Farquhar",
-      "feed_title": "dfarq.homeip.net",
-      "category": "Blogs",
-      "published_at": "2026-12-29T12:00:04+00:00",
-      "summary_zh": "What happened to Abit motherboards",
       "tags": [
         "tools"
       ]

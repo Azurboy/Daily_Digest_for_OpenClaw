@@ -1,0 +1,411 @@
+{
+  "date": "2027-01-01",
+  "article_count": 31,
+  "tokens_used": 0,
+  "ai_model": "deepseek-ai/DeepSeek-V3.2",
+  "articles": [
+    {
+      "id": "9ee1f151064623e1",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2027-01-01T01:39:12+00:00",
+      "summary_zh": "Quoting Ben Collins",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "d1aad29156121d15",
+      "title": "Summary of reading: October - December 2026",
+      "url": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+      "author": "Eli Bendersky",
+      "feed_title": "eli.thegreenplace.net",
+      "category": "Blogs",
+      "published_at": "2027-01-01T01:06:00+00:00",
+      "summary_zh": "Summary of reading: October - December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "703bd3446330d330",
+      "title": "My 2026 Web Traffic",
+      "url": "https://idiallo.com/blog/my-2026-web-traffic",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:01+00:00",
+      "summary_zh": "My 2026 Web Traffic",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "10fe7c3b455a5e89",
+      "title": "Moral mazes in big tech companies",
+      "url": "https://seangoedecke.com/moral-mazes/",
+      "author": "",
+      "feed_title": "seangoedecke.com",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "summary_zh": "Moral mazes in big tech companies",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "5887e999e94bec20",
+      "title": "Books I Enjoyed In 2026H2",
+      "url": "https://borretti.me/article/books-i-enjoyed-in-2026h2",
+      "author": "",
+      "feed_title": "borretti.me",
+      "category": "Blogs",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "summary_zh": "Books I Enjoyed In 2026H2",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "60135369e873e930",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:47:39+00:00",
+      "summary_zh": "unkernel",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c63b89b5cd01be89",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:33:36+00:00",
+      "summary_zh": "Grok 5 and River-1-Base",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b9a890f4454c269e",
+      "title": "You Were Never Getting That Job",
+      "url": "https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T23:08:01+00:00",
+      "summary_zh": "You Were Never Getting That Job",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "815c88a7a2cdf05d",
+      "title": "★ The Ten Badge Commandments",
+      "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T20:25:47+00:00",
+      "summary_zh": "★ The Ten Badge Commandments",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "615bf4832ff1eb76",
+      "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+      "url": "https://www.troyhunt.com/weekly-update-536/",
+      "author": "Troy Hunt",
+      "feed_title": "troyhunt.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T15:44:51+00:00",
+      "summary_zh": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3eff105a4de31957",
+      "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+      "url": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T15:30:00+00:00",
+      "summary_zh": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c6de053b689316b0",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+      "author": "",
+      "feed_title": "berthub.eu",
+      "category": "Blogs",
+      "published_at": "2026-12-31T14:45:00+00:00",
+      "summary_zh": "How software development lost its way, and how we can continue to make serious software",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "43660efa2c58470b",
+      "title": "Kieran Healy: ‘Cars and Income in New York City’",
+      "url": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T14:02:54+00:00",
+      "summary_zh": "Kieran Healy: ‘Cars and Income in New York City’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e91db4f4702a03ee",
+      "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+      "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+      "author": "Brian Potter",
+      "feed_title": "construction-physics.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T13:02:34+00:00",
+      "summary_zh": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "80364c4639e13c07",
+      "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+      "url": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-31T12:34:18+00:00",
+      "summary_zh": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "cbd03e109c92a571",
+      "title": "Apple II+ discontinued December 31, 1982",
+      "url": "https://dfarq.homeip.net/apple-ii-discontinued-december-31-1982/?utm_source=rss&utm_medium=rss&utm_campaign=apple-ii-discontinued-december-31-1982",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-31T12:00:57+00:00",
+      "summary_zh": "Apple II+ discontinued December 31, 1982",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "25b5deaab204edd1",
+      "title": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "url": "https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/",
+      "author": "jeff@jeffgeerling.com (Jeff Geerling)",
+      "feed_title": "jeffgeerling.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T08:40:00+00:00",
+      "summary_zh": "Windfall: AMD and Nvidia GPU Driver for Apple Silicon",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "0ca04e1a85d23bb2",
+      "title": "Notes from December 2026",
+      "url": "https://evanhahn.com/notes-from-december-2026/",
+      "author": "",
+      "feed_title": "evanhahn.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T06:00:00+00:00",
+      "summary_zh": "Notes from December 2026",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "3191a51e800b3bb1",
+      "title": "How to install an app on your Commodore 64",
+      "url": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T05:32:08+00:00",
+      "summary_zh": "How to install an app on your Commodore 64",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e33f24b09cfedc85",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "url": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/",
+      "author": "",
+      "feed_title": "anildash.com",
+      "category": "Blogs",
+      "published_at": "2026-12-31T05:32:08+00:00",
+      "summary_zh": "NYC’s venture capitalists need to love themselves",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "1c65d66278c0871a",
+      "title": "I was about to delete Ladybird, but they added extensions",
+      "url": "https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions",
+      "author": "rss@idiallo.com",
+      "feed_title": "idiallo.com",
+      "category": "Blogs",
+      "published_at": "2026-12-30T22:40:30+00:00",
+      "summary_zh": "I was about to delete Ladybird, but they added extensions",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c97059dc7f659e93",
+      "title": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T22:30:23+00:00",
+      "summary_zh": "The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "67b2056ca9a2e782",
+      "title": "A metaverse for the rest of us",
+      "url": "https://www.gilesthomas.com/2026/12/the-world-wide-wad",
+      "author": "",
+      "feed_title": "gilesthomas.com",
+      "category": "Blogs",
+      "published_at": "2026-12-30T21:30:00+00:00",
+      "summary_zh": "A metaverse for the rest of us",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "e8d6a1af314030ae",
+      "title": "LLM vs. MP3 Player",
+      "url": "https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/",
+      "author": "",
+      "feed_title": "blog.jim-nielsen.com",
+      "category": "Blogs",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "summary_zh": "LLM vs. MP3 Player",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "86011c35508533a4",
+      "title": "‘Clear and Present Danger: The AI Broligarchy’",
+      "url": "https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T18:18:04+00:00",
+      "summary_zh": "‘Clear and Present Danger: The AI Broligarchy’",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "c25921ce4aeb75b4",
+      "title": "The Bull Case for Siri Recap and Live Rewind",
+      "url": "https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T17:27:23+00:00",
+      "summary_zh": "The Bull Case for Siri Recap and Live Rewind",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "f12053b8c40c5629",
+      "title": "David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions",
+      "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com",
+      "author": "John Gruber",
+      "feed_title": "daringfireball.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T16:55:03+00:00",
+      "summary_zh": "David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "739fd312b28ed016",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "author": "",
+      "feed_title": "simonwillison.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "summary_zh": "Quoting Helen Toner",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "389edbfebee771b6",
+      "title": "Why can't you buy eBooks with National Book Tokens?",
+      "url": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/",
+      "author": "Terence Eden",
+      "feed_title": "shkspr.mobi",
+      "category": "Blogs",
+      "published_at": "2026-12-30T12:34:56+00:00",
+      "summary_zh": "Why can't you buy eBooks with National Book Tokens?",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "59c473e2fee2f0fc",
+      "title": "Windows for Workgroups 3.11",
+      "url": "https://dfarq.homeip.net/windows-for-workgroups-3-11/?utm_source=rss&utm_medium=rss&utm_campaign=windows-for-workgroups-3-11",
+      "author": "Dave Farquhar",
+      "feed_title": "dfarq.homeip.net",
+      "category": "Blogs",
+      "published_at": "2026-12-30T12:00:17+00:00",
+      "summary_zh": "Windows for Workgroups 3.11",
+      "tags": [
+        "tools"
+      ]
+    },
+    {
+      "id": "b3be53451be0826e",
+      "title": "This Week in Source Control: 30 December 2026",
+      "url": "https://nesbitt.io/2026/12/30/this-week-in-source-control.html",
+      "author": "Andrew Nesbitt (andrew@ecosyste.ms)",
+      "feed_title": "nesbitt.io",
+      "category": "Blogs",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "summary_zh": "This Week in Source Control: 30 December 2026",
+      "tags": [
+        "tools"
+      ]
+    }
+  ]
+}
